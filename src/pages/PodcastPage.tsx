@@ -221,9 +221,10 @@ export function PodcastPage() {
           ZENPOD Haber Merkezi
         </h1>
         <p className="mt-3 max-w-xl text-[0.9375rem] leading-relaxed text-muted">
-          Her sabah eğitim gündeminden öne çıkan haberler, iki dakikada. Mesleki eğitimden
-          Milli Eğitim Bakanlığı'na, Çorum'dan yabancı eğitim gündemine kadar bütün haberler{' '}
-          <strong className="font-semibold text-fg">ZEN Haber Merkezi</strong> sitesinde
+          Her sabah yapay zeka, teknoloji, bilim, sinema, yabancı dizi, edebiyat ve
+          kültür-sanat gündeminden öne çıkan başlıklar, Ahenk Cep seslendirmesiyle tek
+          bültende{' '}
+          <strong className="font-semibold text-fg">ZEN Haber Merkezi</strong>'nde
           yayımlanıyor. Sitemizi takip edin, yorumlarla bizi destekleyin — bölümler tam da bu
           yorumlarla şekilleniyor.
         </p>

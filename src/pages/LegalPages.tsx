@@ -11,7 +11,7 @@ const CONTENT: Record<string, { title: string; updated: string; body: string[] }
     title: 'Hakkımızda',
     updated: '1 Ekim 2026',
     body: [
-      'ZEN Haber Merkezi, mesleki eğitimden okul öncesine, MEB gündeminden Çorum yerel haberlerine kadar eğitim ekosisteminin güncel gelişmelerini tek bir yerde toplayan bir haber platformudur.',
+      'ZEN Haber Merkezi; yapay zeka, teknoloji, bilim, sinema, yabancı dizi, edebiyat ve kültür-sanat dünyasının en güncel gelişmelerini tek bir çatı altında toplayan bağımsız bir haber ve kültür platformudur.',
       'Sitedeki haberler, güvenilir kurumların ve yayıncıların kendi sitelerinden otomatik olarak derlenir. Her haberin başlığı ve özeti yeniden düzenlenir, haber metni kaynak sayfadan alınır ve haberin altında asıl kaynağa bağlantı verilir. Böylece okuyucu hızlı bir özetle birlikte doğrulayabileceği asıl kaynağa ulaşır.',
       'İçerikler her üç saatte bir yenilenir. Site reklamsızdır ve okuyucu verileri yalnızca hizmetin işletilmesi için, açık rıza çerçevesinde işlenir.',
     ],
@@ -20,9 +20,9 @@ const CONTENT: Record<string, { title: string; updated: string; body: string[] }
     title: 'Kurumsal ve Editoryal Politika',
     updated: '21 Ekim 2026',
     body: [
-      'Yayıncı: ZEN Haber Merkezi (OMERZEN). Eğitim gündemine odaklanan, Türkçe, bağımsız bir haber platformudur. Yayıncı kimliği ve iletişim bilgileri sitenin alt bilgisinde yer alır.',
-      'Kaynaklar: haberler doğrudan kurumların ve yayıncıların kendi sitelerinden alınır. Başlıca kaynaklar arasında Milli Eğitim Bakanlığı ve il müdürlükleri, Anadolu Ajansı, Sözcü, Hürriyet, Cumhuriyet ve eğitim gündemini izleyen yerel ve ulusal yayıncılar yer alır.',
-      'Derleme yöntemi: kaynak sitelerdeki haber dizinleri ve RSS beslemeleri düzenli aralıklarla taranır. Yalnızca eğitim gündemine giren, görseli bulunan ve okunabilir metni olan kayıtlar değerlendirmeye alınır. Aynı olayın farklı kaynaklardaki anlatımları tek başlık altında birleştirilir.',
+      'Yayıncı: ZEN Haber Merkezi. Yapay zeka, teknoloji, bilim, sinema, dizi, edebiyat ve kültür-sanat gündemine odaklanan, Türkçe ve bağımsız bir haber platformudur. Yayıncı kimliği ve iletişim bilgileri sitenin alt bilgisinde yer alır.',
+      'Kaynaklar: haberler doğrudan yerli ve yabancı teknoloji, bilim, sinema, edebiyat ve kültür-sanat yayınlarından derlenir. Yabancı kaynaklar Türkçeye özenle çevrilerek özgün kaynağına bağlantıyla sunulur.',
+      'Derleme yöntemi: kaynak sitelerdeki haber dizinleri ve RSS beslemeleri düzenli aralıklarla taranır. Görseli ve okunabilir tam metni bulunan güncel gelişmeler seçilir; aynı haberi aktaran farklı kaynaklar tekilleştirilir.',
       'Düzenleme: başlıklar ve özetler, kaynağın ifadesini koruyarak yeniden yazılır. Metinde yer alan sayı, tarih, kurum adı ve kişi adları kaynaktan alınır; doğrulanamayan bilgi eklenmez. Yayınlanan metin kaynak sayfadaki tam metinden alınır ve kısaltılmaz.',
       'Hata düzeltme: kaynak metinlerinde görülen hatalar kaynağa ait olur. ZEN Haber Merkezi kendi düzenlemesinden kaynaklanan hataları düzeltir; düzeltme talepleri site üzerinden iletilebilir.',
       'Yorumlar: yorum yazan okuyucu, yorumunun kendisine ait olduğunu kabul eder. Yorumlar saygılı dil ve doğrulanabilir bilgi çerçevesinde yayınlanır; kişisel veri ve hakaret içeren yorumlar yayınlanmaz.',
@@ -60,7 +60,7 @@ const CONTENT: Record<string, { title: string; updated: string; body: string[] }
     updated: '1 Ekim 2026',
     body: [
       'Siteyi kullanarak bu şartları kabul etmiş olursunuz.',
-      'İçerikler bilgilendirme amaçlıdır; eğitim mevzuatı veya resmi duyuru yerine geçmez. Resmî işlemler için ilgili kurumların kendi sitelerini esas alın.',
+      'İçerikler bilgilendirme ve kültür-haber amaçlıdır. Doğrulama için her haberin altında yer alan asıl kaynak bağlantısını esas alabilirsiniz.',
       'Haberlerin kaynaklarına haber başlığında ve haber detayında bağlantı verilir. Kaynak içeriklerin telif hakları ilgili kuruluşlara aittir.',
       'Haber metinleri kaynak sitelerden alınır, kısaltılmaz; özetler kaynağın ifadesini koruyarak yeniden yazılır. Doğrulama için asıl kaynağa başvurmanız önerilir.',
       'Yorumlarda kişisel veri paylaşılmaması, saygılı bir dil kullanılması ve yasa dışı içerik paylaşılmaması esastır. Yorumlar önceden inceleme amacıyla yayınlanabilir.',

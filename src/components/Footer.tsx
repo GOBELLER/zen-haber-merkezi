@@ -46,11 +46,12 @@ export function Footer() {
             <h3 className="mb-3 text-[0.75rem] font-bold tracking-wide text-fg uppercase">Site</h3>
             <ul className="space-y-2">
               {[
+                ['/gazete', 'eGazete & Dergiler'],
+                ['/mansetler', 'Günün Manşetleri'],
+                ['/kose', 'Köşe Yazıları'],
+                ['/podcast', 'ZENPOD Podcast'],
                 ['/kategoriler', t('nav.categories')],
                 ['/ara', t('nav.search')],
-                ['/kaydedilenler', t('nav.bookmarks')],
-                ['/begeniler', t('nav.likes')],
-                ['/profil', t('nav.profile')],
                 ['/ayarlar', t('nav.settings')],
               ].map(([to, label]) => (
                 <li key={to}>

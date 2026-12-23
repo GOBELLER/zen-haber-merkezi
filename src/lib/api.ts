@@ -111,8 +111,8 @@ export function selectNews(items: NewsItem[], f: FeedFilters): NewsItem[] {
   if (f.mode === 'following' && f.followed?.length) {
     list = list.filter((n) => f.followed!.includes(n.category))
   }
-  // Kategori filtresi etiketleri de kapsar: bir haberin ana kategorisi Çorum
-  // olsa bile "mesem" etiketi taşıyorsa MESEM kategorisinde de görünür.
+  // Kategori filtresi etiketleri de kapsar: bir haber ilgili etiketi
+  // taşıyorsa o kategori altında da görünür.
   // Birleşen kategoriler (liseler → ortaöğretim) çözümlenir.
   if (f.category) {
     const cat = f.category
@@ -200,7 +200,7 @@ export function useComments(articleId: string | undefined) {
   })
 }
 
-/** Hazır üretilmiş sesin adresi (EMA Lightning). Yoksa boş string. */
+/** Hazır üretilmiş sesin adresi (Ahenk Cep). Yoksa boş string. */
 export function audioUrlFor(item: NewsItem): string {
   if (!item.hasAudio || !BASE) return ''
   return `${BASE}/api/audio/${encodeURIComponent(item.id)}`
@@ -292,71 +292,6 @@ export async function setCommentLike(commentId: string, on: boolean): Promise<nu
   if (!res.ok) throw new Error('Beğeni kaydedilemedi')
   const data = (await res.json()) as { likes: number }
   return data.likes
-}
-
-/* ── ZEN Asistan ──────────────────────────────────────────────────────────── */
-
-export type AssistantQuota = { used: number; limit: number; remaining: number }
-
-/** Web kaynağı ya da sitedeki bir haber. */
-export type AssistantSource =
-  | { type: 'web'; url: string }
-  | { type: 'news'; slug: string; title: string }
-
-export type AssistantMessage = {
-  id: string
-  role: 'user' | 'assistant'
-  text: string
-  sources: AssistantSource[]
-  createdAt: string
-}
-
-/** Asistan sohbet geçmişi (sunucuda saklanır). */
-export function useAssistantHistory(enabled: boolean) {
-  return useQuery({
-    queryKey: ['assistant', 'history'],
-    queryFn: async (): Promise<{ messages: AssistantMessage[]; quota: AssistantQuota }> => {
-      const endpoints = ['/api/assistant/history', `${BASE}/api/assistant/history`].filter(Boolean)
-      for (const ep of endpoints) {
-        try {
-          const res = await fetch(ep, { headers: authHeaders() })
-          if (res.ok) return await res.json()
-        } catch {}
-      }
-      return { messages: [], quota: { used: 0, limit: 20, remaining: 20 } }
-    },
-    enabled: enabled,
-    staleTime: 60_000,
-  })
-}
-
-/** Asistana soru sorar. */
-export async function askAssistant(
-  question: string,
-): Promise<{ text: string; sources: AssistantSource[]; quota: AssistantQuota }> {
-  const endpoints = ['/api/assistant', `${BASE}/api/assistant`].filter(Boolean)
-  let lastErr: any = null
-
-  for (const ep of endpoints) {
-    try {
-      const res = await fetch(ep, {
-        method: 'POST',
-        headers: { 'content-type': 'application/json', ...authHeaders() },
-        body: JSON.stringify({ question }),
-      })
-      if (res.status === 401) throw new Error('Giriş yapmalısın.')
-      if (res.status === 429) throw new Error('Günlük soru hakkın doldu.')
-      if (!res.ok) {
-        const data = await res.json().catch(() => ({}))
-        throw new Error(data?.error || 'Asistan şu an yanıt veremiyor.')
-      }
-      return await res.json()
-    } catch (err: any) {
-      lastErr = err
-      if (err?.message?.includes('Giriş') || err?.message?.includes('doldu')) throw err
-    }
-  }
-  throw lastErr || new Error('Asistan şu an yanıt veremiyor.')
 }
 
 export interface GazetePageItem {

@@ -1833,7 +1833,7 @@ export function AdminPage() {
                       type="text"
                       value={formAuthorTitle}
                       onChange={(e) => setFormAuthorTitle(e.target.value)}
-                      placeholder="Eğitim Yazarı"
+                      placeholder="Köşe Yazarı"
                       className="w-full rounded-xl border border-hairline bg-bg px-3 py-2 text-[13px] text-ink outline-none focus:border-accent"
                     />
                   </div>
@@ -1917,7 +1917,7 @@ export function AdminPage() {
                     type="text"
                     value={formTags}
                     onChange={(e) => setFormTags(e.target.value)}
-                    placeholder="duyuru, mesem, sınav"
+                    placeholder="yapay zeka, bilim, sinema"
                     className="w-full rounded-xl border border-hairline bg-bg px-3 py-2 text-[13px] text-ink outline-none focus:border-accent"
                   />
                 </div>

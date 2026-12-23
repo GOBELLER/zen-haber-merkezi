@@ -9,7 +9,6 @@ import { useStore } from '../lib/store'
 import { formatCount, formatDateTime, readMinutes } from '../lib/format'
 import { getCategory } from '../data/categories'
 import { shareToWhatsApp, shareToX } from '../lib/share'
-import { bus, EVENTS } from '../lib/bus'
 import { Cover } from '../components/Cover'
 import { CategoryMark } from '../components/CategoryMark'
 import { NewsCard } from '../components/NewsCard'
@@ -75,7 +74,7 @@ export function ArticlePage() {
     const desc = document.querySelector('meta[name="description"]')
     desc?.setAttribute('content', item.excerpt)
     return () => {
-      document.title = 'ZEN Haber Merkezi — Mesleki Eğitim, MEB ve Çorum Eğitim Gündemi'
+      document.title = 'ZEN Haber Merkezi — Yapay Zeka, Teknoloji, Bilim, Sinema, Dizi ve Kültür Sanat'
     }
   }, [item])
 
@@ -339,22 +338,6 @@ export function ArticlePage() {
 
         <aside className="hidden lg:block">
           <div className="sticky top-20 space-y-5">
-            <button
-              type="button"
-              onClick={() => bus.emit(EVENTS.openAssistant)}
-              className="flex w-full items-center gap-3 rounded-xl border border-line bg-surface p-4 text-left transition hover:border-line"
-            >
-              <span className="grid size-10 shrink-0 place-items-center rounded-full bg-surface-3 text-fg">
-                <Icon name="Sparkles" size={18} />
-              </span>
-              <span className="min-w-0">
-                <span className="block text-sm font-semibold text-fg">{t('nav.assistant')}</span>
-                <span className="block truncate text-[0.6875rem] text-faint">
-                  {t('assistant.subtitle')}
-                </span>
-              </span>
-            </button>
-
             {related.length > 0 && (
               <section className="rounded-xl border border-line bg-surface p-4">
                 <h3 className="mb-3 text-sm font-bold text-fg">{t('news.related')}</h3>

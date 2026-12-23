@@ -76,8 +76,8 @@ jobs:
       - name: Okuma tarifi politikasını doğrula
         run: python worker/scripts/test_recipe.py
 
-      # --- Ses sentezi (EMA Lightning) ---
-      # Yeni haberlerin tam metni Türkçe sese çevrilir ve Worker'a yüklenir.
+      # --- Ses sentezi (Ahenk Cep) ---
+      # Yeni haberlerin tam metni yerel Ahenk Cep modeliyle Türkçe sese çevrilir ve Worker'a yüklenir.
       # Site, sesi varsa onu çalar; yoksa tarayıcının kendi TTS'ine düşer.
 
       - uses: actions/setup-python@v6
@@ -86,24 +86,18 @@ jobs:
           cache: 'pip'
           cache-dependency-path: worker/requirements-tts.txt
 
-      - name: Model ağırlıklarını önbelleğe al
-        uses: actions/cache@v5
-        with:
-          path: ~/.cache/huggingface
-          key: ema-lightning-v1
-
-      - name: EMA Lightning kur
+      - name: Ahenk Cep bağımlılıklarını kur
         run: |
           python -m pip install --disable-pip-version-check -r worker/requirements-tts.txt \
             --extra-index-url https://download.pytorch.org/whl/cpu
 
-      - name: Haberleri sese çevir
+      - name: Haberleri Ahenk Cep ile sese çevir
         env:
           COLLECT_SECRET: ${{ secrets.COLLECT_SECRET }}
           VITE_API_URL: ${{ secrets.VITE_API_URL }}
         run: python worker/scripts/tts_generate.py
 
-      # --- ZENPOD Eğitim: günlük ses bülteni ---
+      # --- ZENPOD Haber Merkezi: günlük ses bülteni ---
       - name: Günlük podcast bölümü hazırla
         env:
           COLLECT_SECRET: ${{ secrets.COLLECT_SECRET }}

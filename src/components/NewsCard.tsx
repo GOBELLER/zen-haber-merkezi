@@ -157,7 +157,7 @@ function QuickActions({ item }: { item: NewsItem }) {
   )
 }
 
-type Variant = 'hero' | 'overlay' | 'standard' | 'compact' | 'row'
+type Variant = 'hero' | 'overlay' | 'standard' | 'compact' | 'row' | 'spotlight'
 
 export function NewsCard({
   item,
@@ -172,50 +172,103 @@ export function NewsCard({
 }) {
   const cat = getCategory(item.category)
 
+  /* Dergi vurgusu (yatay geniş kart) */
+  if (variant === 'spotlight') {
+    return (
+      <Link
+        to={`/haber/${item.slug}`}
+        className="group grid overflow-hidden rounded-2xl border border-line bg-surface transition-all duration-300 hover:border-primary/45 hover:shadow-xl md:grid-cols-12"
+      >
+        <div className="relative aspect-[16/10] overflow-hidden md:col-span-6 md:aspect-auto md:min-h-[260px]">
+          <Cover
+            id={item.id}
+            category={item.category}
+            image={item.source.image}
+            className="absolute inset-0 size-full transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+          />
+          <div className="absolute top-3 left-3">
+            <CategoryBadge slug={item.category} size="sm" overlay />
+          </div>
+          <div className="absolute top-3 right-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+            <QuickActions item={item} />
+          </div>
+        </div>
+        <div className="flex flex-col justify-between p-5 sm:p-6 md:col-span-6">
+          <div>
+            <div className="flex items-center gap-2 text-[0.7rem] font-semibold tracking-wider text-primary uppercase">
+              <span>Editörün Seçimi</span>
+              <span className="text-line">·</span>
+              <span className="text-muted normal-case tracking-normal">{item.source.name}</span>
+            </div>
+            <h3 className="font-editorial mt-2.5 text-xl leading-[1.22] font-bold text-fg transition-colors group-hover:text-primary sm:text-[1.45rem]">
+              {item.title}
+            </h3>
+            {showExcerpt && (
+              <p className="mt-3 line-clamp-3x text-[0.875rem] leading-relaxed text-muted">
+                {item.excerpt}
+              </p>
+            )}
+          </div>
+          <div className="mt-5 flex items-center justify-between border-t border-line-soft pt-3.5">
+            <Meta item={item} lang={lang} />
+            <span className="text-[0.72rem] font-semibold text-primary">
+              {readMinutes(item)} dk okuma →
+            </span>
+          </div>
+        </div>
+      </Link>
+    )
+  }
+
   /* Hero ve yan kartlar: görsel, başlık ve özet tek kutuda, alttan yukarı karartmayla */
   if (variant === 'hero' || variant === 'overlay') {
     const isHero = variant === 'hero'
     return (
       <Link
         to={`/haber/${item.slug}`}
-        className="gold-beam-card group relative block overflow-hidden rounded-2xl border border-line bg-surface-2 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
+        className="group relative block h-full overflow-hidden rounded-2xl border border-line bg-surface-2 transition-all duration-300 hover:border-primary/45 hover:shadow-2xl"
       >
-        <div className={clsx('relative w-full overflow-hidden', isHero ? 'aspect-[4/3] sm:aspect-[2.05/1]' : 'aspect-[4/3]')}>
+        <div className={clsx('relative w-full overflow-hidden', isHero ? 'aspect-[4/3] sm:aspect-[16/10] lg:h-[480px] lg:aspect-auto' : 'aspect-[4/3]')}>
           <Cover
             id={item.id}
             category={item.category}
             image={item.source.image}
-            className="absolute inset-0 size-full transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+            className="absolute inset-0 size-full transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           />
           <div
             className={clsx(
               'absolute inset-0',
               isHero
-                ? 'bg-gradient-to-t from-black via-black/75 to-black/5'
-                : 'bg-gradient-to-t from-black/95 via-black/55 to-black/5',
+                ? 'bg-gradient-to-t from-[#0d0c0b] via-[#0d0c0b]/60 to-transparent'
+                : 'bg-gradient-to-t from-[#0d0c0b]/95 via-[#0d0c0b]/50 to-transparent',
             )}
           />
-          <div className="absolute top-3 right-3 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+          <div className="absolute top-3.5 right-3.5 opacity-0 transition-opacity duration-200 group-hover:opacity-100">
             <QuickActions item={item} />
           </div>
-          <div className={clsx('absolute inset-x-0 bottom-0', isHero ? 'p-5 sm:p-6' : 'p-3.5')}>
-            <CategoryBadge slug={item.category} size="sm" overlay />
+          <div className={clsx('absolute inset-x-0 bottom-0', isHero ? 'p-5 pb-12 sm:p-7 sm:pb-12' : 'p-4')}>
+            <div className="flex flex-wrap items-center gap-2">
+              <CategoryBadge slug={item.category} size="sm" overlay />
+              <span className="rounded-full bg-black/45 px-2.5 py-0.5 text-[0.65rem] font-medium text-white/80 backdrop-blur-md">
+                {item.source.name}
+              </span>
+            </div>
             <h2
               className={clsx(
-                'mt-2.5 font-bold tracking-tight text-white transition-colors group-hover:text-white/95 dark:group-hover:text-[#f5c451]',
+                'font-editorial mt-3 font-bold text-white transition-colors group-hover:text-[#f8d3c2]',
                 isHero
-                  ? 'text-xl leading-[1.2] sm:text-[1.75rem]'
-                  : 'line-clamp-3x text-[0.9375rem] leading-[1.28]',
+                  ? 'text-2xl leading-[1.16] sm:text-[2rem] lg:text-[2.15rem]'
+                  : 'line-clamp-3x text-[1rem] leading-[1.26]',
               )}
             >
               {item.title}
             </h2>
             {showExcerpt && isHero && (
-              <p className="mt-2.5 line-clamp-2x max-w-2xl text-[0.84375rem] leading-relaxed text-white/70">
+              <p className="mt-3 line-clamp-2x max-w-2xl text-[0.88rem] leading-relaxed text-white/75">
                 {item.excerpt}
               </p>
             )}
-            <Meta item={item} lang={lang} className={isHero ? 'mt-3 text-white/55' : 'mt-2 text-white/50'} />
+            <Meta item={item} lang={lang} className={isHero ? 'mt-3.5 text-white/60' : 'mt-2 text-white/55'} />
           </div>
         </div>
       </Link>
@@ -226,9 +279,9 @@ export function NewsCard({
     return (
       <Link
         to={`/haber/${item.slug}`}
-        className="gold-beam-card group flex flex-col overflow-hidden rounded-xl border border-line bg-surface transition-all duration-200 hover:-translate-y-1 hover:shadow-lg"
+        className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-surface transition-all duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-lg"
       >
-        <div className="relative aspect-[16/10] overflow-hidden">
+        <div className="relative aspect-[16/10] overflow-hidden bg-surface-2">
           <Cover
             id={item.id}
             category={item.category}
@@ -242,14 +295,18 @@ export function NewsCard({
             <QuickActions item={item} />
           </div>
         </div>
-        <div className="flex flex-1 flex-col gap-2 p-3.5">
-          <h3 className="line-clamp-3x text-[0.9375rem] leading-[1.32] font-semibold text-fg transition-colors group-hover:text-primary">
+        <div className="flex flex-1 flex-col gap-2 p-4">
+          <div className="flex items-center justify-between text-[0.68rem] font-medium text-faint">
+            <span className="truncate">{item.source.name}</span>
+            <span>{readMinutes(item)} dk</span>
+          </div>
+          <h3 className="font-editorial line-clamp-3x text-[1.04rem] leading-[1.28] font-bold text-fg transition-colors group-hover:text-primary">
             {item.title}
           </h3>
           {showExcerpt && (
-            <p className="line-clamp-2x text-[0.78125rem] leading-relaxed text-muted">{item.excerpt}</p>
+            <p className="line-clamp-2x text-[0.8rem] leading-relaxed text-muted">{item.excerpt}</p>
           )}
-          <Meta item={item} lang={lang} className="mt-auto pt-1.5" />
+          <Meta item={item} lang={lang} className="mt-auto border-t border-line-soft pt-2.5" />
         </div>
       </Link>
     )

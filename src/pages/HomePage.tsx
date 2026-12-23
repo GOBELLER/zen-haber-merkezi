@@ -3,21 +3,21 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import clsx from 'clsx'
 import type { NewsItem } from '../types'
-import { useAllNews, useFeed, useMostRead, audioUrlFor } from '../lib/api'
+import { categories, getCategory } from '../data/categories'
+import { useAllNews, useFeed, useMostRead, audioUrlFor, selectForYou } from '../lib/api'
 import { useStore } from '../lib/store'
 import { useAudioQueue } from '../lib/audioQueue'
 import { cleanForTts } from '../lib/ttsText'
 import { interestScore, useInterests } from '../lib/interest'
-import { selectForYou } from '../lib/api'
 import { NewsCard } from '../components/NewsCard'
+import { Cover } from '../components/Cover'
 import { StoryBar } from '../components/StoryBar'
 import { PushBanner } from '../components/PushBanner'
 import { Icon } from '../components/Icon'
-import { groupByDay, type Lang } from '../lib/format'
+import { shortRelative, type Lang } from '../lib/format'
 
-const HERO_SLIDE_MS = 3000
+const HERO_SLIDE_MS = 4500
 
-/** En son yayınlanan 5 haberi 3 saniyede bir sanatsal yatay kaydırma efektiyle döndürür; hover'da duraklar. */
 function HeroCarousel({ items, lang }: { items: NewsItem[]; lang: Lang }) {
   const [active, setActive] = useState(0)
   const [prev, setPrev] = useState<number | null>(null)
@@ -81,12 +81,11 @@ function HeroCarousel({ items, lang }: { items: NewsItem[]; lang: Lang }) {
 
   return (
     <div
-      className="group/carousel relative overflow-hidden rounded-2xl"
+      className="group/carousel relative h-full overflow-hidden rounded-2xl"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
-      <div className="relative overflow-hidden rounded-2xl">
-        {/* Çıkan kart (sola / sağa derinlikle kayarak çıkar) */}
+      <div className="relative h-full overflow-hidden rounded-2xl">
         {prevItem && (
           <div
             key={`out-${prevItem.id}-${safeActive}`}
@@ -100,10 +99,9 @@ function HeroCarousel({ items, lang }: { items: NewsItem[]; lang: Lang }) {
           </div>
         )}
 
-        {/* Giren / aktif kart */}
         <div
           key={`in-${currentItem.id}-${safeActive}`}
-          className="relative z-20"
+          className="relative z-20 h-full"
           style={
             prevItem
               ? {
@@ -116,7 +114,6 @@ function HeroCarousel({ items, lang }: { items: NewsItem[]; lang: Lang }) {
         </div>
       </div>
 
-      {/* Hover'da beliren zarif sol / sağ geçiş okları */}
       <button
         type="button"
         aria-label="Önceki manşet"
@@ -125,7 +122,7 @@ function HeroCarousel({ items, lang }: { items: NewsItem[]; lang: Lang }) {
           e.stopPropagation()
           goTo(safeActive - 1, -1)
         }}
-        className="absolute top-1/2 left-3 z-30 grid size-9 -translate-y-1/2 place-items-center rounded-full bg-black/50 text-white/90 ring-1 ring-white/20 backdrop-blur-md opacity-0 transition-all duration-200 group-hover/carousel:opacity-100 hover:bg-black/75 hover:text-[#fde047] hover:ring-[#f5c451]/60"
+        className="absolute top-1/2 left-3 z-30 grid size-9 -translate-y-1/2 place-items-center rounded-full bg-black/50 text-white/90 ring-1 ring-white/20 backdrop-blur-md opacity-0 transition-all duration-200 group-hover/carousel:opacity-100 hover:bg-primary hover:text-white"
       >
         <Icon name="ChevronLeft" size={18} />
       </button>
@@ -137,13 +134,13 @@ function HeroCarousel({ items, lang }: { items: NewsItem[]; lang: Lang }) {
           e.stopPropagation()
           goTo(safeActive + 1, 1)
         }}
-        className="absolute top-1/2 right-3 z-30 grid size-9 -translate-y-1/2 place-items-center rounded-full bg-black/50 text-white/90 ring-1 ring-white/20 backdrop-blur-md opacity-0 transition-all duration-200 group-hover/carousel:opacity-100 hover:bg-black/75 hover:text-[#fde047] hover:ring-[#f5c451]/60"
+        className="absolute top-1/2 right-3 z-30 grid size-9 -translate-y-1/2 place-items-center rounded-full bg-black/50 text-white/90 ring-1 ring-white/20 backdrop-blur-md opacity-0 transition-all duration-200 group-hover/carousel:opacity-100 hover:bg-primary hover:text-white"
       >
         <Icon name="ChevronRight" size={18} />
       </button>
 
-      {/* Sağ alt 5'li ilerleme çubuğu noktaları (hover'da duraklar) */}
-      <div className="absolute right-4 bottom-3.5 z-30 flex items-center gap-1.5 rounded-full bg-black/45 px-2.5 py-1.5 backdrop-blur-md ring-1 ring-white/15">
+      {/* Alt şerit ilerleme çubukları */}
+      <div className="absolute right-5 bottom-4 left-5 z-30 flex items-center gap-2">
         {items.map((n, i) => {
           const isCurr = i === safeActive
           return (
@@ -156,21 +153,19 @@ function HeroCarousel({ items, lang }: { items: NewsItem[]; lang: Lang }) {
                 e.stopPropagation()
                 goTo(i, i >= safeActive ? 1 : -1)
               }}
-              className={clsx(
-                'relative h-1.5 overflow-hidden rounded-full transition-all duration-300',
-                isCurr ? 'w-7 bg-white/30' : 'w-1.5 bg-white/45 hover:bg-[#f5c451]',
-              )}
+              className="relative h-1 flex-1 overflow-hidden rounded-full bg-white/25 transition hover:bg-white/45"
             >
               {isCurr && (
                 <span
                   key={`prog-${n.id}-${safeActive}`}
-                  className="absolute inset-0 origin-left rounded-full bg-[#f5c451]"
+                  className="absolute inset-0 origin-left rounded-full bg-[#e06d44]"
                   style={{
                     animation: `eh-hero-dot-fill ${HERO_SLIDE_MS}ms linear forwards`,
                     animationPlayState: paused ? 'paused' : 'running',
                   }}
                 />
               )}
+              {i < safeActive && <span className="absolute inset-0 rounded-full bg-white/75" />}
             </button>
           )
         })}
@@ -180,9 +175,7 @@ function HeroCarousel({ items, lang }: { items: NewsItem[]; lang: Lang }) {
 }
 
 const MODES = ['latest', 'featured', 'following', 'foryou'] as const
-
-/** Akışta bir seferde gösterilen haber sayısı. */
-const PAGE_SIZE = 20
+const PAGE_SIZE = 18
 
 const MODE_KEYS: Record<(typeof MODES)[number], string> = {
   latest: 'feed.modeLatest',
@@ -199,12 +192,13 @@ export function HomePage() {
     useStore()
   const { startQueue } = useAudioQueue()
   const { data: interests = [] } = useInterests(signedIn)
+  const [activeCat, setActiveCat] = useState<string>('all')
+  const [limit, setLimit] = useState(PAGE_SIZE)
 
   const list = useMemo(() => {
     if (!data) return []
     if (feedMode === 'foryou') {
       const sorted = selectForYou(data, likes)
-      // Öğrenilen ilgi alanları (kategori/etiket ağırlıkları) sıralamayı güçlendirir.
       const scored = sorted.map((n) => ({
         n,
         score: interestScore(n, interests),
@@ -224,99 +218,39 @@ export function HomePage() {
   })
   const mostRead = useMostRead()
 
-  const latestNews = useMemo(() => {
-    if (!data) return []
-    return [...data].sort((a, b) => +new Date(b.publishedAt) - +new Date(a.publishedAt))
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = {}
+    for (const item of data ?? []) {
+      counts[item.category] = (counts[item.category] || 0) + 1
+    }
+    return counts
   }, [data])
 
   const feed = list ?? items
-  // En son yayınlanan 5 haber dönüşümlü manşet slider'ında yer alır
   const heroItems = feed.slice(0, 5)
   const heroIds = new Set(heroItems.map((n) => n.id))
-  const side = (feed.length >= 7 ? feed.slice(5, 7) : feed.slice(1, 3))
-  const rest = feed.filter((n) => !heroIds.has(n.id))
+  const briefItems = feed.slice(5, 9)
+  const briefIds = new Set(briefItems.map((n) => n.id))
 
-  // Kademeli açılma: önce 20 haber, sonra "daha fazla" ile 20'şer artar.
-  // Böylece sayfa dibindeki açıklamalara da kolayca ulaşılır.
-  const [limit, setLimit] = useState(PAGE_SIZE)
-  const visible = rest.slice(0, limit)
-  const grouped = groupByDay(visible, (n) => n.publishedAt, lang)
-  const remaining = rest.length - visible.length
+  const restAll = feed.filter((n) => !heroIds.has(n.id) && !briefIds.has(n.id))
+  const filteredRest =
+    activeCat === 'all' ? restAll : restAll.filter((n) => n.category === activeCat)
+
+  const visible = filteredRest.slice(0, limit)
+  const remaining = filteredRest.length - visible.length
 
   const modeLabel = (m: (typeof MODES)[number]) => t(MODE_KEYS[m])
 
   return (
-    <div className="mx-auto max-w-[1400px] px-3 pb-16 sm:px-4">
-      {/* Mod seçici */}
-      <div className="sticky top-14 z-30 -mx-3 mb-4 border-b border-line bg-bg/90 px-3 py-3 backdrop-blur-xl sm:-mx-4 sm:px-4">
-        <div className="flex items-center gap-2 overflow-x-auto no-scrollbar">
-          <div className="flex shrink-0 items-center gap-1 rounded-full border border-line bg-surface p-1">
-            {MODES.map((m) => (
-              <button
-                key={m}
-                type="button"
-                onClick={() => {
-                  setFeedMode(m)
-                  setLimit(PAGE_SIZE)
-                }}
-                className={clsx(
-                  'rounded-full px-3 py-1.5 text-[0.8125rem] font-medium whitespace-nowrap transition',
-                  feedMode === m ? 'bg-fg text-bg' : 'text-muted hover:text-fg',
-                )}
-              >
-                {modeLabel(m)}
-              </button>
-            ))}
-          </div>
-          <button
-            type="button"
-            onClick={() => setHideRead(!hideRead)}
-            className={clsx(
-              'flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1.5 text-[0.75rem] transition',
-              hideRead
-                ? 'border-primary/50 bg-primary/10 text-primary'
-                : 'border-line text-muted hover:text-fg',
-            )}
-          >
-            <Icon name="Check" size={13} />
-            {t('feed.hideRead')}
-          </button>
-          <button
-            type="button"
-            disabled={feed.length === 0}
-            onClick={() => {
-              const tracks = feed.slice(0, 15).map((n) => ({
-                id: n.id,
-                title: n.title,
-                subtitle: n.source.name,
-                href: `/haber/${n.slug}`,
-                audioUrl: audioUrlFor(n) || undefined,
-                ttsText: cleanForTts(`${n.title}. ${(n.fullText && n.body?.length ? n.body : [n.excerpt]).join(' ')}`),
-              }))
-              startQueue(tracks, 0)
-            }}
-            className="flex shrink-0 items-center gap-1.5 rounded-full border border-primary/40 bg-primary/10 px-3 py-1.5 text-[0.75rem] font-semibold text-primary transition hover:bg-primary/20 disabled:opacity-40"
-          >
-            <Icon name="Headphones" size={13} />
-            Sırayla Dinle
-          </button>
-          <div className="ml-auto flex shrink-0 items-center gap-4 text-[0.75rem] text-muted">
-            <span className="hidden items-center gap-1.5 sm:flex">
-              <Icon name="TrendingUp" size={14} />
-              {feed.length} {t('nav.all').toLocaleLowerCase('tr')}
-            </span>
-          </div>
-        </div>
-      </div>
-
+    <div className="mx-auto max-w-[1440px] px-3 pt-5 pb-16 sm:px-5">
       {isLoading && !data ? (
-        <div className="grid gap-4 lg:grid-cols-[340px_1fr]">
-          <div className="skeleton h-56 rounded-xl" />
-          <div className="skeleton h-96 rounded-xl" />
+        <div className="grid gap-5 lg:grid-cols-12">
+          <div className="skeleton h-[440px] rounded-2xl lg:col-span-8" />
+          <div className="skeleton h-[440px] rounded-2xl lg:col-span-4" />
         </div>
       ) : feed.length === 0 ? (
         <div className="py-24 text-center">
-          <p className="text-lg font-semibold text-fg">{t('feed.empty')}</p>
+          <p className="font-editorial text-xl font-bold text-fg">{t('feed.empty')}</p>
           <p className="mt-2 text-sm text-muted">{t('feed.emptyDesc')}</p>
           <Link
             to="/kategoriler"
@@ -326,141 +260,358 @@ export function HomePage() {
           </Link>
         </div>
       ) : (
-        <div className="grid gap-6 lg:grid-cols-[340px_1fr]">
-          {/* Sol sütun */}
-          <aside className="order-2 space-y-6 lg:order-1">
-            {side.map((n) => (
-              <NewsCard key={n.id} item={n} variant="overlay" lang={lang} showExcerpt={false} />
-            ))}
-
-            <section className="rounded-xl border border-line bg-surface p-4">
-              <h3 className="mb-3 flex items-center gap-2 text-sm font-bold text-fg">
-                <Icon name="TrendingUp" size={16} className="text-accent" />
-                {t('nav.digest')}
-              </h3>
-              <div className="space-y-1">
-                {latestNews.slice(0, 5).map((n, i) => (
-                  <Link
-                    key={n.id}
-                    to={`/haber/${n.slug}`}
-                    className="group flex gap-3 rounded-lg p-1.5 transition hover:bg-surface-2"
-                  >
-                    <span className="w-5 shrink-0 text-center text-lg font-black text-faint/50 transition-colors dark:group-hover:text-[#f5c451]">
-                      {i + 1}
-                    </span>
-                    <span className="line-clamp-2x text-[0.8125rem] leading-snug text-muted transition-colors group-hover:text-fg dark:group-hover:text-[#fde047]">
-                      {n.title}
-                    </span>
-                  </Link>
-                ))}
-              </div>
-            </section>
-          </aside>
-
-          {/* Ana sütun */}
-          <main className="order-1 min-w-0 lg:order-2">
-            <HeroCarousel items={heroItems} lang={lang} />
-
-            <StoryBar items={data ?? []} />
-
-            <PushBanner />
-
-            <div className="mt-4 grid gap-3 sm:grid-cols-2">
-              <Link
-                to="/podcast"
-                className="flex items-center gap-3 rounded-xl border border-line bg-gradient-to-r from-primary/10 via-surface to-accent/10 p-3.5 transition hover:border-primary/30"
-              >
-                <span className="grid size-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-primary to-accent text-white">
-                  <Icon name="Mic" size={18} />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block text-[0.875rem] font-bold text-fg">
-                    ZENPOD Haber Merkezi — Günlük Bülten
-                  </span>
-                  <span className="block truncate text-[0.75rem] text-muted">
-                    Her sabah iki dakikada eğitim gündemi
-                  </span>
-                </span>
-                <Icon name="ArrowRight" size={16} className="shrink-0 text-muted" />
-              </Link>
-
-              <Link
-                to="/kose"
-                className="flex items-center gap-3 rounded-xl border border-line bg-gradient-to-r from-amber-500/10 via-surface to-primary/10 p-3.5 transition hover:border-amber-500/30"
-              >
-                <span className="grid size-10 shrink-0 place-items-center rounded-full bg-gradient-to-br from-amber-500 to-rose-500 text-white">
-                  <Icon name="Feather" size={18} />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block text-[0.875rem] font-bold text-fg">
-                    Eğitim Köşe Yazıları
-                  </span>
-                  <span className="block truncate text-[0.75rem] text-muted">
-                    Yazarlar, görüşler ve analizler
-                  </span>
-                </span>
-                <Icon name="ArrowRight" size={16} className="shrink-0 text-muted" />
-              </Link>
+        <>
+          {/* BÖLÜM 1 — Tam Genişlik Dergi Manşet Bento */}
+          <section className="grid gap-5 lg:grid-cols-12">
+            <div className="lg:col-span-8">
+              <HeroCarousel items={heroItems} lang={lang} />
             </div>
 
-            <section className="mt-2">
-              <div className="mb-1 flex items-end justify-between">
-                <h2 className="text-xl font-extrabold tracking-tight text-fg">
-                  {t('nav.latest')}
-                </h2>
+            {/* Sağ Editoryal Sütun: Günün Seçkisi */}
+            <aside className="flex flex-col rounded-2xl border border-line bg-surface p-4 sm:p-5 lg:col-span-4">
+              <div className="mb-3 flex items-center justify-between border-b border-line pb-3">
+                <div className="flex items-center gap-2">
+                  <span className="h-4 w-1 rounded-full bg-primary" />
+                  <h2 className="font-editorial text-base font-bold tracking-tight text-fg">
+                    Günün Seçkisi
+                  </h2>
+                </div>
                 <Link
-                  to="/kategoriler"
-                  className="text-[0.75rem] text-muted transition hover:text-fg"
+                  to="/feed"
+                  className="text-[0.72rem] font-semibold text-primary transition hover:underline"
                 >
-                  {t('common.all')} →
+                  Canlı Akış →
                 </Link>
               </div>
 
-              {grouped.map(([day, items]) => (
-                <div key={day}>
-                  <div className="sticky top-[108px] z-20 -mx-3 mb-1 bg-bg/90 px-3 py-2 backdrop-blur sm:-mx-4 sm:px-4">
-                    <h3 className="text-[0.6875rem] font-bold tracking-[0.12em] text-faint uppercase">
-                      {day}
-                    </h3>
-                  </div>
-                  <div className="grid gap-4 pb-2 sm:grid-cols-2 xl:grid-cols-3">
-                    {items.map((n) => (
-                      <NewsCard key={n.id} item={n} variant="standard" lang={lang} />
-                    ))}
-                  </div>
-                </div>
+              <div className="flex flex-1 flex-col divide-y divide-line-soft">
+                {briefItems.map((n, idx) => {
+                  const cat = getCategory(n.category)
+                  return (
+                    <Link
+                      key={n.id}
+                      to={`/haber/${n.slug}`}
+                      className="group flex items-start gap-3 py-3 first:pt-1 last:pb-0"
+                    >
+                      <span className="font-editorial w-6 shrink-0 pt-0.5 text-lg leading-none font-bold text-primary/70">
+                        0{idx + 1}
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <span
+                          className="text-[0.65rem] font-bold tracking-wider uppercase"
+                          style={{ color: cat.color }}
+                        >
+                          {cat.name}
+                        </span>
+                        <h3 className="font-editorial mt-0.5 line-clamp-2x text-[0.9rem] leading-snug font-bold text-fg transition-colors group-hover:text-primary">
+                          {n.title}
+                        </h3>
+                        <span className="mt-1 block text-[0.68rem] text-faint">
+                          {n.source.name} · {shortRelative(n.publishedAt, lang)}
+                        </span>
+                      </div>
+                      <div className="size-16 shrink-0 overflow-hidden rounded-xl bg-surface-2">
+                        <Cover
+                          id={n.id}
+                          category={n.category}
+                          image={n.source.image}
+                          className="size-full transition-transform duration-300 group-hover:scale-105"
+                          showIcon={false}
+                        />
+                      </div>
+                    </Link>
+                  )
+                })}
+              </div>
+            </aside>
+          </section>
+
+          {/* BÖLÜM 2 — Kontrol Şeridi + Hikâyeler */}
+          <section className="mt-5 flex flex-wrap items-center gap-2 rounded-2xl border border-line bg-surface px-3 py-2.5 sm:px-4">
+            <div className="flex items-center gap-1 rounded-full bg-surface-2 p-1">
+              {MODES.map((m) => (
+                <button
+                  key={m}
+                  type="button"
+                  onClick={() => {
+                    setFeedMode(m)
+                    setLimit(PAGE_SIZE)
+                  }}
+                  className={clsx(
+                    'rounded-full px-3 py-1 text-[0.76rem] font-semibold whitespace-nowrap transition',
+                    feedMode === m ? 'bg-fg text-bg shadow-sm' : 'text-muted hover:text-fg',
+                  )}
+                >
+                  {modeLabel(m)}
+                </button>
               ))}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setHideRead(!hideRead)}
+              className={clsx(
+                'flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[0.74rem] font-medium transition',
+                hideRead
+                  ? 'border-primary bg-primary/10 text-primary'
+                  : 'border-line text-muted hover:text-fg',
+              )}
+            >
+              <Icon name="Check" size={13} />
+              {t('feed.hideRead')}
+            </button>
+
+            <button
+              type="button"
+              disabled={feed.length === 0}
+              onClick={() => {
+                const tracks = feed.slice(0, 15).map((n) => ({
+                  id: n.id,
+                  title: n.title,
+                  subtitle: n.source.name,
+                  href: `/haber/${n.slug}`,
+                  audioUrl: audioUrlFor(n) || undefined,
+                  ttsText: cleanForTts(
+                    `${n.title}. ${(n.fullText && n.body?.length ? n.body : [n.excerpt]).join(' ')}`,
+                  ),
+                }))
+                startQueue(tracks, 0)
+              }}
+              className="flex items-center gap-1.5 rounded-full bg-primary px-3.5 py-1.5 text-[0.75rem] font-semibold text-primary-fg shadow-sm transition hover:opacity-90 disabled:opacity-40"
+            >
+              <Icon name="Headphones" size={14} />
+              Sırayla Dinle
+            </button>
+
+            <span className="ml-auto hidden items-center gap-1.5 text-[0.74rem] font-medium text-faint sm:flex">
+              <Icon name="TrendingUp" size={14} className="text-primary" />
+              {feed.length} güncel içerik
+            </span>
+          </section>
+
+          <StoryBar items={data ?? []} />
+          <PushBanner />
+
+          {/* BÖLÜM 3 — 3'lü Bayi & Sesli Bülten & Köşe Vitrini */}
+          <section className="mt-6 grid gap-3.5 md:grid-cols-3">
+            <Link
+              to="/gazete"
+              className="group relative flex items-center gap-4 overflow-hidden rounded-2xl border border-primary/30 bg-gradient-to-br from-primary/14 via-surface to-surface p-4 transition-all hover:-translate-y-0.5 hover:border-primary/60 hover:shadow-md"
+            >
+              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-primary text-primary-fg shadow-sm">
+                <Icon name="Newspaper" size={22} />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-[0.65rem] font-bold tracking-wider text-primary uppercase">
+                  Tam Sayı Bayi & Arşiv
+                </span>
+                <span className="font-editorial mt-0.5 block text-base font-bold text-fg">
+                  eGazete & Dergiler
+                </span>
+                <span className="block truncate text-[0.74rem] text-muted">
+                  68 tam sayı gazete, 27 dergi ve 81 il manşeti
+                </span>
+              </span>
+              <Icon
+                name="ArrowRight"
+                size={16}
+                className="shrink-0 text-primary transition-transform group-hover:translate-x-0.5"
+              />
+            </Link>
+
+            <Link
+              to="/podcast"
+              className="group flex items-center gap-4 rounded-2xl border border-line bg-surface p-4 transition-all hover:-translate-y-0.5 hover:border-accent/50 hover:shadow-md"
+            >
+              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-accent/15 text-accent">
+                <Icon name="Mic" size={22} />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-[0.65rem] font-bold tracking-wider text-accent uppercase">
+                  Ahenk Cep Sesli Bülten
+                </span>
+                <span className="font-editorial mt-0.5 block text-base font-bold text-fg">
+                  ZENPOD Günlük Özet
+                </span>
+                <span className="block truncate text-[0.74rem] text-muted">
+                  Yapay zeka, bilim ve kültür gündemi tek yayında
+                </span>
+              </span>
+              <Icon
+                name="ArrowRight"
+                size={16}
+                className="shrink-0 text-muted transition-transform group-hover:translate-x-0.5"
+              />
+            </Link>
+
+            <Link
+              to="/kose"
+              className="group flex items-center gap-4 rounded-2xl border border-line bg-surface p-4 transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md"
+            >
+              <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-surface-2 text-fg">
+                <Icon name="Feather" size={21} />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-[0.65rem] font-bold tracking-wider text-faint uppercase">
+                  Derinlemesine İnceleme
+                </span>
+                <span className="font-editorial mt-0.5 block text-base font-bold text-fg">
+                  Köşe Yazıları
+                </span>
+                <span className="block truncate text-[0.74rem] text-muted">
+                  Yazarlar, eleştiriler ve kültür-teknoloji yorumları
+                </span>
+              </span>
+              <Icon
+                name="ArrowRight"
+                size={16}
+                className="shrink-0 text-muted transition-transform group-hover:translate-x-0.5"
+              />
+            </Link>
+          </section>
+
+          {/* BÖLÜM 4 — Dergi Akışı + Sağ Sabit Editoryal Sütun */}
+          <section className="mt-9 grid gap-8 lg:grid-cols-[1fr_320px]">
+            <main className="min-w-0">
+              <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-line pb-3.5">
+                <div className="flex items-center gap-2.5">
+                  <span className="h-6 w-1.5 rounded-full bg-primary" />
+                  <h2 className="font-editorial text-2xl font-bold text-fg">
+                    Son Gelişmeler
+                  </h2>
+                </div>
+
+                {/* Yerinde Hızlı Kategori Süzgeci */}
+                <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setActiveCat('all')
+                      setLimit(PAGE_SIZE)
+                    }}
+                    className={clsx(
+                      'shrink-0 rounded-full px-3 py-1 text-[0.74rem] font-semibold transition',
+                      activeCat === 'all'
+                        ? 'bg-primary text-primary-fg'
+                        : 'bg-surface border border-line text-muted hover:text-fg',
+                    )}
+                  >
+                    Tümü
+                  </button>
+                  {categories.map((c) => (
+                    <button
+                      key={c.slug}
+                      type="button"
+                      onClick={() => {
+                        setActiveCat(c.slug)
+                        setLimit(PAGE_SIZE)
+                      }}
+                      className={clsx(
+                        'shrink-0 rounded-full px-3 py-1 text-[0.74rem] font-semibold transition',
+                        activeCat === c.slug
+                          ? 'bg-fg text-bg'
+                          : 'bg-surface border border-line text-muted hover:text-fg',
+                      )}
+                    >
+                      {c.name}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* Dergi Ritmi: her 6 kartta bir geniş yatay spotlight + 2 sütun editoryal ızgara */}
+              <div className="grid gap-5 sm:grid-cols-2">
+                {visible.map((n, idx) =>
+                  idx > 0 && idx % 6 === 0 ? (
+                    <div key={n.id} className="sm:col-span-2">
+                      <NewsCard item={n} variant="spotlight" lang={lang} />
+                    </div>
+                  ) : (
+                    <NewsCard key={n.id} item={n} variant="standard" lang={lang} />
+                  ),
+                )}
+              </div>
 
               {remaining > 0 && (
-                <div className="mt-6 flex flex-col items-center gap-2">
+                <div className="mt-8 flex flex-col items-center gap-2">
                   <button
                     type="button"
                     onClick={() => setLimit((v) => v + PAGE_SIZE)}
-                    className="rounded-full border border-line bg-surface px-6 py-2.5 text-sm font-semibold text-fg transition hover:bg-surface-2"
+                    className="rounded-full border border-line bg-surface px-7 py-2.5 text-sm font-semibold text-fg transition hover:border-primary/50 hover:bg-surface-2"
                   >
-                    Daha fazla göster
+                    Daha fazla haber yükle
                   </button>
-                  <span className="text-[0.71875rem] text-faint">
-                    {remaining} haber daha var
+                  <span className="text-[0.72rem] text-faint">
+                    {remaining} içerik daha seni bekliyor
                   </span>
                 </div>
               )}
-            </section>
+            </main>
 
-            {/* En çok okunanlar */}
-            <section className="mt-8">
-              <h2 className="mb-3 flex items-center gap-2 text-xl font-extrabold tracking-tight text-fg">
-                <Icon name="Flame" size={20} className="text-accent" />
-                {lang === 'tr' ? 'En çok okunanlar' : 'Most read'}
-              </h2>
-              <div className="rounded-xl border border-line bg-surface p-2">
-                {mostRead.slice(0, 6).map((n) => (
-                  <NewsCard key={n.id} item={n} variant="compact" lang={lang} />
-                ))}
+            {/* Sağ Editoryal Ray */}
+            <aside className="space-y-6">
+              <div className="sticky top-28 space-y-6">
+                {/* En Çok Okunanlar */}
+                <section className="rounded-2xl border border-line bg-surface p-5">
+                  <div className="mb-3 flex items-center gap-2 border-b border-line pb-2.5">
+                    <Icon name="Flame" size={17} className="text-primary" />
+                    <h3 className="font-editorial text-base font-bold text-fg">
+                      En Çok Okunanlar
+                    </h3>
+                  </div>
+                  <div className="divide-y divide-line-soft">
+                    {mostRead.slice(0, 6).map((n, i) => (
+                      <Link
+                        key={n.id}
+                        to={`/haber/${n.slug}`}
+                        className="group flex items-start gap-3 py-3 first:pt-1 last:pb-0"
+                      >
+                        <span className="font-editorial w-6 shrink-0 text-xl leading-none font-bold text-primary/65 group-hover:text-primary">
+                          0{i + 1}
+                        </span>
+                        <div className="min-w-0 flex-1">
+                          <h4 className="line-clamp-2x text-[0.83rem] leading-snug font-semibold text-fg transition-colors group-hover:text-primary">
+                            {n.title}
+                          </h4>
+                          <span className="mt-1 block text-[0.68rem] text-faint">
+                            {getCategory(n.category).name} · {shortRelative(n.publishedAt, lang)}
+                          </span>
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                </section>
+
+                {/* Kategori Dizini */}
+                <section className="rounded-2xl border border-line bg-surface p-5">
+                  <h3 className="font-editorial mb-3 border-b border-line pb-2.5 text-base font-bold text-fg">
+                    Bölümler
+                  </h3>
+                  <div className="space-y-1.5">
+                    {categories.map((c) => (
+                      <Link
+                        key={c.slug}
+                        to={`/kategori/${c.slug}`}
+                        className="group flex items-center justify-between rounded-xl px-2.5 py-2 text-[0.82rem] transition hover:bg-surface-2"
+                      >
+                        <span className="flex items-center gap-2.5 font-medium text-fg group-hover:text-primary">
+                          <span
+                            className="size-2 rounded-full"
+                            style={{ backgroundColor: c.color }}
+                          />
+                          {c.name}
+                        </span>
+                        <span className="tnum rounded-full bg-surface-2 px-2 py-0.5 text-[0.7rem] font-semibold text-muted">
+                          {categoryCounts[c.slug] || 0}
+                        </span>
+                      </Link>
+                    ))}
+                  </div>
+                </section>
               </div>
-            </section>
-          </main>
-        </div>
+            </aside>
+          </section>
+        </>
       )}
     </div>
   )

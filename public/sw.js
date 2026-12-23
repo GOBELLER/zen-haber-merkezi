@@ -1,7 +1,7 @@
 /**
  * Service worker: web push bildirimleri + çevrimdışı okuma.
  *
- * Bildirimler kullanıcı izin verdiğinde açılır; "MESEM'den yeni haber"
+ * Bildirimler kullanıcı izin verdiğinde açılır; yeni haber düştüğünde
  * gibi abonelikler CI tarafından gönderilir.
  */
 

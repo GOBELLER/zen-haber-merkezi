@@ -120,7 +120,7 @@ function articleMeta(a, site, api) {
     datePublished: a.published_at,
     dateModified: a.published_at,
     inLanguage: 'tr',
-    articleSection: CATEGORY_NAMES[a.category] ?? 'Eğitim',
+    articleSection: CATEGORY_NAMES[a.category] ?? 'Teknoloji',
     author: { '@type': 'Organization', name: 'ZEN Haber Merkezi' },
     publisher: {
       '@type': 'Organization',
@@ -204,7 +204,7 @@ function paragraphsOf(a) {
  * React uygulaması yüklenirken tarayıcıda (ve Google'da) metin hazır olur.
  */
 function prerenderArticle(a, site, api) {
-  const cat = CATEGORY_NAMES[a.category] ?? 'Eğitim'
+  const cat = CATEGORY_NAMES[a.category] ?? 'Teknoloji'
   const img = a.source_image
     ? a.source_image.startsWith('/img/')
       ? `${api}${a.source_image}`
@@ -242,7 +242,7 @@ function rssItem(a, site, api) {
       <link>${url}</link>
       <guid isPermaLink="true">${url}</guid>
       <pubDate>${pub}</pubDate>
-      <category>${esc(CATEGORY_NAMES[a.category] ?? 'Eğitim')}</category>
+      <category>${esc(CATEGORY_NAMES[a.category] ?? 'Teknoloji')}</category>
       <description>${esc(a.excerpt ?? '')}</description>${image ? `\n      <enclosure url="${esc(image)}" type="image/jpeg" length="0"/>` : ''}
     </item>`
 }
@@ -301,13 +301,13 @@ async function podcastFeed(env, site, api) {
     <title>${esc(PODCAST_TITLE)}</title>
     <link>${site}/podcast</link>
     <atom:link href="${site}/podcast.xml" rel="self" type="application/rss+xml"/>
-    <description>Eğitim gündeminden günün haberleri, sesli. ZEN Haber Merkezi'ni takip edin, yorumlarla destekleyin.</description>
+    <description>Yapay zeka, teknoloji, bilim, sinema, dizi, edebiyat ve kültür-sanat gündeminden günlük sesli bülten. ZEN Haber Merkezi.</description>
     <language>tr</language>
     <itunes:author>ZEN Haber Merkezi</itunes:author>
-    <itunes:summary>Eğitim gündeminden günün haberleri, sesli.</itunes:summary>
+    <itunes:summary>Yapay zeka, teknoloji, bilim, sinema, dizi, edebiyat ve kültür-sanat gündeminden günlük sesli bülten.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="${api}/icon-512.png"/>
-    <itunes:category text="Education"/>
+    <itunes:category text="Technology"/>
     <itunes:owner><itunes:name>ZEN Haber Merkezi</itunes:name></itunes:owner>
 ${items}
   </channel>
@@ -385,7 +385,7 @@ export default {
     const api = getApi(env)
 
     // TurkTicaret gibi yönlendirme servislerinin eklediği yinelenen eğik çizgileri temizle:
-    // Örneğin https://egitim.omerzen.workers.dev//sitemap.xml -> /sitemap.xml
+    // Örneğin https://zen-haber-merkezi.zenrecord.workers.dev//sitemap.xml -> /sitemap.xml
     const pathname = url.pathname.replace(/\/+/g, '/') || '/'
 
     // /api/* çağrılarını canlı API Worker'a doğrudan yönlendir (aynı domain üzerinde çalışır, CORS ve Failed to fetch hatasını tamamen önler)
@@ -416,7 +416,7 @@ export default {
         rssFeed(items, {
           title: 'ZEN Haber Merkezi',
           description:
-            'Mesleki eğitim, MESEM, MEB, Çorum eğitim ve yabancı eğitim gündeminden güncel haberler.',
+            'Yapay zeka, teknoloji, bilim, sinema, yabancı dizi, edebiyat ve kültür-sanat dünyasından güncel haberler.',
           link: site,
           self: `${site}/feed.xml`,
           api,
@@ -580,8 +580,8 @@ export default {
       const c = await findColumnArticle(env, decodeURIComponent(colArticle[1]))
       if (c) {
         meta = {
-          title: `${c.title} — ${c.author_name} | Eğitim Köşe Yazıları`,
-          description: c.excerpt || `${c.author_name} tarafından kaleme alınan eğitim köşe yazısı.`,
+          title: `${c.title} — ${c.author_name} | ZEN Haber Merkezi Köşe Yazıları`,
+          description: c.excerpt || `${c.author_name} tarafından kaleme alınan köşe yazısı.`,
           canonical: `${site}/kose/${c.slug}`,
           image: c.author_image || `${site}/icon-512.png`,
           type: 'article',

@@ -18,7 +18,6 @@ export const bus = {
 
 export const EVENTS = {
   openLogin: 'eh:open-login',
-  openAssistant: 'eh:open-assistant',
   /** payload: kategori slug'ı. Verilmezse haberi olan ilk kategori açılır. */
   openStories: 'eh:open-stories',
 } as const

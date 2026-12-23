@@ -94,10 +94,10 @@ function ColumnList() {
               Görüş, Analiz ve Yorum
             </div>
             <h1 className="mt-2 text-2xl font-black tracking-tight text-fg sm:text-3xl md:text-4xl">
-              Eğitim Köşe Yazıları
+              Köşe Yazıları
             </h1>
             <p className="mt-1 text-sm text-muted sm:text-base">
-              Türk ve dünya basınından eğitim gündemine dair köşe yazıları, uzman görüşleri ve makaleler
+              Teknoloji, bilim, sinema, edebiyat ve kültür-sanat dünyasından köşe yazıları, eleştiriler ve derinlemesine analizler
             </p>
           </div>
 

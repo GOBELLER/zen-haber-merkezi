@@ -5819,11 +5819,18 @@ export async function fetchAkdenizGazetesi() {
 }
 
 /** Eşzamanlı istek limitini aşmamak için görevleri küçük gruplar halinde çalıştırır */
-async function batchAll(tasks, batchSize = 6) {
+async function batchAll(tasks, batchSize = 6, timeoutMs = 14000) {
   const results = []
   for (let i = 0; i < tasks.length; i += batchSize) {
     const batch = tasks.slice(i, i + batchSize)
-    const res = await Promise.all(batch.map((fn) => fn()))
+    const res = await Promise.all(
+      batch.map((fn) =>
+        Promise.race([
+          Promise.resolve().then(() => fn()).catch(() => null),
+          new Promise((resolve) => setTimeout(() => resolve(null), timeoutMs)),
+        ]),
+      ),
+    )
     results.push(...res)
   }
   return results

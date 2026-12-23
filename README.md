@@ -33,6 +33,22 @@
   - `zen-haber-merkezi-audio` (`DB_AUDIO`) & `zen-haber-merkezi-audio-2` (`DB_AUDIO_2`): Sesli haber ve podcast MP3'leri
 - **D1 Kota Koruması:** `store.js` ve `columns.js` içinde akıllı ön-kontrol (`SELECT dedupe_key` ile değişmeyen satırlar yazılmaz), indeksli sütun koruması ve `index.js` bot filtresi aktiftir.
 - **Tekrarlayan Haber Koruması:** `worker/src/text.js` içindeki Türkçe kök tabanlı `isSameStory()` + Gemini sonrası çift geçişli filtreleme farklı kaynaklardaki aynı olayları eler.
+- **Ses Sentezi (Ahenk Cep):** `worker/models/ahenk-cep` (`student.pt`, `decoder.pt`, `ahenk_cep.py`) ve `worker/models/trnorm` yerel olarak gömülüdür. `worker/scripts/tts_generate.py` ve `worker/scripts/podcast_generate.py` doğrudan **Ahenk Cep** (48 kHz → 24 kHz MP3) kullanır.
+- **Tam Teşekküllü eGazete & Dergiler:** 68 tam sayı ulusal/yerel gazete, 27 dergi, 34+ ulusal manşet ve 81 il + Kıbrıs yerel manşet arşivi (`?fresh=1&wave=1..5` ile tüm dalgalar D1'e önbelleklenir).
+- **Özgün Arayüz:** Sumi mürekkebi & sıcak washi/terakota editoryal dergi teması, `public/logo.png` masthead logosu, Fraunces serif manşet tipografisi ve asimetrik 2-katmanlı vitrin. AI asistan modülü tamamen kaldırılmıştır.
+
+---
+
+## Android Mobil Uygulama Hazırlığı (API Sözleşmesi)
+Backend API tamamen mobil istemci dostu, CORS destekli JSON uç noktaları sunar:
+- `GET /api/news?limit=200` & `GET /api/news/:slug` — Kategorize haber akışı ve tam metin detayları
+- `GET /img/:key` — D1 görsel servisi (hızlı önbellekli)
+- `GET /api/gazeteler` — Tam sayı gazeteler (`tam_sayi`), dergiler (`dergiler`) ve günlük manşetler (`mansetler`)
+- `GET /api/gazete-arsiv?name=...&mode=list|resolve` — Çok günlük eGazete PDF/sayfa arşivi
+- `GET /api/mansetler` & `GET /api/mansetler?city=<il-slug>` — Ulusal + 81 il + Kıbrıs manşetleri
+- `GET /api/columns` — Köşe yazıları
+- `GET /api/podcast/episodes` & `GET /api/audio/:id` — Ahenk Cep sesli haberler ve ZENPOD bölümleri
+- `GET /api/health` — Sistem sağlığı ve canlı istatistikler
 
 ---
 

@@ -1,15 +1,14 @@
 """
 Seslendirme (TTS) metin hazırlığı.
 
-EMA Lightning'in metin ön işleyicisi (normalizer_tr) şunları yapar:
+Ahenk Cep'in metin ön işleyicisi (trnorm) şunları yapar:
   * virgül, nokta, iki nokta, noktalı virgül, ünlem, soru işareti, tırnak,
     parantez OLDUĞU GİBİ bırakılır — model bunları prozodi (duraklama)
     için kullanır. Bunlar SILINMEZ.
   * tire ("tire"), eğik çizgi ("eğik çizgi") gibi işaretleri SESLİ okur.
-    Bunlar sessiz harflerle değiştirilir.
+    Bunlar sessiz karşılıklarıyla değiştirilir.
   * sayı, tarih, saat, para, yüzde doğru okunur (dokunulmaz).
-  * kısaltmaları (ALES, KPSS...) harf harf okur. Bunlar açılımlarıyla
-    değiştirilir.
+  * kısaltmaları (AI, LLM, GPU, NASA...) doğal okunabilir karşılıklarıyla değiştirir.
 
 Aynı kuralların TypeScript karşılığı `src/lib/ttsText.ts` içindedir.
 """
@@ -18,23 +17,19 @@ import html
 import re
 
 # Kısaltmalar: sesli okunabilir açılımlarıyla değiştirilir.
-# (Model "ALES"i "a le e se" diye okuyor.)
 ACRONYMS = {
-    "MESEM": "Mesleki Eğitim Merkezi",
-    "MEB": "Milli Eğitim Bakanlığı",
-    "YÖK": "Yükseköğretim Kurulu",
-    "ÖSYM": "Öğrenci Seçme ve Yerleştirme Merkezi",
-    "ALES": "Akademik Personel ve Lisans Sınavı",
-    "KPSS": "Kamu Personeli Seçme Sınavı",
-    "YKS": "Yükseköğretim Kurulu Sınavı",
-    "TYT": "Temel Yerleştirme Testi",
-    "AYT": "Alan Yeterlilik Testi",
-    "LGS": "Liseye Geçiş Sınavı",
-    "AÖF": "Açıköğretim Fakültesi",
-    "TYT/AYT": "Temel ve Alan Yeterlilik Testleri",
-    "YKS/ALS": "Yükseköğretim Kurulu ve Alan Yeterlilik Sınavı",
     "T.C.": "Türkiye Cumhuriyeti",
-    "SGK": "Sosyal Güvenlik Kurumu",
+    "TÜBİTAK": "Tübitak",
+    "NASA": "Nasa",
+    "CERN": "Sörn",
+    "ESA": "Avrupa Uzay Ajansı",
+    "OPENAI": "Open Ey Ay",
+    "LLM": "büyük dil modeli",
+    "GPU": "grafik işlemci",
+    "CPU": "işlemci",
+    "API": "uygulama arayüzü",
+    "ABD": "Amerika Birleşik Devletleri",
+    "AB": "Avrupa Birliği",
 }
 
 # Yanlış telaffüz düzeltmeleri (küçük harfli eşleşme yapılır).

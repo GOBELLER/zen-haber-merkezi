@@ -19,14 +19,6 @@
 import { createD1Store, createMemoryStore, fromRow } from './src/store.js'
 import { handleGazeteArsiv } from './src/arsiv.js'
 import {
-  answer,
-  bumpQuota,
-  listMessages,
-  quotaOf,
-  saveMessage,
-  searchNews,
-} from './src/assistant.js'
-import {
   getGazeteler,
   getGztMansetler,
   getMansetlerIndex,
@@ -89,7 +81,7 @@ function ramClearPrefix(prefix) {
   }
 }
 function edgeCacheReq(cacheKey) {
-  return new Request(`https://cache.egitim.internal/${encodeURIComponent(cacheKey)}`, { method: 'GET' })
+  return new Request(`https://cache.zenhaber.internal/${encodeURIComponent(cacheKey)}`, { method: 'GET' })
 }
 
 async function getCachedValue({ cacheKey, ttlSec = 300, ramMs = 180_000, ctx, fetcher }) {
@@ -284,7 +276,7 @@ async function dispatchCollect(env) {
           accept: 'application/vnd.github+json',
           // GitHub REST API'si User-Agent başlığı olmadan isteği reddediyor
           // ("Request forbidden by administrative rules").
-          'user-agent': 'EgitimHaberleri-Worker',
+          'user-agent': 'ZENHaberMerkezi-Worker',
           'x-github-api-version': '2022-11-28',
           'content-type': 'application/json',
         },
@@ -437,7 +429,7 @@ export default {
     // Not: D1, BLOB sütununu normal sorguda sayı dizisi olarak döndürüyor;
     // new Response() onu boş gövdeye çeviriyor. Dönüş biçimi sürüme göre
     // değişebildiği için hepsini karşılayacak şekilde dönüştürüyoruz.
-    // Haber sesi (EMA Lightning ile üretilmiş MP3 - 7 veritabanı shard'ında aranır)
+    // Haber sesi (Ahenk Cep ile üretilmiş MP3 - ses veritabanı shard'larında aranır)
     if (url.pathname.startsWith('/api/audio/') && (request.method === 'GET' || request.method === 'HEAD')) {
       const id = decodeURIComponent(url.pathname.slice('/api/audio/'.length))
       const found = await findAudio(env, id)
@@ -1255,62 +1247,6 @@ export default {
       return reply(results, 200)
     }
 
-    /* ── Çorum Merkez Canlı Hava Durumu & Diyanet Namaz Vakitleri ────────── */
-    if (url.pathname === '/api/corum-live' && request.method === 'GET') {
-      try {
-        const nowMs = Date.now()
-        if (globalThis.__corumLiveCache && nowMs - globalThis.__corumLiveCache.ts < 10 * 60 * 1000) {
-          return reply(globalThis.__corumLiveCache.data, 200, {
-            'cache-control': 'public, max-age=600, stale-while-revalidate=1800',
-          })
-        }
-        const [weatherRes, prayerRes] = await Promise.all([
-          fetch(
-            'https://api.open-meteo.com/v1/forecast?latitude=40.5506&longitude=34.9556&current=temperature_2m,weather_code,is_day&daily=temperature_2m_max,temperature_2m_min,weather_code&timezone=Europe%2FIstanbul&forecast_days=1',
-            { headers: { 'user-agent': 'EgitimHaberleri/1.0' } },
-          ).then((r) => (r.ok ? r.json() : null)).catch(() => null),
-          fetch(
-            'https://api.aladhan.com/v1/timings?latitude=40.5506&longitude=34.9556&method=13',
-            { headers: { 'user-agent': 'EgitimHaberleri/1.0' } },
-          ).then((r) => (r.ok ? r.json() : null)).catch(() => null),
-        ])
-        const cleanHm = (s) => String(s || '').replace(/\s*\(.*\)$/, '').trim()
-        const t = prayerRes?.data?.timings || {}
-        const data = {
-          ok: true,
-          city: 'Çorum',
-          weather: weatherRes?.current
-            ? {
-                temp: Math.round(Number(weatherRes.current.temperature_2m)),
-                min: Math.round(Number(weatherRes.daily?.temperature_2m_min?.[0] ?? weatherRes.current.temperature_2m)),
-                max: Math.round(Number(weatherRes.daily?.temperature_2m_max?.[0] ?? weatherRes.current.temperature_2m)),
-                code: Number(weatherRes.current.weather_code ?? 0),
-                isDay: Number(weatherRes.current.is_day ?? 1) === 1,
-              }
-            : null,
-          prayer: t.Fajr
-            ? {
-                imsak: cleanHm(t.Fajr),
-                gunes: cleanHm(t.Sunrise),
-                ogle: cleanHm(t.Dhuhr),
-                ikindi: cleanHm(t.Asr),
-                aksam: cleanHm(t.Maghrib),
-                yatsi: cleanHm(t.Isha),
-              }
-            : null,
-          updatedAt: new Date().toISOString(),
-        }
-        if (data.weather || data.prayer) {
-          globalThis.__corumLiveCache = { ts: nowMs, data }
-        }
-        return reply(data, 200, {
-          'cache-control': 'public, max-age=600, stale-while-revalidate=1800',
-        })
-      } catch (err) {
-        return reply({ ok: false, error: String(err?.message ?? err) }, 502)
-      }
-    }
-
     /* ── Manşetler (Ulusal + 81 İl + Kıbrıs Yerel Gazeteleri) ───────────── */
     if (url.pathname === '/api/mansetler' && request.method === 'GET') {
       const city = (url.searchParams.get('city') || '').trim()
@@ -1654,50 +1590,6 @@ export default {
         return outResp
       } catch (err) {
         return reply({ error: `Görsel yüklenemedi: ${err.message}` }, 502)
-      }
-    }
-
-    /* ── ZEN Asistan ────────────────────────────────────────────────────── */
-    if (url.pathname === '/api/assistant/history' && request.method === 'GET') {
-      const user = await currentUser(request, env)
-      const userId = user
-        ? user.id
-        : 'guest_' + (request.headers.get('cf-connecting-ip') || 'anon').replace(/[^a-zA-Z0-9]/g, '_').slice(0, 32)
-      const [messages, quota] = await Promise.all([
-        listMessages(env, userId),
-        quotaOf(env, userId),
-      ])
-      return reply({ messages, quota })
-    }
-
-    if (url.pathname === '/api/assistant' && request.method === 'POST') {
-      try {
-        const user = await currentUser(request, env)
-        const userId = user
-          ? user.id
-          : 'guest_' + (request.headers.get('cf-connecting-ip') || 'anon').replace(/[^a-zA-Z0-9]/g, '_').slice(0, 32)
-        const payload = await request.json().catch(() => ({}))
-        const question = String(payload?.question ?? '').trim()
-        if (!question) return reply({ error: 'missing_question' }, 400)
-
-        const quota = await quotaOf(env, userId)
-        if (quota.remaining <= 0) return reply({ error: 'quota', quota }, 429)
-
-        const history = await listMessages(env, userId)
-        const archive = await searchNews(env, question)
-        const result = await answer(env, question, history, archive)
-        if (!result.text) {
-          console.error('[assistant] yanit alinamadi:', String(result.error ?? '').slice(0, 160))
-          return reply({ error: 'model_hatasi' }, 502)
-        }
-        await bumpQuota(env, userId)
-        await saveMessage(env, userId, 'user', question)
-        await saveMessage(env, userId, 'assistant', result.text, result.sources)
-        const after = await quotaOf(env, userId)
-        return reply({ text: result.text, sources: result.sources, quota: after })
-      } catch (err) {
-        console.error('[assistant error]', err)
-        return reply({ error: String(err?.message ?? err), stack: String(err?.stack ?? '') }, 500)
       }
     }
 

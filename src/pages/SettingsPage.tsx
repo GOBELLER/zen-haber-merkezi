@@ -235,7 +235,7 @@ export function SettingsPage() {
     const blob = new Blob([JSON.stringify(store, null, 2)], { type: 'application/json' })
     const a = document.createElement('a')
     a.href = URL.createObjectURL(blob)
-    a.download = 'egitim-haberleri-verilerim.json'
+    a.download = 'zen-haber-merkezi-verilerim.json'
     a.click()
     URL.revokeObjectURL(a.href)
     setToast(t('common.saved'))
@@ -455,7 +455,7 @@ export function SettingsPage() {
         </RowShell>
         <RowShell>
           <span className="min-w-0 flex-1 text-[0.875rem] text-fg">{t('legal.preparedBy')}</span>
-          <span className="text-[0.8125rem] font-semibold text-faint">OMERZEN</span>
+          <span className="text-[0.8125rem] font-semibold text-faint">ZEN Haber Merkezi</span>
         </RowShell>
       </Group>
 

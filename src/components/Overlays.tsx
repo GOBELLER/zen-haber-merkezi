@@ -5,29 +5,6 @@ import { useStore } from '../lib/store'
 import { getCategory } from '../data/categories'
 import { isConfigured, signInWithGoogle, getAuthError, subscribeAuthError } from '../lib/auth'
 
-export function AssistantOrb({ onClick }: { onClick: () => void }) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      aria-label="ZEN Asistan"
-      className="fixed right-4 bottom-4 z-40 grid size-12 place-items-center rounded-full border border-line bg-surface/90 text-fg shadow-xl backdrop-blur transition hover:bg-surface-2 active:scale-95 sm:right-6 sm:bottom-6 sm:size-14"
-    >
-      <svg viewBox="0 0 24 24" className="relative size-6 sm:size-7" fill="none" aria-hidden="true">
-        <circle cx="12" cy="12" r="9" stroke="currentColor" strokeWidth="1.5" opacity=".5" />
-        <circle cx="12" cy="12" r="3.2" fill="currentColor" />
-        <path
-          d="M12 3v3M12 18v3M3 12h3M18 12h3"
-          stroke="currentColor"
-          strokeWidth="1.5"
-          strokeLinecap="round"
-          opacity=".75"
-        />
-      </svg>
-    </button>
-  )
-}
-
 export function LoginModal({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { t } = useTranslation()
   const { setUser } = useStore()

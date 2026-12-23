@@ -4,8 +4,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { StoreProvider, useStore } from './lib/store'
 import { TopBar } from './components/TopBar'
 import { SideDrawer } from './components/SideDrawer'
-import { AssistantOrb, LoginModal } from './components/Overlays'
-import { AssistantPanel } from './components/AssistantPanel'
+import { LoginModal } from './components/Overlays'
 import { StoryHost } from './components/StoryHost'
 import { Footer, ScrollToTop } from './components/Footer'
 import { MiniPlayer } from './components/MiniPlayer'
@@ -129,15 +128,12 @@ function AuthBootstrap() {
 function Shell() {
   const [drawer, setDrawer] = useState(false)
   const [login, setLogin] = useState(false)
-  const [assistant, setAssistant] = useState(false)
   const [searchOpen, setSearchOpen] = useState(false)
 
   useEffect(() => {
     const offLogin = bus.on(EVENTS.openLogin, () => setLogin(true))
-    const offAssistant = bus.on(EVENTS.openAssistant, () => setAssistant(true))
     return () => {
       offLogin()
-      offAssistant()
     }
   }, [])
 
@@ -178,7 +174,6 @@ function Shell() {
       <TopBar
         onOpenDrawer={() => setDrawer(true)}
         onOpenLogin={() => setLogin(true)}
-        onOpenAssistant={() => setAssistant(true)}
         onOpenSearch={() => setSearchOpen(true)}
       />
       <SideDrawer open={drawer} onClose={() => setDrawer(false)} onOpenLogin={() => setLogin(true)} />
@@ -219,11 +214,9 @@ function Shell() {
 
       <Footer />
       <ScrollToTop />
-      <AssistantOrb onClick={() => setAssistant(true)} />
       <StoryHost />
       <MiniPlayer />
       <CommandSearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
-      {assistant && <AssistantPanel open onClose={() => setAssistant(false)} />}
       <LoginModal open={login} onClose={() => setLogin(false)} />
       <MobileTabBar />
     </div>

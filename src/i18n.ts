@@ -18,7 +18,6 @@ const tr = {
     settings: 'Ayarlar',
     bookmarks: 'Kaydedilenler',
     likes: 'Beğenilerim',
-    assistant: 'ZEN Asistan',
     menu: 'Menü',
     signIn: 'Giriş Yap',
     signOut: 'Çıkış',
@@ -126,20 +125,6 @@ const tr = {
     support: 'Yardım',
     about: 'Hakkında',
     version: 'Sürüm',
-  },
-  assistant: {
-    title: 'ZEN Kültür & Teknoloji Asistanı',
-    subtitle: 'Yapay zeka, bilim, sinema, dizi ve kültür gündeminde soru sor',
-    placeholder: 'Örn. Bu hafta yapay zeka ve sinema dünyasında neler öne çıktı?',
-    send: 'Gönder',
-    empty: 'Teknoloji, bilim, sinema ve edebiyat gündemini sor; güncel kaynaklardan yanıtlayayım',
-    examples: 'Örnek sorular',
-    sources: 'Kaynaklar',
-    thinking: 'Web’de aranıyor…',
-    freeNote: 'Bugün {{n}} / {{t}} soru hakkı kaldı',
-    signInTitle: 'Asistanı kullanmak için giriş yap',
-    signInDesc:
-      'Giriş yaptığında günlük 20 soru hakkın oluyor, yanıtlar güncel kaynaklardan geliyor ve sohbet geçmişin kayıt altında tutuluyor.',
   },
   cookie: {
     text: 'Deneyimini iyileştirmek ve anonim kullanım istatistikleri toplamak için çerez kullanıyoruz.',

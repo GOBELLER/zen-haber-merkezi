@@ -6,49 +6,49 @@
 
 :root,
 .dark {
-  /* ZEN Haber Merkezi — Derin gece laciverti & elektrik moru dergi teması */
-  --bg: #070911;
-  --surface: #0e121e;
-  --surface-2: #151b2c;
-  --surface-3: #1e263d;
-  --line: #232c45;
-  --line-soft: #171e31;
-  --fg: #f8fafc;
-  --muted: #94a3b8;
-  --faint: #64748b;
-  --accent: #f43f5e;
-  --accent-soft: #3b0d1f;
-  --primary: #8b5cf6;
+  /* ZEN Haber Merkezi — Sumi mürekkebi & sıcak bakır-terakota dergi teması */
+  --bg: #0e0d0c;
+  --surface: #171513;
+  --surface-2: #211e1b;
+  --surface-3: #2b2723;
+  --line: #302b26;
+  --line-soft: #221e1b;
+  --fg: #f4efe6;
+  --muted: #aea598;
+  --faint: #7d756b;
+  --accent: #4fb3a9;
+  --accent-soft: #143230;
+  --primary: #e06d44;
   --primary-fg: #ffffff;
-  --ring: rgba(139, 92, 246, 0.25);
-  --eh-logo-title: #f8fafc;
-  --eh-logo-cyan: #22d3ee;
-  --eh-logo-sub: #94a3b8;
-  --eh-grad-1: #8b5cf6;
-  --eh-grad-2: #22d3ee;
+  --ring: rgba(224, 109, 68, 0.28);
+  --eh-logo-title: #f4efe6;
+  --eh-logo-cyan: #4fb3a9;
+  --eh-logo-sub: #aea598;
+  --eh-grad-1: #e06d44;
+  --eh-grad-2: #4fb3a9;
 }
 
 .light {
-  /* Modern soğuk alçı beyazı & derin indigo editoryal ton */
-  --bg: #f6f8fc;
-  --surface: #ffffff;
-  --surface-2: #eef2f9;
-  --surface-3: #e2e8f4;
-  --line: #d6dfee;
-  --line-soft: #e8eef7;
-  --fg: #0f172a;
-  --muted: #475569;
-  --faint: #64748b;
-  --accent: #e11d48;
-  --accent-soft: #ffe4e6;
-  --primary: #6d28d9;
+  /* ZEN Haber Merkezi — Sıcak washi kağıdı & sumi-terakota editoryal tema */
+  --bg: #f6f3ec;
+  --surface: #fcfaf5;
+  --surface-2: #efeae0;
+  --surface-3: #e5ded1;
+  --line: #ddd5c7;
+  --line-soft: #ebe5da;
+  --fg: #181614;
+  --muted: #575148;
+  --faint: #847c70;
+  --accent: #1e4e5f;
+  --accent-soft: #dfecee;
+  --primary: #b34725;
   --primary-fg: #ffffff;
-  --ring: rgba(109, 40, 217, 0.16);
-  --eh-logo-title: #0f172a;
-  --eh-logo-cyan: #0891b2;
-  --eh-logo-sub: #475569;
-  --eh-grad-1: #7c3aed;
-  --eh-grad-2: #06b6d4;
+  --ring: rgba(179, 71, 37, 0.2);
+  --eh-logo-title: #181614;
+  --eh-logo-cyan: #1e4e5f;
+  --eh-logo-sub: #575148;
+  --eh-grad-1: #b34725;
+  --eh-grad-2: #1e4e5f;
 }
 
 .sepia,
@@ -125,6 +125,13 @@ h3,
 .font-display {
   letter-spacing: -0.025em;
   text-wrap: balance;
+}
+
+/* Dergi & manşet başlıkları için Fraunces optik serif */
+.font-editorial {
+  font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
 }
 
 /* Sayısal veriler hizalı görünsün (görüntülenme, tarih, etiket sayıları) */

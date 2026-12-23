@@ -4,33 +4,26 @@ import { Icon } from './Icon'
 import { useStore } from '../lib/store'
 import { bus, EVENTS } from '../lib/bus'
 
-// Beş düğme: profil ve giriş ayrı değil — giriş yapılmamışsa beşinci düğme
-// "Giriş" olur ve giriş penceresini açar.
 const TABS = [
-  { to: '/', label: 'Haberler', icon: 'Newspaper' as const, end: true },
+  { to: '/', label: 'Vitrin', icon: 'Sparkles' as const, end: true },
   { to: '/feed', label: 'Akış', icon: 'TrendingUp' as const, end: false },
+  { to: '/gazete', label: 'eGazete', icon: 'Newspaper' as const, end: false },
   { to: '/kategoriler', label: 'Kategoriler', icon: 'Compass' as const, end: false },
-  { to: '/ayarlar', label: 'Ayarlar', icon: 'Settings' as const, end: false },
 ]
 
-/**
- * Mobilde her sayfada erişilebilen sabit alt çubuk.
- * Sayfa içeriğinin altında kalmaması için gövdeye alt boşluk bırakılır.
- */
 export function MobileTabBar() {
   const { pathname } = useLocation()
   const { signedIn, user } = useStore()
 
-  // Hikâye oynatıcı tam ekran olduğu için çubuk gizlenir
   if (pathname.startsWith('/hikaye')) return null
 
   return (
     <nav
       aria-label="Alt gezinme"
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-line/60 bg-bg/55 backdrop-blur-xl backdrop-saturate-150 lg:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-bg/92 backdrop-blur-xl lg:hidden"
       style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
     >
-      <ul className="mx-auto flex w-full max-w-md items-stretch justify-between px-1 py-1.5">
+      <ul className="mx-auto flex w-full max-w-md items-stretch justify-between px-1.5 py-1.5">
         {TABS.map((tab) => (
           <li key={tab.to} className="min-w-0 flex-1">
             <NavLink
@@ -38,8 +31,8 @@ export function MobileTabBar() {
               end={tab.end}
               className={({ isActive }) =>
                 clsx(
-                  'flex flex-col items-center gap-0.5 rounded-lg px-0.5 py-1 text-[0.625rem] transition',
-                  isActive ? 'text-fg' : 'text-faint hover:text-muted',
+                  'flex flex-col items-center gap-0.5 rounded-xl px-1 py-1 text-[0.625rem] font-medium transition',
+                  isActive ? 'text-primary font-semibold' : 'text-faint hover:text-muted',
                 )
               }
             >
@@ -49,12 +42,16 @@ export function MobileTabBar() {
           </li>
         ))}
 
-        {/* Beşinci düğme: giriş yapıldıysa profil, yapılmadıysa giriş */}
         <li className="min-w-0 flex-1">
           {signedIn ? (
             <NavLink
               to="/profil"
-              className="flex flex-col items-center gap-0.5 rounded-lg px-0.5 py-1 text-[0.625rem] text-faint transition hover:text-muted"
+              className={({ isActive }) =>
+                clsx(
+                  'flex flex-col items-center gap-0.5 rounded-xl px-1 py-1 text-[0.625rem] font-medium transition',
+                  isActive ? 'text-primary font-semibold' : 'text-faint hover:text-muted',
+                )
+              }
             >
               {user?.avatarUrl ? (
                 <img
@@ -64,7 +61,7 @@ export function MobileTabBar() {
                   referrerPolicy="no-referrer"
                 />
               ) : (
-                <span className="grid size-[18px] place-items-center rounded-full bg-fg text-[0.5625rem] font-bold text-bg">
+                <span className="grid size-[18px] place-items-center rounded-full bg-primary text-[0.5625rem] font-bold text-primary-fg">
                   {(user?.name || user?.email || '?').trim().charAt(0).toLocaleUpperCase('tr')}
                 </span>
               )}
@@ -74,7 +71,7 @@ export function MobileTabBar() {
             <button
               type="button"
               onClick={() => bus.emit(EVENTS.openLogin)}
-              className="flex w-full flex-col items-center gap-0.5 rounded-lg px-0.5 py-1 text-[0.625rem] text-faint transition hover:text-muted"
+              className="flex w-full flex-col items-center gap-0.5 rounded-xl px-1 py-1 text-[0.625rem] font-medium text-faint transition hover:text-muted"
             >
               <Icon name="User" size={18} />
               <span className="max-w-full truncate">Giriş</span>

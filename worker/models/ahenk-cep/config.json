@@ -1,0 +1,18 @@
+{
+  "model_type": "ahenk-cep",
+  "architecture": "ema-lightning",
+  "sample_rate": 48000,
+  "voice": "f022 (designed, synthetic; not a real person)",
+  "license": "cc-by-4.0",
+  "python": {
+    "files": [
+      "student.pt",
+      "decoder.pt",
+      "ahenk_cep.py"
+    ]
+  },
+  "onnx": {
+    "manifest": "onnx/ahenk-cep.json"
+  },
+  "note": "Small descriptor of this repo's files. The Hub also counts downloads of the model from requests to this file."
+}

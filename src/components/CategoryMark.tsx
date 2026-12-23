@@ -49,7 +49,7 @@ const PATHS: Record<MarkName, React.ReactNode> = {
       <path d="M12 3.4v2.2M12 18.4v2.2M20.6 12h-2.2M5.6 12H3.4M18.1 5.9l-1.6 1.6M7.5 16.5l-1.6 1.6M18.1 18.1l-1.6-1.6M7.5 7.5 5.9 5.9" />
     </>
   ),
-  // MESEM — topluluk
+  // Topluluk
   community: (
     <>
       <circle cx="12" cy="8" r="3" />
@@ -58,7 +58,7 @@ const PATHS: Record<MarkName, React.ReactNode> = {
       <circle cx="19" cy="10.2" r="1.6" />
     </>
   ),
-  // MEB — kurumsal bina
+  // Kurumsal bina
   institution: (
     <>
       <path d="M3 9.6 12 4.2l9 5.4" />
