@@ -1,0 +1,48 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zen-haber-merkezi-api",
+  "main": "index.js",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "triggers": {
+    "crons": [
+      "0 */3 * * *",
+      "*/15 5-9 * * *",
+      "0 12,18,22 * * *"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "zen-haber-merkezi",
+      "database_id": "b4ea1ad4-1121-4ced-b144-5afdfa27f20b",
+      "migrations_dir": "migrations"
+    },
+    {
+      "binding": "DB_IMAGES",
+      "database_name": "zen-haber-merkezi-images",
+      "database_id": "f0d45dec-e173-49c7-9cf3-48baf6f4dd38",
+      "migrations_dir": "migrations-images"
+    },
+    {
+      "binding": "DB_IMAGES_2",
+      "database_name": "zen-haber-merkezi-images-2",
+      "database_id": "01f4ffc8-e0a5-450e-9d26-32e66c36629f"
+    },
+    {
+      "binding": "DB_AUDIO",
+      "database_name": "zen-haber-merkezi-audio",
+      "database_id": "6d37367c-2393-4635-b217-870194cb22bd",
+      "migrations_dir": "migrations-audio"
+    },
+    {
+      "binding": "DB_AUDIO_2",
+      "database_name": "zen-haber-merkezi-audio-2",
+      "database_id": "0e40b451-837d-4c8c-982e-af943a0329b0"
+    }
+  ],
+  "vars": {
+    "SITE_URL": "https://zen-haber-merkezi.zenrecord.workers.dev",
+    "GH_REPO": "GOBELLER/zen-haber-merkezi"
+  }
+}

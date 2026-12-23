@@ -1,0 +1,27 @@
+{
+  "name": "ZEN Haber Merkezi",
+  "short_name": "ZEN Haber",
+  "description": "Yapay zeka, teknoloji, bilim, sinema, yabancı dizi, edebiyat ve kültür sanat haberleri.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070911",
+  "theme_color": "#8b5cf6",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

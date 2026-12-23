@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zen-haber-merkezi",
+  "compatibility_date": "2026-10-12",
+  "observability": {
+    "enabled": true
+  },
+  "main": "public/_worker.js",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "zen-haber-merkezi",
+      "database_id": "b4ea1ad4-1121-4ced-b144-5afdfa27f20b"
+    },
+    {
+      "binding": "DB_AUDIO",
+      "database_name": "zen-haber-merkezi-audio",
+      "database_id": "6d37367c-2393-4635-b217-870194cb22bd"
+    },
+    {
+      "binding": "DB_AUDIO_2",
+      "database_name": "zen-haber-merkezi-audio-2",
+      "database_id": "0e40b451-837d-4c8c-982e-af943a0329b0"
+    }
+  ],
+  "vars": {
+    "SITE_URL": "https://zen-haber-merkezi.zenrecord.workers.dev",
+    "API_URL": "https://zen-haber-merkezi-api.zenrecord.workers.dev"
+  }
+}

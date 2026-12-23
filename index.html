@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('eh.state.v1');
+          var s = raw ? JSON.parse(raw) : {};
+          var t = s.theme || 'system';
+          if (t === 'system') {
+            var m = window.matchMedia ? window.matchMedia('(prefers-color-scheme: light)') : null;
+            t = (m && m.matches) ? 'light' : 'dark';
+          }
+          var root = document.documentElement;
+          root.classList.remove('dark', 'light', 'sepia');
+          root.classList.add(t);
+          root.dataset.theme = t;
+          if (s.readerFont) root.dataset.readerFont = s.readerFont;
+          if (s.readerWidth) root.dataset.readerWidth = s.readerWidth;
+          if (s.readerLine) root.dataset.readerLine = s.readerLine;
+          var pct = { '1': 100, '1.25': 106, '1.5': 112 }[s.fontScale] || 100;
+          if (pct !== 100) root.style.fontSize = pct + '%';
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=Kite+One&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <title>ZEN Haber Merkezi — Yapay Zeka, Teknoloji, Bilim, Sinema, Dizi ve Kültür Sanat</title>
+    <meta name="description" content="Yapay zeka, teknoloji, bilim, sinema, yabancı dizi, edebiyat ve kültür sanat dünyasından yerli ve yabancı kaynaklardan derlenen güncel haberler." />
+    <link rel="canonical" href="https://zen-haber-merkezi.zenrecord.workers.dev/" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/app-icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <meta name="theme-color" content="#070911" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="ZEN Haber Merkezi" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ZEN Haber Merkezi" />
+    <meta property="og:title" content="ZEN Haber Merkezi — Yapay Zeka, Teknoloji, Bilim ve Kültür Sanat" />
+    <meta property="og:description" content="Yapay zeka, teknoloji, bilim, sinema, yabancı dizi, edebiyat ve kültür sanat gündemi." />
+    <meta property="og:url" content="https://zen-haber-merkezi.zenrecord.workers.dev/" />
+    <meta property="og:image" content="https://zen-haber-merkezi-api.zenrecord.workers.dev/icon-512.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ZEN Haber Merkezi — Yapay Zeka, Teknoloji, Bilim ve Kültür Sanat" />
+    <meta name="twitter:description" content="Yapay zeka, teknoloji, bilim, sinema, yabancı dizi, edebiyat ve kültür sanat gündemi." />
+    <meta name="twitter:image" content="https://zen-haber-merkezi-api.zenrecord.workers.dev/icon-512.png" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "ZEN Haber Merkezi",
+        "url": "https://zen-haber-merkezi.zenrecord.workers.dev/",
+        "description": "Yapay zeka, teknoloji, bilim, sinema, yabancı dizi, edebiyat ve kültür sanat haberleri.",
+        "inLanguage": "tr",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://zen-haber-merkezi.zenrecord.workers.dev/ara?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+  </head>
+  <body class="min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
