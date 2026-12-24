@@ -299,6 +299,41 @@ export function AudioQueueProvider({ children }: { children: ReactNode }) {
     setProgress(0)
   }, [cleanupBlobs])
 
+  // Kilit ekranı ve kulaklık tuşları için MediaSession API entegrasyonu
+  useEffect(() => {
+    if (typeof navigator === 'undefined' || !('mediaSession' in navigator)) return
+    const currentTrack = tracks[index] ?? null
+    if (!currentTrack) {
+      try { navigator.mediaSession.metadata = null } catch {}
+      return
+    }
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: currentTrack.title,
+        artist: currentTrack.subtitle || 'ZEN Haber Merkezi',
+        album: 'Günün Sesli Bülteni',
+        artwork: [
+          { src: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: '/icon-512.png', sizes: '512x512', type: 'image/png' },
+        ],
+      })
+      navigator.mediaSession.setActionHandler('play', () => {
+        if (!playing) togglePlay()
+      })
+      navigator.mediaSession.setActionHandler('pause', () => {
+        if (playing) togglePlay()
+      })
+      navigator.mediaSession.setActionHandler('nexttrack', next)
+      navigator.mediaSession.setActionHandler('previoustrack', prev)
+      navigator.mediaSession.setActionHandler('seekto', (details) => {
+        const el = audioRef.current
+        if (el && typeof details.seekTime === 'number' && Number.isFinite(el.duration)) {
+          el.currentTime = Math.max(0, Math.min(el.duration, details.seekTime))
+        }
+      })
+    } catch {}
+  }, [tracks, index, playing, togglePlay, next, prev])
+
   return (
     <Ctx.Provider
       value={{

@@ -13,6 +13,7 @@ import { NewsCard } from '../components/NewsCard'
 import { Cover } from '../components/Cover'
 import { StoryBar } from '../components/StoryBar'
 import { PushBanner } from '../components/PushBanner'
+import { BreakingTicker } from '../components/BreakingTicker'
 import { Icon } from '../components/Icon'
 import { shortRelative, type Lang } from '../lib/format'
 
@@ -188,12 +189,28 @@ export function HomePage() {
   const { t, i18n } = useTranslation()
   const lang = i18n.language === 'en' ? 'en' : 'tr'
   const { data, isLoading } = useAllNews()
-  const { feedMode, setFeedMode, followed, likes, hideRead, readMarks, setHideRead, signedIn } =
+  const { feedMode, setFeedMode, setViewMode, followed, likes, hideRead, readMarks, setHideRead, signedIn } =
     useStore()
   const { startQueue } = useAudioQueue()
   const { data: interests = [] } = useInterests(signedIn)
   const [activeCat, setActiveCat] = useState<string>('all')
   const [limit, setLimit] = useState(PAGE_SIZE)
+  const [seenIds, setSeenIds] = useState<Set<string> | null>(null)
+
+  useEffect(() => {
+    setViewMode('vitrin')
+  }, [setViewMode])
+
+  useEffect(() => {
+    if (data?.length && !seenIds) {
+      setSeenIds(new Set(data.map((n) => n.id)))
+    }
+  }, [data, seenIds])
+
+  const newNewsCount = useMemo(() => {
+    if (!data?.length || !seenIds) return 0
+    return data.filter((n) => !seenIds.has(n.id)).length
+  }, [data, seenIds])
 
   const list = useMemo(() => {
     if (!data) return []
@@ -261,7 +278,15 @@ export function HomePage() {
         </div>
       ) : (
         <>
-          {/* BÖLÜM 1 — Tam Genişlik Dergi Manşet Bento */}
+          {/* BÖLÜM 1 — Son Dakika Şeridi + Tam Genişlik Dergi Manşet Bento */}
+          <BreakingTicker
+            items={data ?? []}
+            lang={lang}
+            newCount={newNewsCount}
+            onRefresh={() => {
+              if (data?.length) setSeenIds(new Set(data.map((n) => n.id)))
+            }}
+          />
           <section className="grid gap-5 lg:grid-cols-12">
             <div className="lg:col-span-8">
               <HeroCarousel items={heroItems} lang={lang} />
@@ -293,8 +318,8 @@ export function HomePage() {
                       to={`/haber/${n.slug}`}
                       className="group flex items-start gap-3 py-3 first:pt-1 last:pb-0"
                     >
-                      <span className="font-editorial w-6 shrink-0 pt-0.5 text-lg leading-none font-bold text-primary/70">
-                        0{idx + 1}
+                      <span className="font-editorial tnum w-5 shrink-0 pt-0.5 text-right text-lg leading-none font-bold text-primary/70">
+                        {idx + 1}
                       </span>
                       <div className="min-w-0 flex-1">
                         <span
@@ -365,7 +390,10 @@ export function HomePage() {
               type="button"
               disabled={feed.length === 0}
               onClick={() => {
-                const tracks = feed.slice(0, 15).map((n) => ({
+                const withAudio = feed.filter((n) => n.hasAudio)
+                const withoutAudio = feed.filter((n) => !n.hasAudio)
+                const playlist = [...withAudio, ...withoutAudio].slice(0, 10)
+                const tracks = playlist.map((n) => ({
                   id: n.id,
                   title: n.title,
                   subtitle: n.source.name,
@@ -380,7 +408,7 @@ export function HomePage() {
               className="flex items-center gap-1.5 rounded-full bg-primary px-3.5 py-1.5 text-[0.75rem] font-semibold text-primary-fg shadow-sm transition hover:opacity-90 disabled:opacity-40"
             >
               <Icon name="Headphones" size={14} />
-              Sırayla Dinle
+              Günün Bülteni (10)
             </button>
 
             <span className="ml-auto hidden items-center gap-1.5 text-[0.74rem] font-medium text-faint sm:flex">
@@ -566,8 +594,8 @@ export function HomePage() {
                         to={`/haber/${n.slug}`}
                         className="group flex items-start gap-3 py-3 first:pt-1 last:pb-0"
                       >
-                        <span className="font-editorial w-6 shrink-0 text-xl leading-none font-bold text-primary/65 group-hover:text-primary">
-                          0{i + 1}
+                        <span className="font-editorial tnum w-5 shrink-0 text-right text-xl leading-none font-bold text-primary/65 group-hover:text-primary">
+                          {i + 1}
                         </span>
                         <div className="min-w-0 flex-1">
                           <h4 className="line-clamp-2x text-[0.83rem] leading-snug font-semibold text-fg transition-colors group-hover:text-primary">

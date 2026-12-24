@@ -80,10 +80,11 @@ function AuthBootstrap() {
       }
 
       if (session) {
-        // workers.dev adresinde oturum açıldıysa ama asıl alan adı zen-haber-merkezi.zenrecord.workers.dev ise:
-        // Oturumu zen-haber-merkezi.zenrecord.workers.dev'ye güvenle aktar!
-        const isWorkersDev = window.location.hostname.endsWith('workers.dev')
-        if (isWorkersDev && session.accessToken) {
+        // Başka bir preview workers.dev adresinde oturum açıldıysa asıl alan adına güvenle aktar.
+        const isOtherWorkersDev =
+          window.location.hostname.endsWith('workers.dev') &&
+          window.location.hostname !== 'zen-haber-merkezi.zenrecord.workers.dev'
+        if (isOtherWorkersDev && session.accessToken) {
           const nextTarget = new URLSearchParams(window.location.search).get('next') || '/profil'
           const transferUrl = `https://zen-haber-merkezi.zenrecord.workers.dev/giris#access_token=${encodeURIComponent(session.accessToken)}&refresh_token=${encodeURIComponent(session.refreshToken || '')}&next=${encodeURIComponent(nextTarget)}`
           window.location.replace(transferUrl)

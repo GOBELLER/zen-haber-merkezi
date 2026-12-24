@@ -75,21 +75,84 @@ function Feed({ items, lang }: { items: import('../types').NewsItem[]; lang: 'tr
   )
 }
 
+import { Cover } from '../components/Cover'
+import { shortRelative } from '../lib/format'
+
+function CategoryFeedCard({ item, lang }: { item: import('../types').NewsItem; lang: 'tr' | 'en' }) {
+  const { likes, bookmarks, toggleLike, toggleBookmark } = useStore()
+  const liked = likes.includes(item.id)
+  const saved = bookmarks.includes(item.id)
+  return (
+    <Link
+      to={`/haber/${item.slug}`}
+      className="gold-beam-card group block overflow-hidden rounded-2xl border border-line bg-surface p-4 transition-all duration-200 hover:-translate-y-0.5 hover:bg-surface-2 hover:shadow-md"
+    >
+      <div className="relative aspect-[16/9] overflow-hidden rounded-xl bg-surface-2">
+        <Cover
+          id={item.id}
+          category={item.category}
+          image={item.source.image}
+          className="absolute inset-0 size-full transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+        />
+      </div>
+      <h3 className="mt-3 line-clamp-3x text-[0.95rem] leading-snug font-semibold text-fg transition-colors group-hover:text-primary">
+        {item.title}
+      </h3>
+      <p className="mt-1.5 line-clamp-2x text-[0.8rem] leading-relaxed text-muted">
+        {item.excerpt}
+      </p>
+      <div className="mt-3 flex items-center justify-between gap-2 text-[0.72rem] text-faint">
+        <div className="flex items-center gap-1">
+          <button
+            type="button"
+            aria-label="Beğen"
+            onClick={(e) => { e.preventDefault(); e.stopPropagation(); toggleLike(item.id) }}
+            className={clsx('flex items-center gap-1 rounded-full px-2 py-1 transition hover:bg-surface-3', liked ? 'text-accent' : 'text-muted')}
+          >
+            <Icon name="Heart" size={14} fill={liked ? 'currentColor' : 'none'} />
+            <span className="tnum">{item.likes + (liked ? 1 : 0)}</span>
+          </button>
+          <button
+            type="button"
+            aria-label="Kaydet"
+            onClick={(e) => { e.preventDefault(); e.stopPropagation(); toggleBookmark(item.id) }}
+            className={clsx('grid size-7 place-items-center rounded-full transition hover:bg-surface-3', saved ? 'text-primary' : 'text-muted')}
+          >
+            <Icon name="Bookmark" size={14} fill={saved ? 'currentColor' : 'none'} />
+          </button>
+        </div>
+        <span className="tnum">{item.source.name} · {shortRelative(item.publishedAt, lang)}</span>
+      </div>
+    </Link>
+  )
+}
+
 export function CategoryPage() {
   const { slug } = useParams()
   const { t, i18n } = useTranslation()
   const lang = i18n.language === 'en' ? 'en' : 'tr'
   const cat = getCategory(slug ?? '')
   const { items } = useFeed({ category: slug })
-  const { followed, toggleFollow } = useStore()
+  const { followed, toggleFollow, viewMode, setViewMode } = useStore()
   const on = followed.includes(cat.slug)
+  const [limit, setLimit] = useState(18)
 
   useEffect(() => {
     document.title = `${cat.name} — ZEN Haber Merkezi`
+    setLimit(18)
   }, [cat.name])
 
+  const hero = items[0]
+  const pickItems = items.slice(1, 5)
+  const rest = items.slice(5)
+  const visibleRest = rest.slice(0, limit)
+  const mostRead = useMemo(
+    () => [...items].sort((a, b) => (b.views || 0) - (a.views || 0)).slice(0, 6),
+    [items],
+  )
+
   return (
-    <div className="mx-auto max-w-[1000px] px-3 pb-16 sm:px-4">
+    <div className={clsx('mx-auto px-3 pt-5 pb-16 sm:px-5', viewMode === 'vitrin' ? 'max-w-[1440px]' : 'max-w-[820px]')}>
       <PageHeader
         title={cat.name}
         subtitle={`${items.length} haber`}
@@ -108,22 +171,187 @@ export function CategoryPage() {
             <Icon name={on ? 'Check' : 'Plus'} size={14} />
             {on ? t('feed.modeFollowing') : t('feed.emptyCta')}
           </button>
-          {categories
-            .filter((c) => c.slug !== cat.slug)
-            .slice(0, 8)
-            .map((c) => (
-              <Link
-                key={c.slug}
-                to={`/kategori/${c.slug}`}
-                className="flex items-center gap-1.5 rounded-full border border-line px-3 py-1.5 text-[0.75rem] text-muted transition hover:bg-surface-2 hover:text-fg"
-              >
-                <CategoryMark mark={c.mark} color={c.color} size={12} strokeWidth={1.8} />
-                {c.name}
-              </Link>
-            ))}
+
+          <div className="ml-auto flex items-center gap-1 rounded-full border border-line bg-surface p-0.5">
+            <button
+              type="button"
+              onClick={() => setViewMode('vitrin')}
+              className={clsx(
+                'flex items-center gap-1 rounded-full px-3 py-1 text-[0.74rem] font-semibold transition',
+                viewMode === 'vitrin' ? 'bg-primary text-primary-fg shadow-sm' : 'text-muted hover:text-fg',
+              )}
+            >
+              <Icon name="Sparkles" size={12} />
+              Vitrin
+            </button>
+            <button
+              type="button"
+              onClick={() => setViewMode('akis')}
+              className={clsx(
+                'flex items-center gap-1 rounded-full px-3 py-1 text-[0.74rem] font-semibold transition',
+                viewMode === 'akis' ? 'bg-primary text-primary-fg shadow-sm' : 'text-muted hover:text-fg',
+              )}
+            >
+              <Icon name="ListFilter" size={12} />
+              Akış
+            </button>
+          </div>
         </div>
       </PageHeader>
-      <Feed items={items} lang={lang} />
+
+      {items.length === 0 ? (
+        <div className="py-20 text-center">
+          <p className="text-sm text-muted">{t('feed.empty')}</p>
+        </div>
+      ) : viewMode === 'akis' ? (
+        <div className="space-y-4">
+          {items.slice(0, limit + 6).map((n) => (
+            <CategoryFeedCard key={n.id} item={n} lang={lang} />
+          ))}
+          {items.length > limit + 6 && (
+            <div className="flex justify-center pt-4">
+              <button
+                type="button"
+                onClick={() => setLimit((v) => v + 18)}
+                className="rounded-full border border-line bg-surface px-7 py-2.5 text-sm font-semibold text-fg transition hover:border-primary/50 hover:bg-surface-2"
+              >
+                Daha fazla göster
+              </button>
+            </div>
+          )}
+        </div>
+      ) : (
+        <>
+          {hero && (
+            <section className="grid gap-5 lg:grid-cols-12">
+              <div className="lg:col-span-8">
+                <NewsCard item={hero} variant="hero" lang={lang} />
+              </div>
+              <aside className="flex flex-col rounded-2xl border border-line bg-surface p-4 sm:p-5 lg:col-span-4">
+                <div className="mb-3 flex items-center gap-2 border-b border-line pb-3">
+                  <span className="h-4 w-1 rounded-full" style={{ backgroundColor: cat.color }} />
+                  <h2 className="font-editorial text-base font-bold text-fg">
+                    {cat.name} Seçkisi
+                  </h2>
+                </div>
+                <div className="flex flex-1 flex-col divide-y divide-line-soft">
+                  {pickItems.map((n, idx) => (
+                    <Link
+                      key={n.id}
+                      to={`/haber/${n.slug}`}
+                      className="group flex items-start gap-3 py-3 first:pt-1 last:pb-0"
+                    >
+                      <span className="font-editorial tnum w-5 shrink-0 pt-0.5 text-right text-lg leading-none font-bold text-primary/70">
+                        {idx + 1}
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <h3 className="font-editorial line-clamp-2x text-[0.9rem] leading-snug font-bold text-fg transition-colors group-hover:text-primary">
+                          {n.title}
+                        </h3>
+                        <span className="mt-1 block text-[0.68rem] text-faint">
+                          {n.source.name} · {shortRelative(n.publishedAt, lang)}
+                        </span>
+                      </div>
+                      <div className="size-16 shrink-0 overflow-hidden rounded-xl bg-surface-2">
+                        <Cover
+                          id={n.id}
+                          category={n.category}
+                          image={n.source.image}
+                          className="size-full transition-transform duration-300 group-hover:scale-105"
+                          showIcon={false}
+                        />
+                      </div>
+                    </Link>
+                  ))}
+                </div>
+              </aside>
+            </section>
+          )}
+
+          {visibleRest.length > 0 && (
+            <section className="mt-8 grid gap-8 lg:grid-cols-[1fr_300px]">
+              <div className="min-w-0">
+                <div className="grid gap-5 sm:grid-cols-2">
+                  {visibleRest.map((n, idx) =>
+                    idx > 0 && idx % 6 === 0 ? (
+                      <div key={n.id} className="sm:col-span-2">
+                        <NewsCard item={n} variant="spotlight" lang={lang} />
+                      </div>
+                    ) : (
+                      <NewsCard key={n.id} item={n} variant="standard" lang={lang} />
+                    ),
+                  )}
+                </div>
+                {rest.length > visibleRest.length && (
+                  <div className="mt-8 flex justify-center">
+                    <button
+                      type="button"
+                      onClick={() => setLimit((v) => v + 18)}
+                      className="rounded-full border border-line bg-surface px-7 py-2.5 text-sm font-semibold text-fg transition hover:border-primary/50 hover:bg-surface-2"
+                    >
+                      Daha fazla haber yükle
+                    </button>
+                  </div>
+                )}
+              </div>
+
+              <aside className="space-y-6">
+                <div className="sticky top-28 space-y-6">
+                  <section className="rounded-2xl border border-line bg-surface p-5">
+                    <div className="mb-3 flex items-center gap-2 border-b border-line pb-2.5">
+                      <Icon name="Flame" size={17} className="text-primary" />
+                      <h3 className="font-editorial text-base font-bold text-fg">
+                        En Çok Okunanlar
+                      </h3>
+                    </div>
+                    <div className="divide-y divide-line-soft">
+                      {mostRead.map((n, i) => (
+                        <Link
+                          key={n.id}
+                          to={`/haber/${n.slug}`}
+                          className="group flex items-start gap-3 py-3 first:pt-1 last:pb-0"
+                        >
+                          <span className="font-editorial tnum w-5 shrink-0 text-right text-xl leading-none font-bold text-primary/65 group-hover:text-primary">
+                            {i + 1}
+                          </span>
+                          <div className="min-w-0 flex-1">
+                            <h4 className="line-clamp-2x text-[0.83rem] leading-snug font-semibold text-fg transition-colors group-hover:text-primary">
+                              {n.title}
+                            </h4>
+                            <span className="mt-1 block text-[0.68rem] text-faint">
+                              {n.source.name} · {shortRelative(n.publishedAt, lang)}
+                            </span>
+                          </div>
+                        </Link>
+                      ))}
+                    </div>
+                  </section>
+
+                  <section className="rounded-2xl border border-line bg-surface p-5">
+                    <h3 className="font-editorial mb-3 border-b border-line pb-2.5 text-base font-bold text-fg">
+                      Diğer Bölümler
+                    </h3>
+                    <div className="space-y-1">
+                      {categories
+                        .filter((c) => c.slug !== cat.slug)
+                        .map((c) => (
+                          <Link
+                            key={c.slug}
+                            to={`/kategori/${c.slug}`}
+                            className="flex items-center gap-2.5 rounded-xl px-2.5 py-2 text-[0.82rem] font-medium text-fg transition hover:bg-surface-2 hover:text-primary"
+                          >
+                            <span className="size-2 rounded-full" style={{ backgroundColor: c.color }} />
+                            {c.name}
+                          </Link>
+                        ))}
+                    </div>
+                  </section>
+                </div>
+              </aside>
+            </section>
+          )}
+        </>
+      )}
     </div>
   )
 }

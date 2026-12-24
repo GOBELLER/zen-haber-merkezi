@@ -114,17 +114,31 @@ export function AudioReader({ item, className }: { item: NewsItem; className?: s
     const el = audioRef.current
     if (!el) return
 
+    const resumeKey = `zen_audio_pos_${item.id}`
+
     const onTimeUpdate = () => {
       setCurrentTime(el.currentTime)
       const d = el.duration || duration || item.audioDuration || 0
       if (d > 0) setProgress(Math.min(1, Math.max(0, el.currentTime / d)))
+      if (el.currentTime >= 10 && d > 20 && el.currentTime < d - 5) {
+        try { localStorage.setItem(resumeKey, String(Math.floor(el.currentTime))) } catch {}
+      }
     }
     const onLoadedMetadata = () => {
       if (Number.isFinite(el.duration) && el.duration > 0) {
         setDuration(el.duration)
+        try {
+          const saved = Number(localStorage.getItem(resumeKey) || 0)
+          if (saved >= 10 && saved < el.duration - 5 && el.currentTime < 1) {
+            el.currentTime = saved
+            setCurrentTime(saved)
+            setProgress(Math.min(1, saved / el.duration))
+          }
+        } catch {}
       }
     }
     const onEnded = () => {
+      try { localStorage.removeItem(resumeKey) } catch {}
       setState('idle')
       setProgress(1)
       setCurrentTime(0)

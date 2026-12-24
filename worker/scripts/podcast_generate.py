@@ -22,8 +22,8 @@ from mp3 import encode_pcm  # noqa: E402
 API = os.environ.get("VITE_API_URL", "").rstrip("/")
 SECRET = os.environ.get("COLLECT_SECRET", "")
 KEYS = [k.strip() for k in os.environ.get("GEMINI_API_KEYS", "").split(",") if k.strip()]
-MAX_SECONDS = 420
-MAX_WORDS = 950
+MAX_SECONDS = 720
+MAX_WORDS = 1750
 UA = "ZENHaberMerkezi-Podcast/2.0"
 
 if not API or not SECRET:
@@ -77,12 +77,12 @@ def upload(article_id, data: bytes, duration: float):
 SCRIPT_SYSTEM = """Sen günün yapay zeka, teknoloji, bilim, sinema, yabancı dizi, edebiyat ve kültür-sanat haberlerini sade, akıcı ve nesnel biçimde aktaran Türkçe bir haber bülteni editörüsün.
 
 KURALLAR:
-- Metin 600 ile 900 kelime arasında olsun.
+- Metin 1100 ile 1600 kelime arasında olsun (Ahenk Cep seslendirme hızında yaklaşık 6 ila 9 dakika sürecek zengin, derinlikli bir bülten).
 - YALNIZCA sana verilen başlık ve özetlere dayan. Uydurma bilgi, sayı, tarih veya isim ekleme.
 - GİRİŞ YAPMA: Kendini tanıtma ("Hoş geldiniz", "Merhaba dinleyiciler" gibi kalıplar YAZMA). Reklam veya abartılı sıfatlar KULLANMA.
 - İlk cümleden itibaren DOĞRUDAN günün en dikkat çekici haberiyle başla.
-- Önem sırasına göre devam et. Her haber için 2 ila 4 cümle yaz: ne oldu, neden önemli, nasıl bir etki yaratıyor.
-- Kategoriler arasında doğal geçişler kullan: "Yapay zeka cephesinde...", "Bilim dünyasından öne çıkan bir diğer gelişme...", "Sinema ve dizi gündeminde...", "Edebiyat ve kültür sanat tarafında..." gibi.
+- Önem sırasına göre devam et. Her haber için 4 ila 7 cümle yaz: ne oldu, arka planı nedir, neden önemli, sektöre ve günlük hayata nasıl bir etki yaratıyor.
+- Yapay zeka modelleri (Gemini, Claude, Grok, DeepSeek, ChatGPT gibi), teknoloji, bilim, sinema, dizi, edebiyat ve kültür sanat başlıkları arasında doğal geçişler kullan.
 - Aynı konudaki haberleri birleştir, tekrar etme.
 - Hiçbir madde işareti, başlık işareti, bağlantı veya hashtag kullanma.
 - NOKTALAMAYI KORU: cümle sonu nokta, virgül, tırnak ve iki nokta Türkçe yazım kurallarına göre yerli yerinde olsun (seslendirme bunu duraklama için kullanıyor).
@@ -116,7 +116,7 @@ def write_script(items):
         ],
         "generationConfig": {
             "temperature": 0.65,
-            "maxOutputTokens": 4096,
+            "maxOutputTokens": 8192,
         },
     }
     for model in ("gemini-2.5-flash-lite", "gemini-2.5-flash", "gemini-flash-lite-latest", "gemini-flash-latest"):
@@ -178,7 +178,8 @@ def main():
         >= cutoff
     ]
     todays.sort(key=lambda x: x.get("publishedAt") or "", reverse=True)
-    todays = todays[:12]
+    # 5-10 dakikalık bülten için 15-18 haber (özellikle AI + Teknoloji + Bilim + Kültür dengeli)
+    todays = todays[:18]
     if not todays:
         log("bugüne ait haber yok, bölüm üretilmedi")
         return

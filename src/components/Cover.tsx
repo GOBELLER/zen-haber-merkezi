@@ -34,6 +34,12 @@ export function Cover({
           loading="lazy"
           decoding="async"
           onError={() => setBroken(true)}
+          onLoad={(e) => {
+            const img = e.currentTarget
+            if (img.naturalWidth < 120 || img.naturalHeight < 80) {
+              setBroken(true)
+            }
+          }}
           className="size-full object-cover transition-transform duration-[600ms] ease-out group-hover:scale-[1.045]"
         />
         <FallbackCover

@@ -108,7 +108,7 @@ function articleMeta(a, site, api) {
     ? a.source_image.startsWith('/img/')
       ? `${api}${a.source_image}`
       : a.source_image
-    : `${api}/icon-512.png`
+    : `${site}/icon-512.png`
   const title = `${a.title} — ZEN Haber Merkezi`
   const description = (a.excerpt || '').slice(0, 300)
   const jsonld = {
@@ -125,7 +125,7 @@ function articleMeta(a, site, api) {
     publisher: {
       '@type': 'Organization',
       name: 'ZEN Haber Merkezi',
-      logo: { '@type': 'ImageObject', url: `${api}/icon-512.png` },
+      logo: { '@type': 'ImageObject', url: `${site}/icon-512.png` },
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     isBasedOn: a.source_url,
@@ -146,7 +146,7 @@ function categoryMeta(slug, site, api) {
     url,
     inLanguage: 'tr',
   }
-  return { title, description, url, image: `${api}/icon-512.png`, jsonld }
+  return { title, description, url, image: `${site}/icon-512.png`, jsonld }
 }
 
 /** HTML kabuğuna meta etiketlerini ve şemayı yazar. */

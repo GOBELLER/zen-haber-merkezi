@@ -36,12 +36,22 @@ const BODY_SELECTORS = [
   'div.detail-content',
   'div.news-body',
   'div.haber-metni',
+  'div.haber-metin',
   'div.yazi-icerik',
   'div.yazi-metni',
+  'div.yazi',
+  'div.kolon-yazi',
   'div.column-content',
   'div.author-article',
   'div.news-detail-text',
+  'div.news-text',
   'div.rhd-all-article-detail',
+  'div.article-detail-content',
+  'div.single-post-content',
+  'div.td-post-content',
+  'div.post-entry',
+  'div.content-body',
+  '[itemprop="articleBody"]',
   'div.article-body',
   'div.article-content',
   'div.article-text',
@@ -551,12 +561,19 @@ export async function fetchArticle(url, { timeoutMs = 20000 } = {}) {
       redirect: 'follow',
       headers: REQ_HEADERS,
     })
-    if (!res.ok && (res.status === 429 || res.status >= 500)) {
+    if (!res.ok && (res.status === 403 || res.status === 429 || res.status >= 500)) {
       await new Promise((r) => setTimeout(r, 700))
+      const uOrigin = (() => {
+        try { return new URL(url).origin + '/' } catch { return 'https://www.google.com/' }
+      })()
       res = await fetch(url, {
         signal: ctrl.signal,
         redirect: 'follow',
-        headers: REQ_HEADERS,
+        headers: {
+          ...REQ_HEADERS,
+          'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15',
+          referer: uOrigin,
+        },
       })
     }
     if (!res.ok) {
@@ -621,16 +638,26 @@ export async function fetchArticle(url, { timeoutMs = 20000 } = {}) {
     }
 
     if (bestParagraphs.length < 2 || bestChars < 300) {
-      const candidates = root.querySelectorAll('div, section, article')
+      // Paragraf yoğunluk skorlaması: en çok gerçek <p> metni barındıran kapsayıcıyı seç
+      const candidates = root.querySelectorAll('div, section, article, main')
       let best = null
-      let bestLen = 0
+      let bestScore = 0
       for (const c of candidates) {
         const cls = c.getAttribute?.('class') ?? ''
         const id = c.getAttribute?.('id') ?? ''
         if (JUNK_CONTAINER.test(`${cls} ${id}`)) continue
-        const len = clean(c.text).length
-        if (len > bestLen && len < 200000) {
-          bestLen = len
+        const pTags = c.querySelectorAll('p')
+        if (!pTags.length) continue
+        const pLen = pTags.reduce((sum, p) => {
+          const t = clean(p.text)
+          return t.length >= 40 ? sum + t.length : sum
+        }, 0)
+        const totalLen = clean(c.text).length
+        if (totalLen < 200 || totalLen > 200000) continue
+        const density = pLen / Math.max(totalLen, 1)
+        const score = pLen * (0.4 + density * 0.6)
+        if (score > bestScore) {
+          bestScore = score
           best = c
         }
       }

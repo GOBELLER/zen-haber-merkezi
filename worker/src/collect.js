@@ -39,9 +39,24 @@ function clusterItems(items) {
     }
     if (target) {
       target.duplicates.push(item)
-      // Doğrudan kaynak (gerçek makale adresi) her zaman önceliklidir
+      const targetLen = (target.paragraphs ?? target.contentParagraphs ?? []).join(' ').length
+      const itemLen = (item.paragraphs ?? item.contentParagraphs ?? []).join(' ').length
+      // Doğrudan kaynak ve daha dolu gövde her zaman önceliklidir
       if (item.direct && !target.direct) Object.assign(target, item, { direct: true })
-      else if (item.score > target.score) {
+      else if (item.direct && target.direct && itemLen > targetLen * 1.25) {
+        Object.assign(target, {
+          title: item.title,
+          link: item.link,
+          sourceName: item.sourceName,
+          sourceUrl: item.sourceUrl,
+          score: Math.max(target.score, item.score),
+          publishedAt: item.publishedAt,
+          paragraphs: item.paragraphs,
+          contentParagraphs: item.contentParagraphs,
+          image: item.image || target.image,
+          direct: true,
+        })
+      } else if (item.score > target.score) {
         Object.assign(target, {
           title: item.title,
           link: item.link,
@@ -300,11 +315,19 @@ export async function collect({
               } else if (art.paragraphs?.length && !c.paragraphs?.length) {
                 c.paragraphs = art.paragraphs
               }
+              if (!(c.paragraphs?.length >= 2) && Array.isArray(c.contentParagraphs) && c.contentParagraphs.length >= 2) {
+                c.paragraphs = c.contentParagraphs
+              }
               if (art.siteName && !c.siteName) c.siteName = art.siteName
             }
           } catch {
-            /* yoksay */
+            if (!(c.paragraphs?.length >= 2) && Array.isArray(c.contentParagraphs) && c.contentParagraphs.length >= 2) {
+              c.paragraphs = c.contentParagraphs
+            }
           }
+        }
+        if (!(c.paragraphs?.length >= 2) && Array.isArray(c.contentParagraphs) && c.contentParagraphs.length >= 2) {
+          c.paragraphs = c.contentParagraphs
         }
         if (c.image) run.withImage++
         if (c.paragraphs?.length >= 2) run.withFullText++

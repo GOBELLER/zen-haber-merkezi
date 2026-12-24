@@ -48,6 +48,13 @@ jobs:
           VITE_API_URL: ${{ secrets.VITE_API_URL }}
         run: node worker/scripts/collect-ci.mjs
 
+      - name: Eksik haber metinlerini tamamla
+        env:
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          COLLECT_SECRET: ${{ secrets.COLLECT_SECRET }}
+          VITE_API_URL: ${{ secrets.VITE_API_URL }}
+        run: node worker/scripts/refill-bodies.mjs --limit=25 || true
+
       - name: Toplanan haberleri depoya kaydet
         run: |
           git config user.name  "github-actions[bot]"

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 48" fill="none" role="img" aria-label="ZEN Haber Merkezi">
+  <circle cx="24" cy="24" r="18" stroke="#E06D44" stroke-width="3.5" stroke-dasharray="88 26" stroke-linecap="round" transform="rotate(-118 24 24)" />
+  <circle cx="38.5" cy="11.5" r="2.75" fill="#E06D44" />
+  <path d="M16.5 17.5H31.5L17 30.5H32" stroke="#18181B" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="54" y="25.5" fill="#18181B" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="25" font-weight="800" letter-spacing="0.06em">ZEN</text>
+  <line x1="54.5" y1="30.5" x2="196" y2="30.5" stroke="#E06D44" stroke-width="1.5" stroke-opacity="0.7" />
+  <text x="54.5" y="41.5" fill="#52525B" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.2em">HABER MERKEZİ</text>
+</svg>

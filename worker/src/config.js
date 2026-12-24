@@ -54,7 +54,9 @@ export const SECTION_PAGES = [
 
 /** Google News — yalnızca kümeleme ve tekrar tespiti. */
 export const GOOGLE_NEWS_QUERIES = [
-  { q: 'yapay zeka OpenAI Gemini Claude when:2d', cat: 'yapay-zeka', w: 3 },
+  { q: 'yapay zeka OpenAI Gemini Claude when:2d', cat: 'yapay-zeka', w: 4 },
+  { q: 'Gemini OR Claude OR Grok OR DeepSeek OR ChatGPT yeni model güncelleme when:2d', cat: 'yapay-zeka', w: 6 },
+  { q: 'Anthropic Claude Sonnet Opus OR OpenAI GPT OR xAI Grok OR DeepSeek lansman when:3d', cat: 'yapay-zeka', w: 5 },
   { q: 'bilim uzay NASA keşif when:3d', cat: 'bilim', w: 3 },
   { q: 'sinema vizyon festival film when:3d', cat: 'sinema', w: 3 },
   { q: 'Netflix HBO yabancı dizi yeni sezon when:3d', cat: 'yabanci-dizi', w: 3 },
@@ -68,7 +70,11 @@ export const BLOCK_SOURCES = ['sponsor', 'google haberler', 'ilan', 'advertorial
  * Gemini ile eksiksiz Türkçeye çevrilerek ilgili kategoriye yayınlanır.
  */
 export const FOREIGN_FEEDS = [
-  // Yapay Zeka
+  // Yapay Zeka (önde gelen modellerin resmî kaynakları + AI medyası)
+  { name: 'OpenAI News', url: 'https://openai.com/news/rss.xml', weight: 7, category: 'yapay-zeka' },
+  { name: 'Google DeepMind', url: 'https://deepmind.google/blog/rss.xml', weight: 7, category: 'yapay-zeka' },
+  { name: 'Google AI Blog', url: 'https://blog.google/technology/ai/rss/', weight: 6, category: 'yapay-zeka' },
+  { name: 'The Verge AI', url: 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml', weight: 6, category: 'yapay-zeka' },
   { name: 'TechCrunch AI', url: 'https://techcrunch.com/category/artificial-intelligence/feed/', weight: 6, category: 'yapay-zeka' },
   { name: 'MIT Tech Review', url: 'https://www.technologyreview.com/feed/', weight: 6, category: 'yapay-zeka' },
   { name: 'VentureBeat AI', url: 'https://venturebeat.com/category/ai/feed/', weight: 5, category: 'yapay-zeka' },
@@ -105,7 +111,9 @@ export const FOREIGN_FEEDS = [
 ]
 
 export const FOREIGN_TOPIC_TERMS = [
-  'ai', 'artificial intelligence', 'openai', 'gemini', 'claude', 'llm', 'chatgpt', 'robot', 'model', 'agent',
+  'ai', 'artificial intelligence', 'openai', 'gemini', 'claude', 'anthropic', 'grok', 'xai', 'deepseek',
+  'llm', 'chatgpt', 'gpt-4', 'gpt-5', 'sonnet', 'opus', 'haiku', 'o1', 'o3', 'flash', 'pro', 'reasoning model',
+  'robot', 'model', 'agent', 'launch', 'release', 'update',
   'tech', 'apple', 'google', 'microsoft', 'nvidia', 'chip', 'quantum', 'software', 'cyber', 'space',
   'science', 'nasa', 'study', 'research', 'physics', 'biology', 'fossil', 'climate', 'astronomy', 'brain',
   'movie', 'film', 'cinema', 'oscar', 'cannes', 'director', 'box office', 'trailer', 'actor', 'festival',
@@ -115,7 +123,7 @@ export const FOREIGN_TOPIC_TERMS = [
 ]
 
 export const TRANSLATE_MODEL = 'gemini-2.5-flash-lite'
-export const MAX_FOREIGN_PER_RUN = 10
+export const MAX_FOREIGN_PER_RUN = 14
 export const MAX_FOREIGN_PER_SOURCE = 2
 
 export const CATEGORY_RULES = [
@@ -123,10 +131,11 @@ export const CATEGORY_RULES = [
     slug: 'yapay-zeka',
     weight: 9,
     terms: [
-      'yapay zeka', 'yapay zekâ', 'openai', 'chatgpt', 'gpt-4', 'gpt-5', 'gemini', 'claude', 'anthropic',
-      'deepseek', 'grok', 'llama', 'mistral', 'midjourney', 'sora', 'perplexity', 'copilot', 'llm',
-      'büyük dil modeli', 'makine öğrenmesi', 'derin öğrenme', 'otonom ajan', 'yapay zeka ajanı',
-      'nöral ağ', 'artificial intelligence', 'machine learning', 'generative ai', 'nvidia ai', 'sam altman',
+      'yapay zeka', 'yapay zekâ', 'openai', 'chatgpt', 'gpt-4', 'gpt-5', 'o1', 'o3', 'gemini', 'claude',
+      'anthropic', 'sonnet', 'opus', 'haiku', 'deepseek', 'grok', 'xai', 'llama', 'mistral', 'midjourney',
+      'sora', 'perplexity', 'copilot', 'llm', 'büyük dil modeli', 'makine öğrenmesi', 'derin öğrenme',
+      'otonom ajan', 'yapay zeka ajanı', 'reasoning model', 'lansman', 'yeni model', 'nöral ağ',
+      'artificial intelligence', 'machine learning', 'generative ai', 'nvidia ai', 'sam altman', 'deepmind',
     ],
   },
   {

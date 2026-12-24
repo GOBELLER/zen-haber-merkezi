@@ -13,6 +13,7 @@ import type { User } from '../types'
 export type ThemeMode = 'dark' | 'light' | 'sepia' | 'system'
 export type FontScale = '1' | '1.25' | '1.5'
 export type FeedMode = 'latest' | 'featured' | 'following' | 'foryou'
+export type ViewMode = 'vitrin' | 'akis'
 /** Okuma konforu: yazı tipi, satır genişliği, satır aralığı. */
 export type ReaderFont = 'sans' | 'serif' | 'handwriting'
 export type ReaderWidth = 'narrow' | 'normal' | 'wide'
@@ -32,6 +33,7 @@ type Persisted = {
   hiddenCategories: string[]
   consent: 'all' | 'essential' | null
   feedMode: FeedMode
+  viewMode: ViewMode
   hideRead: boolean
   pushEnabled: boolean
   user: User | null
@@ -51,11 +53,12 @@ const defaults: Persisted = {
   bookmarks: [],
   likes: [],
   readMarks: [],
-  followed: ['mesleki', 'meb', 'corum'],
+  followed: ['yapay-zeka', 'teknoloji', 'bilim'],
   hiddenCategories: [],
   // Analitik kullanmadigimiz icin izin varsayilan olarak verilir; bildirim gosterilmez.
   consent: 'essential',
   feedMode: 'latest',
+  viewMode: 'vitrin',
   // Okunanlar varsayilan olarak gizli: kullanici her giriste ayni ekrani gormesin.
   hideRead: true,
   pushEnabled: false,
@@ -100,6 +103,7 @@ type Store = Persisted & {
   setLang: (l: Lang) => void
   setConsent: (c: 'all' | 'essential') => void
   setFeedMode: (m: FeedMode) => void
+  setViewMode: (v: ViewMode) => void
   setHideRead: (v: boolean) => void
   setReaderFont: (f: ReaderFont) => void
   setReaderWidth: (w: ReaderWidth) => void
@@ -217,6 +221,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       setLang: (lang) => updateState((s) => ({ ...s, lang })),
       setConsent: (consent) => updateState((s) => ({ ...s, consent })),
       setFeedMode: (feedMode) => updateState((s) => ({ ...s, feedMode })),
+      setViewMode: (viewMode) => updateState((s) => (s.viewMode === viewMode ? s : { ...s, viewMode })),
       setHideRead: (hideRead) => updateState((s) => ({ ...s, hideRead })),
       setReaderFont: (readerFont) => updateState((s) => ({ ...s, readerFont })),
       setReaderWidth: (readerWidth) => updateState((s) => ({ ...s, readerWidth })),

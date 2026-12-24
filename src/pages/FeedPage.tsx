@@ -112,9 +112,13 @@ function FeedCard({ item }: { item: NewsItem }) {
 
 export function FeedPage() {
   const { data, isLoading } = useAllNews()
-  const { feedMode, setFeedMode, likes, followed, toggleFollow, hideRead, readMarks } = useStore()
+  const { feedMode, setFeedMode, setViewMode, likes, followed, toggleFollow, hideRead, readMarks } = useStore()
   const trending = useTrending()
   const tagEntries = useAllTags()
+
+  useEffect(() => {
+    setViewMode('akis')
+  }, [setViewMode])
 
   const { items } = useFeed({ mode: feedMode, followed, hideRead, readMarks })
 

@@ -22,8 +22,8 @@ const API = (process.env.VITE_API_URL ?? '').replace(/\/$/, '')
 const SECRET = process.env.COLLECT_SECRET ?? ''
 
 if (!API || !SECRET) {
-  console.error('[prune] VITE_API_URL / COLLECT_SECRET eksik')
-  process.exit(1)
+  console.warn('[prune] VITE_API_URL / COLLECT_SECRET eksik — temizlik adımı atlanıyor')
+  process.exit(0)
 }
 
 /**
@@ -51,8 +51,8 @@ const res = await fetch(`${API}/api/storage/prune`, {
 })
 
 if (!res.ok) {
-  console.error(`[prune] HTTP ${res.status}: ${await res.text()}`)
-  process.exit(1)
+  console.warn(`[prune] HTTP ${res.status}: ${await res.text()} — temizlik atlanıyor`)
+  process.exit(0)
 }
 
 const r = await res.json()

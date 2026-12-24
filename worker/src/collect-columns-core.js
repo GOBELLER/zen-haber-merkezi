@@ -47,11 +47,10 @@ export const COLUMN_PAGES_TR = [
 ]
 
 export const COLUMN_FEEDS_FOREIGN = [
-  { name: 'The Guardian', url: 'https://www.theguardian.com/education/rss', lang: 'en' },
   { name: 'The Guardian Opinion', url: 'https://www.theguardian.com/commentisfree/rss', lang: 'en' },
-  { name: 'BBC News Education', url: 'https://feeds.bbci.co.uk/news/education/rss.xml', lang: 'en' },
-  { name: 'Der Spiegel', url: 'https://www.spiegel.de/thema/bildung/index.rss', lang: 'de' },
-  { name: 'Le Monde', url: 'https://www.lemonde.fr/education/rss_full.xml', lang: 'fr' },
+  { name: 'The Guardian Culture', url: 'https://www.theguardian.com/culture/rss', lang: 'en' },
+  { name: 'The Guardian Technology', url: 'https://www.theguardian.com/uk/technology/rss', lang: 'en' },
+  { name: 'Aeon Essays', url: 'https://aeon.co/feed.rss', lang: 'en' },
 ]
 
 export const EDU_TERMS_TR = [
@@ -108,7 +107,7 @@ export function isEduForeign(text = '') {
  */
 export function extractSmartTags(title = '', paragraphs = [], sourceName = '') {
   const full = (title + ' ' + (Array.isArray(paragraphs) ? paragraphs.join(' ') : '')).toLowerCase()
-  const tags = new Set(['Eğitim'])
+  const tags = new Set()
 
   for (const item of TAG_KEYWORDS) {
     const reg = new RegExp('(?<![a-zçğıöşü])' + item.term + '(?![a-zçğıöşü])', 'i')
@@ -117,6 +116,7 @@ export function extractSmartTags(title = '', paragraphs = [], sourceName = '') {
     }
   }
 
+  if (tags.size === 0) tags.add('Köşe Yazısı')
   if (sourceName) tags.add(sourceName)
   return Array.from(tags).slice(0, 8)
 }
@@ -174,7 +174,7 @@ const TRANSLATE_SCHEMA = {
 }
 
 const TRANSLATE_PROMPT = `Sen Türk basınının usta bir köşe yazarı ve deneyimli bir tercümansın.
-Sana yabancı basından eğitim üzerine yazılmış önemli bir köşe yazısı/makale verilir.
+Sana yabancı basından yapay zeka, teknoloji, bilim, sinema, edebiyat veya kültür-sanat üzerine yazılmış önemli bir köşe yazısı/deneme verilir.
 GÖREV: Makaleyi eksiksiz, duru, edebi ve akıcı bir Türkçe köşe yazısı olarak çevir.
 KURALLAR:
 1. KESİNLİKLE ÖZETLEME YAPMA. Girdideki HER BİR paragrafı tek tek ve tam olarak çevir.

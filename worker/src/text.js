@@ -139,7 +139,7 @@ export function isSameStory(a, b) {
       const tokA = contentTokens(ta)
       const tokB = contentTokens(tb)
       const { inter, ratio } = overlapStats(tokA, tokB)
-      if (inter >= 3 && ratio >= 0.65) return true
+      if (inter >= 3 && ratio >= 0.58) return true
     }
   }
 

@@ -245,6 +245,77 @@ export async function handleAdminRequest(request, env, url, reply, helpers) {
     })
   }
 
+  /* ── 2b. Sistem Sağlığı Özeti (Ek-9) ─────────────────────────────────── */
+  if (path === '/api/admin/system-health' && request.method === 'GET') {
+    const [latestRow, shortRow, podRow, lastState] = await Promise.all([
+      env.DB.prepare("SELECT published_at FROM news WHERE status = 'published' ORDER BY published_at DESC LIMIT 1").first().catch(() => null),
+      env.DB.prepare("SELECT COUNT(*) AS n FROM news WHERE status = 'published' AND (full_text = 0 OR LENGTH(body) < 350)").first().catch(() => null),
+      env.DB.prepare('SELECT COUNT(*) AS n FROM podcast_episodes').first().catch(() => ({ n: 0 })),
+      env.DB.prepare("SELECT value FROM system_settings WHERE key = 'state_audio'").first().catch(() => null),
+    ])
+
+    let audioCount = 0
+    let audioBytes = 0
+    for (const adb of getAudioDbs(env)) {
+      try {
+        const r = await adb.prepare('SELECT COUNT(*) AS n, COALESCE(SUM(LENGTH(bytes)), 0) AS b FROM news_audio').first()
+        audioCount += Number(r?.n ?? 0)
+        audioBytes += Number(r?.b ?? 0)
+      } catch {}
+    }
+
+    let imageCount = 0
+    let imageBytes = 0
+    for (const idb of getImageDbs(env)) {
+      try {
+        const r = await idb.prepare('SELECT COUNT(*) AS n, COALESCE(SUM(LENGTH(bytes)), 0) AS b FROM images').first()
+        imageCount += Number(r?.n ?? 0)
+        imageBytes += Number(r?.b ?? 0)
+      } catch {}
+    }
+
+    return reply({
+      ok: true,
+      latestNewsAt: latestRow?.published_at ?? null,
+      shortBodyCount: Number(shortRow?.n ?? 0),
+      podcastCount: Number(podRow?.n ?? 0),
+      audioCount,
+      audioMb: Number((audioBytes / 1048576).toFixed(2)),
+      imageCount,
+      imageMb: Number((imageBytes / 1048576).toFixed(2)),
+      lastAudioRun: safeJsonParse(lastState?.value, null),
+    })
+  }
+
+  /* ── 2c. Tek Tıkla GitHub Actions Tetikleme (Ek-9) ──────────────────── */
+  if (path === '/api/admin/trigger' && request.method === 'POST') {
+    let body = {}
+    try { body = await request.json() } catch {}
+    const workflow = body?.workflow === 'columns' ? 'collect-columns.yml' : 'collect.yml'
+    const ghToken = env.GH_TOKEN || env.GITHUB_TOKEN || ''
+    const repo = env.GH_REPO || 'GOBELLER/zen-haber-merkezi'
+    if (!ghToken) {
+      return reply({ ok: false, error: 'gh_token_missing' }, 400)
+    }
+    try {
+      const res = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${workflow}/dispatches`, {
+        method: 'POST',
+        headers: {
+          Authorization: `Bearer ${ghToken}`,
+          Accept: 'application/vnd.github+json',
+          'User-Agent': 'ZENHaberMerkezi-Admin',
+        },
+        body: JSON.stringify({ ref: 'main' }),
+      })
+      if (!res.ok) {
+        return reply({ ok: false, error: `github_http_${res.status}` }, 502)
+      }
+      return reply({ ok: true, workflow, triggeredAt: new Date().toISOString() })
+    } catch (err) {
+      return reply({ ok: false, error: String(err?.message ?? err).slice(0, 120) }, 500)
+    }
+  }
+
   /* ── 3. Görsel Yükleme (imgbb -> yedek DB_IMAGES) ────────────────────── */
   if (path === '/api/admin/image' && request.method === 'POST') {
     const contentType = request.headers.get('content-type') || 'image/jpeg'

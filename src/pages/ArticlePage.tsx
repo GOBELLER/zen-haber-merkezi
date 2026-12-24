@@ -15,6 +15,7 @@ import { NewsCard } from '../components/NewsCard'
 import { Icon } from '../components/Icon'
 import { CommentSection, EngagementBar } from '../components/Engagement'
 import { AudioReader } from '../components/AudioReader'
+import { QuoteCardModal } from '../components/QuoteCardModal'
 import {
   ReadingComfortBar,
   ResumeScrollBanner,
@@ -30,6 +31,7 @@ export function ArticlePage() {
   const related = useRelated(item)
   const { markRead, signedIn } = useStore()
   const [views, setViews] = useState<number | null>(null)
+  const [quoteOpen, setQuoteOpen] = useState(false)
   const {
     fontSize,
     setFontSize,
@@ -105,6 +107,24 @@ export function ArticlePage() {
 
   const cat = getCategory(item.category)
   const hasImage = Boolean(item.source.image)
+  const tldrBullets = useMemo(() => {
+    const paras = (item.body ?? []).filter((p) => p && !p.startsWith('## ') && p.length >= 60)
+    if (paras.length < 3) return []
+    const picks: string[] = []
+    const candidates = paras.flatMap((p) =>
+      p.split(/(?<=[.!?…])\s+/).map((s) => s.trim()).filter((s) => s.length >= 50 && s.length <= 210),
+    )
+    for (const c of candidates) {
+      if (picks.length >= 3) break
+      if (!picks.some((x) => x.slice(0, 35) === c.slice(0, 35))) picks.push(c)
+    }
+    return picks.length >= 3 ? picks : []
+  }, [item.body])
+  const listenMinutes = useMemo(() => {
+    if (item.audioDuration && item.audioDuration > 0) return Math.max(1, Math.round(item.audioDuration / 60))
+    const words = (item.body ?? []).join(' ').split(/\s+/).filter(Boolean).length
+    return Math.max(1, Math.round(words / 145))
+  }, [item.audioDuration, item.body])
 
   return (
     <div className="mx-auto max-w-[1180px] px-3 pb-20 sm:px-4">
@@ -159,6 +179,8 @@ export function ArticlePage() {
             <time dateTime={item.publishedAt}>{formatDateTime(item.publishedAt)}</time>
             <span>·</span>
             <span>{t('news.readTime', { min: readMinutes(item) })}</span>
+            <span>·</span>
+            <span>{listenMinutes} dk dinleme</span>
             {(views ?? item.views) > 0 && (
               <>
                 <span>·</span>
@@ -166,6 +188,16 @@ export function ArticlePage() {
               </>
             )}
             <div className="ml-auto flex items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => setQuoteOpen(true)}
+                title="Alıntı Kartı Oluştur"
+                aria-label="Alıntı Kartı Oluştur"
+                className="inline-flex items-center gap-1.5 rounded-full border border-line px-2.5 py-1 text-xs text-muted transition hover:bg-surface-2 hover:text-primary"
+              >
+                <Icon name="Sparkles" size={12} />
+                <span className="hidden sm:inline">Alıntı Kartı</span>
+              </button>
               <button
                 type="button"
                 onClick={() => shareToX(item)}
@@ -220,6 +252,23 @@ export function ArticlePage() {
                 {item.source.name}
               </figcaption>
             </figure>
+          )}
+
+          {tldrBullets.length >= 3 && (
+            <aside className="mt-6 rounded-2xl border border-primary/25 bg-primary/[0.04] p-4 sm:p-5">
+              <div className="mb-2.5 flex items-center gap-2 text-[0.72rem] font-bold tracking-wider text-primary uppercase">
+                <Icon name="Sparkles" size={14} />
+                3 Maddede Özet
+              </div>
+              <ul className="space-y-2 text-[0.9rem] leading-relaxed text-fg/90">
+                {tldrBullets.map((b, i) => (
+                  <li key={i} className="flex items-start gap-2.5">
+                    <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-primary" />
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            </aside>
           )}
 
           {/* Tam metin — kaynaktan alındıysa başlık, değilse özet gövdesi.
@@ -351,6 +400,15 @@ export function ArticlePage() {
           </div>
         </aside>
       </div>
+      <QuoteCardModal
+        open={quoteOpen}
+        onClose={() => setQuoteOpen(false)}
+        title={item.title}
+        quote={item.excerpt || item.title}
+        categoryName={cat.name}
+        categoryColor={cat.color}
+        sourceName={item.source.name}
+      />
     </div>
   )
 }

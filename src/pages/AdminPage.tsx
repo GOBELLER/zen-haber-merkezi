@@ -24,6 +24,7 @@ import {
 } from 'lucide-react'
 import { categories, getCategory } from '../data/categories'
 import { renderPdfFileFirstPageToPngBlob } from '../lib/pdfCover'
+import { SystemHealthButton } from '../components/SystemHealthButton'
 
 const KNOWN_DERGILER = [
   { slug: 'Altinoluk', label: 'Altınoluk Dergisi' },
@@ -1034,6 +1035,8 @@ export function AdminPage() {
             </button>
           </div>
 
+          <div className="flex items-center gap-2">
+          <SystemHealthButton token={token} />
           <div className="inline-flex rounded-xl border border-hairline bg-bg p-1">
             <button
               type="button"
@@ -1057,6 +1060,7 @@ export function AdminPage() {
               <LayoutGrid className="size-3.5" />
               Kart
             </button>
+          </div>
           </div>
         </div>
 
