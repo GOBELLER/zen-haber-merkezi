@@ -78,7 +78,7 @@ const tr = {
     subtitle: 'Yorum yazmak, haber kaydetmek ve akışını kişiselleştirmek için giriş yap.',
     withGoogle: 'Google ile devam et',
     devMode: 'Demo hesabıyla devam et',
-    devModeDesc: 'Google girişi için hesap yönetimi gerekiyor. Şimdilik demo hesabı aç.',
+    devModeDesc: 'Hesap oluşturmadan hemen denemek için demo profil aç.',
   },
   feed: {
     empty: 'Bu akışta henüz gönderi yok',

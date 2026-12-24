@@ -163,6 +163,31 @@ export async function signInWithGoogle(): Promise<void> {
   }
 }
 
+/** E-posta ile şifresiz giriş bağlantısı (Magic Link) gönderir. */
+export async function signInWithMagicLink(email: string): Promise<void> {
+  const client = await getClient()
+  if (!client) throw new Error('SUPABASE_YAPILANDIRILMADI')
+  setAuthError('')
+
+  const trimmed = email.trim()
+  if (!trimmed || !trimmed.includes('@')) {
+    throw new Error('Lütfen geçerli bir e-posta adresi girin.')
+  }
+
+  const next = new URLSearchParams(window.location.search).get('next')
+  const base = `${window.location.origin}/giris`
+  const emailRedirectTo = next && next.startsWith('/') ? `${base}?next=${encodeURIComponent(next)}` : base
+
+  const { error } = await client.auth.signInWithOtp({
+    email: trimmed,
+    options: { emailRedirectTo },
+  })
+  if (error) {
+    setAuthError(`Giriş bağlantısı gönderilemedi: ${error.message}`)
+    throw new Error(error.message)
+  }
+}
+
 /**
  * Dönüşten sonraki oturumu verir.
  * Kod değişimi elle yapılır ki hata mesajı görülebilir.

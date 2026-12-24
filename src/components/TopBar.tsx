@@ -5,6 +5,7 @@ import { categories } from '../data/categories'
 import { useStore } from '../lib/store'
 import { Icon } from './Icon'
 import { Logo } from './Logo'
+import { LiveInfoTicker } from './LiveInfoTicker'
 import { bus, EVENTS } from '../lib/bus'
 
 const PRIMARY_LINKS = [
@@ -29,12 +30,6 @@ export function TopBar({
   const { resolvedTheme, setTheme, hiddenCategories, signedIn, user } = useStore()
 
   const visible = categories.filter((c) => !hiddenCategories.includes(c.slug))
-  const todayLabel = new Intl.DateTimeFormat('tr-TR', {
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-    weekday: 'long',
-  }).format(new Date())
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-bg/92 backdrop-blur-xl">
@@ -227,10 +222,7 @@ export function TopBar({
             </NavLink>
           </nav>
 
-          <div className="hidden shrink-0 items-center gap-2 text-[0.7rem] font-medium text-faint xl:flex">
-            <span className="inline-block size-1.5 rounded-full bg-primary" />
-            <span className="capitalize">{todayLabel}</span>
-          </div>
+          <LiveInfoTicker />
         </div>
       </div>
     </header>

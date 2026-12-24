@@ -72,7 +72,7 @@ export function playTick() {
 /** Genel düğme tıklaması: zarif, çok hafif mikro dokunma sesi. */
 export function playClick() {
   const now = performance.now()
-  if (now - lastSpecialSoundAt < 75) return
+  if (now - lastSpecialSoundAt < 80) return
   const ac = audio()
   if (!ac) return
   const osc = ac.createOscillator()
@@ -86,6 +86,79 @@ export function playClick() {
   osc.connect(amp).connect(ac.destination)
   osc.start(ac.currentTime)
   osc.stop(ac.currentTime + 0.035)
+}
+
+/** Ana eylem (CTA, oynat, gönder): sıcak harmonik pop. */
+export function playPrimaryClick() {
+  const now = performance.now()
+  if (now - lastSpecialSoundAt < 80) return
+  lastSpecialSoundAt = now
+  const ac = audio()
+  if (!ac) return
+  tone(ac, 520, 0, 0.065, 0.045, 'sine')
+  tone(ac, 780, 0.028, 0.08, 0.032, 'triangle')
+}
+
+/** Menü ve kategori sekmeleri: tok, kısa mekanik tık. */
+export function playNavClick() {
+  const now = performance.now()
+  if (now - lastSpecialSoundAt < 80) return
+  lastSpecialSoundAt = now
+  const ac = audio()
+  if (!ac) return
+  const osc = ac.createOscillator()
+  const amp = ac.createGain()
+  osc.type = 'sine'
+  osc.frequency.setValueAtTime(420, ac.currentTime)
+  osc.frequency.exponentialRampToValueAtTime(190, ac.currentTime + 0.032)
+  amp.gain.setValueAtTime(0.0001, ac.currentTime)
+  amp.gain.exponentialRampToValueAtTime(0.042, ac.currentTime + 0.003)
+  amp.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + 0.038)
+  osc.connect(amp).connect(ac.destination)
+  osc.start(ac.currentTime)
+  osc.stop(ac.currentTime + 0.045)
+}
+
+/** Tema / filtre / anahtar düğmeleri: berrak kristal geçiş sesi. */
+export function playToggleClick() {
+  const now = performance.now()
+  if (now - lastSpecialSoundAt < 80) return
+  lastSpecialSoundAt = now
+  const ac = audio()
+  if (!ac) return
+  tone(ac, 980, 0, 0.04, 0.028, 'sine')
+  tone(ac, 1320, 0.025, 0.055, 0.02, 'sine')
+}
+
+/** Haber kartı ve makale bağlantıları: yumuşak kağıt dokunuşu. */
+export function playCardClick() {
+  const now = performance.now()
+  if (now - lastSpecialSoundAt < 80) return
+  lastSpecialSoundAt = now
+  const ac = audio()
+  if (!ac) return
+  const osc = ac.createOscillator()
+  const amp = ac.createGain()
+  osc.type = 'triangle'
+  osc.frequency.setValueAtTime(310, ac.currentTime)
+  osc.frequency.exponentialRampToValueAtTime(145, ac.currentTime + 0.038)
+  amp.gain.setValueAtTime(0.0001, ac.currentTime)
+  amp.gain.exponentialRampToValueAtTime(0.03, ac.currentTime + 0.004)
+  amp.gain.exponentialRampToValueAtTime(0.0001, ac.currentTime + 0.042)
+  osc.connect(amp).connect(ac.destination)
+  osc.start(ac.currentTime)
+  osc.stop(ac.currentTime + 0.05)
+}
+
+/** Kapat, geri, iptal düğmeleri: hafif alçalan tık. */
+export function playDismissClick() {
+  const now = performance.now()
+  if (now - lastSpecialSoundAt < 80) return
+  lastSpecialSoundAt = now
+  const ac = audio()
+  if (!ac) return
+  tone(ac, 540, 0, 0.045, 0.03, 'triangle')
+  tone(ac, 360, 0.022, 0.05, 0.025, 'sine')
 }
 
 /** Story / kart değişiminde ipeksi hafif "woosh" geçiş sesi. */

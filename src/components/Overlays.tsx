@@ -1,17 +1,24 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { X } from 'lucide-react'
+import { Mail, X } from 'lucide-react'
 import { useStore } from '../lib/store'
 import { getCategory } from '../data/categories'
-import { isConfigured, signInWithGoogle, getAuthError, subscribeAuthError } from '../lib/auth'
+import {
+  signInWithGoogle,
+  signInWithMagicLink,
+  getAuthError,
+  subscribeAuthError,
+} from '../lib/auth'
 
 export function LoginModal({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { t } = useTranslation()
   const { setUser } = useStore()
   const [busy, setBusy] = useState(false)
+  const [email, setEmail] = useState('')
+  const [magicSent, setMagicSent] = useState(false)
   const [error, setError] = useState('')
 
-  // Google'dan dönüşte oluşan hata (ör. hatalı Client Secret) burada görünür olsun.
+  // Google'dan dönüşte oluşan hata burada görünür olsun.
   const [authError, setAuthErrorState] = useState(getAuthError())
   useEffect(() => subscribeAuthError(() => setAuthErrorState(getAuthError())), [])
 
@@ -32,6 +39,21 @@ export function LoginModal({ open, onClose }: { open: boolean; onClose: () => vo
     } catch (err) {
       setBusy(false)
       setError(err instanceof Error ? err.message : 'Google girişi başlatılamadı.')
+    }
+  }
+
+  const sendMagic = async (e: React.FormEvent) => {
+    e.preventDefault()
+    setBusy(true)
+    setError('')
+    setMagicSent(false)
+    try {
+      await signInWithMagicLink(email)
+      setMagicSent(true)
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Giriş bağlantısı gönderilemedi.')
+    } finally {
+      setBusy(false)
     }
   }
 
@@ -56,39 +78,50 @@ export function LoginModal({ open, onClose }: { open: boolean; onClose: () => vo
         <h2 className="text-lg font-bold tracking-tight text-fg">{t('auth.title')}</h2>
         <p className="mt-1.5 text-[0.8125rem] leading-relaxed text-muted">{t('auth.subtitle')}</p>
 
-        {isConfigured ? (
-          <button
-            type="button"
-            onClick={google}
-            disabled={busy}
-            className="mt-5 flex w-full items-center justify-center gap-2.5 rounded-lg border border-line px-4 py-2.5 text-sm font-semibold text-fg transition hover:bg-surface-2 disabled:opacity-60"
-          >
-            <svg viewBox="0 0 24 24" className="size-4.5" aria-hidden="true">
-              <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8" />
-              <path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.9-3a7.2 7.2 0 0 1-10.7-3.8h-4v3.1A12 12 0 0 0 12 24" />
-              <path fill="#FBBC05" d="M5.3 14.3a7.1 7.1 0 0 1 0-4.6v-3h-4a12 12 0 0 0 0 10.7z" />
-              <path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.7l4 3.1A7.2 7.2 0 0 1 12 4.8" />
-            </svg>
-            {t('auth.withGoogle')}
-          </button>
-        ) : (
-          <div className="mt-5 rounded-lg border border-line bg-surface-2 p-3.5">
-            <p className="text-[0.78125rem] leading-relaxed text-muted">
-              Google girişi için hesap yönetimi gerekiyor. Supabase projesi ve
-              <code className="mx-1 rounded bg-surface-3 px-1 py-0.5 text-[0.6875rem]">
-                VITE_SUPABASE_URL
-              </code>
-              /
-              <code className="ml-1 rounded bg-surface-3 px-1 py-0.5 text-[0.6875rem]">
-                VITE_SUPABASE_ANON_KEY
-              </code>
-              değerleri tanımlanınca bu düğme kendiliğinden çalışır.
-            </p>
+        <button
+          type="button"
+          onClick={google}
+          disabled={busy}
+          className="mt-5 flex w-full items-center justify-center gap-2.5 rounded-xl border border-line bg-surface-2/60 px-4 py-2.5 text-sm font-semibold text-fg transition hover:border-primary/40 hover:bg-surface-2 disabled:opacity-60"
+        >
+          <svg viewBox="0 0 24 24" className="size-4.5" aria-hidden="true">
+            <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8" />
+            <path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.9-3a7.2 7.2 0 0 1-10.7-3.8h-4v3.1A12 12 0 0 0 12 24" />
+            <path fill="#FBBC05" d="M5.3 14.3a7.1 7.1 0 0 1 0-4.6v-3h-4a12 12 0 0 0 0 10.7z" />
+            <path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.7l4 3.1A7.2 7.2 0 0 1 12 4.8" />
+          </svg>
+          {t('auth.withGoogle')}
+        </button>
+
+        <form onSubmit={sendMagic} className="mt-3 space-y-2">
+          <div className="flex items-center gap-2 rounded-xl border border-line bg-bg px-3 py-2 focus-within:border-primary">
+            <Mail size={15} className="shrink-0 text-faint" />
+            <input
+              type="email"
+              required
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="E-posta adresiniz (şifresiz giriş)"
+              className="w-full bg-transparent text-sm text-fg outline-none placeholder:text-faint"
+            />
           </div>
+          <button
+            type="submit"
+            disabled={busy || !email.trim()}
+            className="w-full rounded-xl bg-primary px-4 py-2 text-sm font-semibold text-primary-fg transition hover:opacity-95 disabled:opacity-50"
+          >
+            Giriş bağlantısı gönder
+          </button>
+        </form>
+
+        {magicSent && (
+          <p className="mt-3 rounded-lg bg-accent-soft p-2.5 text-[0.75rem] leading-relaxed text-accent">
+            Giriş bağlantısı e-posta adresinize gönderildi. Gelen kutunuzu (ve gereksiz klasörünü) kontrol edin.
+          </p>
         )}
 
         {(error || authError) && (
-          <p className="mt-3 rounded-lg bg-surface-2 p-2.5 text-[0.75rem] leading-relaxed text-accent">
+          <p className="mt-3 rounded-lg bg-surface-2 p-2.5 text-[0.75rem] leading-relaxed text-primary">
             {error || authError}
           </p>
         )}
@@ -105,7 +138,7 @@ export function LoginModal({ open, onClose }: { open: boolean; onClose: () => vo
             setUser({ id: 'demo', email: '', name: 'Demo Kullanıcı' }, true)
             onClose()
           }}
-          className="w-full rounded-lg border border-line px-4 py-2.5 text-sm font-semibold text-fg transition hover:bg-surface-2"
+          className="w-full rounded-xl border border-line px-4 py-2.5 text-sm font-semibold text-fg transition hover:bg-surface-2"
         >
           {t('auth.devMode')}
         </button>

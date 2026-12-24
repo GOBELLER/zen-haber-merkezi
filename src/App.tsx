@@ -8,7 +8,14 @@ import { LoginModal } from './components/Overlays'
 import { StoryHost } from './components/StoryHost'
 import { Footer, ScrollToTop } from './components/Footer'
 import { MiniPlayer } from './components/MiniPlayer'
-import { playClick } from './lib/sound'
+import {
+  playCardClick,
+  playClick,
+  playDismissClick,
+  playNavClick,
+  playPrimaryClick,
+  playToggleClick,
+} from './lib/sound'
 import { CommandSearchModal } from './components/CommandSearchModal'
 import { AudioQueueProvider } from './lib/audioQueue'
 import { HomePage } from './pages/HomePage'
@@ -156,18 +163,36 @@ function Shell() {
   }, [])
 
   useEffect(() => {
-    const onButtonClick = (e: MouseEvent) => {
+    const onAnyClick = (e: MouseEvent) => {
       const target = e.target as HTMLElement | null
       if (!target) return
-      const btn = target.closest('button, [role="button"], a[data-click-sound="1"]') as HTMLElement | null
-      if (!btn) return
-      if (btn instanceof HTMLButtonElement && btn.disabled) return
-      if (btn.getAttribute('aria-disabled') === 'true') return
-      // Beğeni/kaydetme gibi özel sesli düğmelerin kendi onClick'i hemen önce çalışsın diye microtask'ta çal
-      queueMicrotask(() => playClick())
+      const el = target.closest('button, a, [role="button"]') as HTMLElement | null
+      if (!el) return
+      if (el instanceof HTMLButtonElement && el.disabled) return
+      if (el.getAttribute('aria-disabled') === 'true') return
+
+      const label = (el.getAttribute('aria-label') || el.getAttribute('title') || el.textContent || '').toLocaleLowerCase('tr')
+      const cls = typeof el.className === 'string' ? el.className : ''
+      const tag = el.tagName
+
+      queueMicrotask(() => {
+        if (/kapat|close|iptal|geri|back/.test(label)) {
+          playDismissClick()
+        } else if (/tema|gizle|filtre|vitrin|akış|sırala|ayarla|kopyala|paylaş/.test(label) || el.getAttribute('role') === 'switch') {
+          playToggleClick()
+        } else if (tag === 'BUTTON' && (/bg-primary|bg-accent|bg-fg/.test(cls) || /dinle|oynat|gönder|indir|giriş/.test(label))) {
+          playPrimaryClick()
+        } else if (el.closest('nav') || el.closest('header')) {
+          playNavClick()
+        } else if (tag === 'A' && (cls.includes('group') || el.getAttribute('href')?.startsWith('/haber/') || el.getAttribute('href')?.startsWith('/kose/'))) {
+          playCardClick()
+        } else {
+          playClick()
+        }
+      })
     }
-    document.addEventListener('click', onButtonClick, { passive: true })
-    return () => document.removeEventListener('click', onButtonClick)
+    document.addEventListener('click', onAnyClick, { passive: true })
+    return () => document.removeEventListener('click', onAnyClick)
   }, [])
 
   return (
