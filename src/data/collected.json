@@ -1,5 +1,1019 @@
 [
   {
+    "id": "n_9hkfzq_my48lcg9",
+    "slug": "gss-prim-borcu-olan-vatandaslar-hastanelerden-hangi-sartlarda-yararlanab-fxeknm",
+    "title": "GSS prim borcu olan vatandaşlar hastanelerden hangi şartlarda yararlanabilir?",
+    "excerpt": "Prim borcu 60 günü aşan Bağ-Kur'lular ve GSS'liler için devlet ile üniversite hastanelerinde sağlık hizmeti alma süresi uzatıldı.",
+    "body": [
+      "Prim borcu 60 günü aşan Bağ-Kur'lular ve GSS'liler devlet ve üniversite hastanelerinden 2027 sonuna kadar yararlanabilecek.",
+      "Vatandaşlar güncel borç durumlarını ve sigorta prim detaylarını e-Devlet kapısı üzerinden kolaylıkla sorgulayabiliyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "GSS",
+      "SAĞLIK",
+      "E-DEVLET"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/gss-borcu-olan-hastaneye-gidebilir-mi",
+      "image": "/img/gss-borcu-olan-hastaneye-gidebilir-mi-10paxa.jpg"
+    },
+    "publishedAt": "2026-12-26T09:22:24.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 8.2,
+    "dedupeKey": "fxeknm",
+    "rawTitle": "GSS borcu olan hastaneye gidebilir mi?",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1u3gefe_my48lcg0",
+    "slug": "sirket-verilerinin-kontrolsuzce-yapay-zekaya-aktarilmasi-ticari-sirlari--18pa0r",
+    "title": "Şirket verilerinin kontrolsüzce yapay zekaya aktarılması ticari sırları tehlikeye atıyor",
+    "excerpt": "Etik Değerler Merkezi Derneği'nin raporuna göre, kurum içi hassas bilgilerin yapay zeka araçlarına yüklenmesi ciddi güvenlik ve gizlilik riskleri barındırıyor.",
+    "body": [
+      "Firma bilgilerinin yapay zekaya kontrolsüz aktarımı ticari sırları riske atıyor",
+      "Firmaların, fiyatlandırma stratejileri, satın alma koşulları, birleşme ve devralma çalışmaları gibi önemli bilgilerini yapay zeka modellerine kontrolsüzce aktarmamaları öneriliyor.",
+      "AA muhabirinin, Etik Değerler Merkezi Derneğince (EDMER) hazırlanan \"Yapay Zeka Etiği Raporu\"ndan derlediği bilgilere göre, yapay zekadan faydalanırken kişisel bilgilerin olduğu kadar firmaların kurum içi çalışmalarına dair detayların paylaşılması \"ticari sır\" açısından çeşitli riskler barındırıyor.",
+      "Yapay zeka araçları, bir metnin özetlenmesi, fiyat tekliflerinin karşılaştırılması, sözleşme taslağı oluşturulması veya toplantı notu hazırlanması gibi konularda çalışanların işini kolaylaştırıyor. Buna karşın şirketin ilgili birimlerince onaylanmamış, veri işleme şartları incelenmemiş veya kurumsal güvenlik kontrolleri bulunmayan modellere bu bilgilerin yüklenmesi bunların yayılması ihtimalini artırıyor.",
+      "Raporda, şirketlere fiyatlandırma stratejileri, satın alma koşulları, kampanya planları, müşteri veri tabanları, tedarikçi teklifleri, birleşme ve devralma çalışmaları, iç soruşturma dosyaları, yönetim kurulu sunumları, kamuya açıklanmamış finansal verileri, sözleşme taslakları, müzakere notları ve denetim raporlarını kontrolsüz şekilde yapay zeka modellerine aktarmamaları öneriliyor.",
+      "Ayrıca ticari sırların korunması için şirketlere, hangi bilgilerin neden yüklenemeyeceğini, hangi araçların kullanılabileceğini ve güvenli alternatiflerin neler olduğunu çalışanlara açıkça anlatmaları tavsiye ediliyor.",
+      "Raporda, şirketlerin çalışanlarının hangi yapay zeka araçlarını kullandığını tespit etmelerinin önemine de işaret edilirken, üretken yapay zeka araçlarında, sisteme girilen verinin bu veriyi sağlayan tarafından nasıl kullanılacağının ve çıktının hangi sınırlamalarla kullanılabileceğinin net olmasının önemi de vurgulandı.",
+      "Yapay zeka modelleri karar süreçlerinde doğrudan kullanılmamalı",
+      "Raporda yapay zeka modellerinin karar süreçlerinde doğrudan kullanılmaması da dikkati çeken öneriler arasında yer alıyor. İşe alım, terfi, disiplin veya performans değerlendirme gibi alanlarda yapay zeka çıktılarının tek başına belirleyici olması hukuki ve etik risk oluşturabilirken, bu anlamda yapay zekanın karar veren değil, kararı destekleyen araç olarak konumlandırılması tavsiye ediliyor.",
+      "Çalışanların, iş süreçlerinde şirketlerin ve kurumların bilgisi ve onayı olmadan yapay zeka araçlarından yararlanmaları olarak tanımlanan \"gölge yapay zeka\" kullanımının riskleri de raporda değinilen hususlar arasında yer aldı.",
+      "Müşteriye hizmet veren sohbet botları için \"şeffaflık\" vurgusu",
+      "Raporda müşteri hizmetleri aşamasında kullanılan sohbet botlarına da yer verildi.",
+      "Bu anlamda müşterilerin yapay zekayla etkileşimde olduğunu bilmeleri şeffaflık açısından önem taşıyor. Şikayet niteliğinde veya hukuki sonuç doğurabilecek konularda tüketicilere doğrudan müşteri temsilcisine ulaşma imkanı sunulması öneriliyor.",
+      "Sohbet botlarının yanıtlarının onaylı bilgi havuzuna dayanması, kampanya, fiyat, iade, cayma hakkı ve ürün güvenliği konularında hatalı yönlendirme riskinin düzenli izlenmesi önem taşıyor."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "ETİK",
+      "SİBER GÜVENLİK",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/firma-bilgilerinin-yapay-zekaya-kontrolsuz-aktarimi-ticari-sirlari-riske-atiyor/4171602",
+      "image": "/img/firma-bilgilerinin-yapay-zekaya-kontrols-z-aktar-m-ticari-s--75hjy4.jpg"
+    },
+    "publishedAt": "2026-12-26T09:07:36.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "18pa0rc",
+    "rawTitle": "Firma bilgilerinin yapay zekaya kontrolsüz aktarımı ticari sırları riske atıyor",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "f_7arqep_my48nkjk",
+    "slug": "2026-nin-buyuk-kitap-bilmecesi-edebiyatseverleri-heyecanli-b-7arqep",
+    "title": "2026'nın Büyük Kitap Bilmecesi Edebiyatseverleri Heyecanlı Bir Yarışa Çağırıyor",
+    "excerpt": "Bernardine Evaristo, William Boyd ve Luke Kennard gibi çağdaş edebiyatın usta isimlerine karşı bilginizi sınayabileceğiniz kapsamlı bir edebiyat testi hazırlandı. Yılın öne çıkan kitapları ve kapaktan başlık tahmin etme oyunlarıyla edebiyat tutkunlarını keyifli bir yarışma bekliyor.",
+    "body": [
+      "Bernardine Evaristo, William Boyd, Luke Kennard ve daha birçok yazara karşı bilginizi sınayın. Ayrıca edebiyat dünyasında yılın özeti ve kapaktan kitap adını tahmin etme meydan okuması sizi bekliyor."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "The Guardian Books",
+      "Kitap",
+      "Edebiyat",
+      "Kültür Sanat"
+    ],
+    "source": {
+      "name": "The Guardian Books",
+      "url": "https://www.theguardian.com/books/2026/dec/26/the-big-books-quiz-of-2026",
+      "image": "https://i.guim.co.uk/img/media/17fa0fa75df61b4c3aaa1179471a26a5cfdfa2ce/0_57_3484_2787/master/3484.png?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ea455332b431f5e8c44fc29351017e80"
+    },
+    "publishedAt": "2026-12-26T09:00:18.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 5.5,
+    "dedupeKey": "foreign:7arqep",
+    "rawTitle": "The big books quiz of 2026",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "n_4vy23m_my48lcg2",
+    "slug": "dijitallesme-dalgasi-yayincilik-sektorunu-uretimden-okura-kadar-donustur-1jmi3f",
+    "title": "Dijitalleşme dalgası yayıncılık sektörünü üretimden okura kadar dönüştürüyor",
+    "excerpt": "Yayıncılık dünyasındaki dijitalleşme ve yapay zeka entegrasyonu, düşük tirajlı basımları ekonomik hale getirirken sektörde köklü değişimlerin habercisi oluyor.",
+    "body": [
+      "Dijitalleşme yayıncılıkta üretimden okurla buluşmaya kadar tüm süreçleri değiştiriyor",
+      "Yayıncılık sektöründe dijitalleşme, kitapların üretiminden tanıtımına, dağıtımından okurla buluşmasına kadar pek çok süreci dönüştürüyor.",
+      "Dijital platformlar ve sosyal medya, yayınevlerine yeni tanıtım ve erişim imkanları sunarken e-kitap ve sesli kitap gibi alternatifler de okuma alışkanlıklarını çeşitlendiriyor.",
+      "Yapay zekanın yayıncılık süreçlerinde kullanılmaya başlanması ise sektörde insan emeğinin ve mesleki uzmanlığın geleceğine ilişkin yeni tartışmaları da beraberinde getiriyor.",
+      "Anadolu Ajansının \"Yayıncılıkta Dijital Dönüşüm\" başlıklı dosya haberinin altıncı bölümünde Marmara Üniversitesi İlahiyat Fakültesi Vakfı (İFAV) Yayınları Yayın Yönetmeni Muhammed Yasin Can, dijitalleşmenin yayıncılık sektörüne etkilerini ve yapay zeka uygulamalarının sektördeki kullanımını değerlendirdi.",
+      "\"Dijital matbaa teknolojileri düşük tirajlı baskıları daha ekonomik hale getirdi\"",
+      "Can, yayıncılık sektöründe dijitalleşmenin yeni bir süreç olmadığını, yayınevlerinin yaklaşık 40 yıldır bilgisayar teknolojilerinden yararlandığını söyledi.",
+      "Özellikle sayfa düzeni ve kapak tasarımıyla başlayan dönüşümün zamanla editoryal çalışma, çeviri ve redaksiyon süreçlerine de yayıldığını ifade eden Can, bugün bir kitabın hazırlık aşamalarının büyük ölçüde dijital ortamda yürütüldüğünü kaydetti.",
+      "Can, matbaa teknolojilerindeki dönüşümün yayıncılık sektörü açısından önemli kolaylıklar sağladığına işaret ederek, dijital matbaacılığın düşük tirajlı kitapların basımını daha ekonomik hale getirdiğini, geleneksel ofset baskının belirli bir baskı adedini zorunlu kıldığını, bunun da özellikle satış potansiyeli sınırlı eserlerin yayımlanmasını güçleştirdiğini aktardı.",
+      "Kovid-19 salgını sonrası kitap baskı adetlerinde ciddi ölçüde azalma olduğuna dikkati çeken Can, \"Önceden 10 bin basılan bir kitap 5 bin, 5 bin basılan bir kitap ise 3 bin, hatta 2 bin yerine 1000 adet basılmaya başladı. Bu durum hem yazarları hem yayıncıları zorladı. Dijital matbaa teknolojileri ise düşük tirajlı baskıları daha ekonomik hale getirdi. Artık ticari beklentimiz yüksek olmasa da yayımlamak ve kataloğumuzda yer vermek istediğimiz kitapları daha az maliyetle basabiliyoruz. Bu, hem yazarlar hem de yayıncılar açısından çok önemli bir gelişme.\" diye konuştu.",
+      "\"Sektörde köklü bir değişim bekliyorum\"",
+      "Can, dijitalleşmenin okurla iletişimi artırdığını ancak ilişkinin temelini değiştirmediğini belirterek, dijital platformlar sayesinde okurlardan daha hızlı ve farklı kanallar aracılığıyla geri bildirim alabildiklerini ifade etti.",
+      "Sosyal medyanın kitapların görünürlüğü ve satış başarısı üzerindeki etkisine de değinen Can, yalnızca kitabın tanıtımını yapmanın yeterli olmadığını, eser üzerine konuşulması ve içerik üretilmesinin önem taşıdığını, kitabın kapağından başlığına, içeriğindeki bir cümleden ele aldığı konuya kadar pek çok unsurun sosyal medyada gündem oluşturabildiğini ve bu görünürlüğün de satış grafiklerine doğrudan yansıdığını kaydetti.",
+      "Basılı kitabın gelecek dönemde de varlığını sürdüreceğini düşündüğünü aktaran Muhammed Yasin Can, şöyle devam etti:",
+      "\"(Sektörde) köklü bir değişim bekliyorum. Fakat bu basılı kitabın nostalji olacağı anlamına gelmiyor. O kendini koruyacak. Zaten kitabın basılı formu pandemi sonrası bir imtihan oldu. Baskı adetlerinin düşüşünü biz zaten yaşadık. Bundan sonra da hepten (basılı kitabın) yok olacağına dair bir görüşü doğru bulmuyorum. Tabii köklü değişimin ne olması gerekiyor, bunun da temelleri 10 yıldır atıldı. Belki bundan sonra e-kitap, sesli kitap dışında üzerinde çalışılan başka formatlarla beraber yayıncı kitabı 3-4 farklı formatta yayınlayacak. Yani basılı nüsha tek başına yeterli olmayacak. Sektörü bence böyle bir yol bekliyor.\"",
+      "Can, korsan PDF kullanımına karşı okurlara yasal ve erişilebilir alternatifler sunulması gerektiğini de belirterek, \"Okura kitaplara film, dizi ve müzik platformları gibi kolay, güvenli, ekonomik ve yasal yollarla ulaşma imkanı sunmamız gerekiyor. Bunun için yayıncılar olarak sektörün diğer paydaşları, ilgili bakanlık ve teknoloji firmalarıyla birlikte hareket etmeliyiz.\" dedi.",
+      "\"Yapay zekayı kullanmanızda bir sakınca yok\"",
+      "Yapay zekanın yayıncılıkta fırsatların yanı sıra telif hakları açısından çözülmesi gereken sorunları da beraberinde getirdiğini vurgulayan Can, yazar, editör ve çevirmenlerin emeğiyle ortaya çıkan kitapların izinsiz ve karşılıksız şekilde yapay zeka eğitiminde kullanılmasına ilişkin uluslararası düzenlemeler yapılması ve yapay zekayla üretilen içeriklerin etiketlenmesi gerektiğini ifade etti.",
+      "Can, yapay zekanın yayıncılıkta henüz destekleyici bir araç olarak kullanıldığına işaret ederek, \"Grafik tasarımdan ve editoryal süreçlerde bu teknolojiden yararlanıyoruz. Bir işi 10 saatte yapmak yerine kendi kontrolünüzden çıkarmadan bir iki saatte tamamlayabiliyorsanız, yapay zekayı kullanmanızda bir sakınca yok.\" şeklinde konuştu.",
+      "\"Dil öğretiminin dijitalleşme ile ilişkisi çok daha eski\"",
+      "Muhammed Yasin Can, dijitalleşmenin dil öğretimine etkilerine ilişkin ise şu değerlendirmelerde bulundu:",
+      "\"Dil öğretimi yayıncılığı, normal kitap yayıncılığından daha farklı bir noktada. Dil öğretiminin dijitalleşme ile ilişkisi çok daha eski. Çünkü yıllardır bir kitabın içeriğini oluşturabilecek tüm bilgiyi, yöntemi, muhtevayı, video veya aplikasyon olarak da sunabiliyorsunuz. Dil öğretimi de bunu isteyen bir süreç ama dijitalleşme süreci aslında dil öğretiminde materyal üretimini destekleyici bir unsur olarak görünse de kitaba olan ilgiyi azaltan bir unsur.\"",
+      "Can, akademik ve inanç yayınlarının satışındaki düşüşte dijital erişim imkanlarının artmasının yanı sıra ekonomik koşulların da etkili olduğunu vurgulayarak, akademik kitaplarda okurların çoğunlukla yalnızca ihtiyaç duydukları bölümlere yöneldiğini, inanç yayınlarında ise kitap alımının zorunlu bir ihtiyaç olmaması nedeniyle ekonomik koşullardan daha fazla etkilendiğini sözlerine ekledi."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "YAYINCILIK",
+      "DİJİTALLEŞME",
+      "KİTAP"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/dijitallesme-yayincilikta-uretimden-okurla-bulusmaya-kadar-tum-surecleri-degistiriyor/4171599",
+      "image": "/img/dijitalle-me-yay-nc-l-kta-retimden-okurla-bulu-maya-kadar-t--10nm3e.jpg"
+    },
+    "publishedAt": "2026-12-26T09:00:11.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1jmi3fw",
+    "rawTitle": "Dijitalleşme yayıncılıkta üretimden okurla buluşmaya kadar tüm süreçleri değiştiriyor",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_e796n5_my48lcg9",
+    "slug": "yeni-bir-akilli-telefon-satin-alindiginda-ilk-gun-yapilmasi-gereken-ayar-1cnhta",
+    "title": "Yeni bir akıllı telefon satın alındığında ilk gün yapılması gereken ayarlar nelerdir?",
+    "excerpt": "Android ve iPhone cihazlarda veri aktarımından güvenlik yapılandırmalarına kadar ilk gün yapılması gerekenlerin adım adım rehberi.",
+    "body": [
+      "Yeni bir akıllı telefon alındığında veri aktarımı ve güvenlik ayarlarının eksiksiz yapılması büyük önem taşıyor.",
+      "Haberimizde Android ve iPhone cihazlar için menü yollarını ve ilk gün yapılacaklar listesini derledik."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "AKILLI TELEFON",
+      "ANDROID",
+      "İPHONE"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/yeni-telefon-alinca-ilk-ayarlar",
+      "image": "/img/yeni-telefon-al-nca-ilk-ayarlar-nas-l-yap-l-r-6kutwk.jpg"
+    },
+    "publishedAt": "2026-12-26T08:42:46.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 8.2,
+    "dedupeKey": "1cnhtag",
+    "rawTitle": "Yeni telefon alınca ilk ayarlar nasıl yapılır",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_16ngj06_my48lcga",
+    "slug": "samsung-aralik-ayi-guvenlik-guncellemesini-alan-galaxy-modelleri-hangile-1ibznf",
+    "title": "Samsung Aralık ayı güvenlik güncellemesini alan galaxy modelleri hangileri?",
+    "excerpt": "Samsung, amiral gemisi Galaxy S serisi ve katlanabilir cihazlarının yanı sıra A serisi için de aralık ayı güvenlik yamasını yayınladı.",
+    "body": [
+      "Galaxy S26, S25 ve S24 serisinin yanı sıra katlanabilirler ve Galaxy A serisi de yeni güvenlik yamasını aldı. Galaxy S23 serisi ise hala Kasım yamasında bekliyor.",
+      "Güncellemeler cihazların kararlılığını artırırken bilinen güvenlik açıklarını kapatıyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "SAMSUNG",
+      "GALAXY",
+      "GÜNCELLEME"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/samsung-aralik-guncellemesi-alan-modeller-turkiye",
+      "image": "/img/samsung-aral-k-g-ncellemesi-alan-modeller-1lank9.jpg"
+    },
+    "publishedAt": "2026-12-26T08:29:49.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 8.2,
+    "dedupeKey": "1ibznfu",
+    "rawTitle": "Samsung Aralık güncellemesi alan modeller",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1bmdnt5_my48lcfo",
+    "slug": "yapay-zeka-tehditleri-kurumlari-kagit-ve-mikrofilme-yonlendiriyor-18useb",
+    "title": "Yapay zeka tehditleri kurumları kağıt ve mikrofilme yönlendiriyor",
+    "excerpt": "Yapay zeka kaynaklı siber saldırılar ve sistem kesintileri dijital güvenliği sarsarken, şirketler ve resmi kurumlar acil durumlar için basılı evrak ile mikrofilmlere geri dönüyor.",
+    "body": [
+      "Yapay zeka çağında artan siber saldırılar ve sistem kesintileri, verilerin yalnızca dijital ortamda saklanmasına duyulan güveni sarsarken, kurumların her an erişilebilir çevrim dışı yedeklere yönelmesiyle kağıt ve mikrofilm yeniden gündeme geldi.",
+      "Kasım ve aralıkta bazı bilgisayar sistemlerinin çökmesi, müşteri bilgilerinin çalınması ve yapay zeka destekli siber saldırılar, kurumları önemli belgeleri yeniden kağıda dökmeye itti. Microsoft'un 12 Kasım'da yaşadığı küresel Microsoft 365 kesintisi nedeniyle hizmetlere saatlerce erişilemedi. Şirket sorunun bir ağ ayar değişikliğinden kaynaklandığını duyurdu. Kesintiden etkilenen Kanada ve İngiltere'deki bazı hastaneler çalışanlar hasta kayıtlarını kağıt üzerinde tutmak zorunda kaldı.",
+      "ABD'li banka JPMorgan Chase ile ödeme sistemleri şirketleri Visa ve Mastercard, 19 Kasım'da çalıştıkları dış hizmet sağlayıcılarına düzenlenen siber saldırıda bazı müşterilerin ad ve e-posta gibi pazarlama bilgilerinin etkilendiğini duyurdu. Yine ABD'li finans ve emeklilik şirketi Principal Financial Group ise 2 Aralık'ta tespit ettiği şüpheli hareket nedeniyle sistemlerini yaklaşık 12 gün kapattı. 11 milyondan fazla katılımcıyı etkileyen kesintiye ilişkin şirket, 16 Aralık'ta olayın yapay zeka izleri taşıyan bir siber saldırı olduğunu açıkladı.",
+      "Bu kesintilerin ardından bazı şirket yöneticileri sistemlere erişimin kopması ihtimaline karşı ekiplerinden çalışma arkadaşlarının telefon numaraları gibi temel bilgileri kağıda yazdırmalarını istedi. Kanada Siber Güvenlik Merkezi de 15 Aralık'ta yayımladığı rehberde, bankacılık, iletişim, elektrik ve diğer temel hizmetlerde en az 72 saat sürebilecek kesintilere karşı banka ekstreleri, sigorta poliçeleri ve acil numaraların basılı kopyalarını saklamayı önerdi.",
+      "Bu önlemlerin arkasında yeni nesil yapay zeka modellerinin kötüye kullanılabileceği endişesi de bulunuyor. OpenAI'ın GPT-6.3 Astra gibi modellerinin kamera görüntüsünden telefon parolası tahmin etmesi veya kalem sesinden el yazısını çözmesi, bu araçların siber saldırılarda kullanılabileceği kaygısını artırıyor. Saldırı verileri de bu tabloyu doğruluyor. ABD'li siber güvenlik şirketi CrowdStrike, kasımda yapay zeka destekli saldırıların temmuza göre 91 kat arttığını, internet altyapı ve güvenlik şirketi Cloudflare ise 1 Aralık'tan bu yana acil müdahale çağrılarının yüzde 3 bin yükseldiğini bildirdi.",
+      "ABD'li teknoloji şirketi IBM'in verilerine göre yapay zeka kaynaklı saldırılar 2025'ten 2026'ya yüzde 56 artarken yatırım bankacılığı ve araştırma şirketi Evercore ISI'nın analistleri bu tehditlerin 2027'de finansal istikrar için başlıca risk olacağını öngördü.",
+      "Artan siber riskler uzun ömürlü arşivleme araçlarını da yeniden gündeme getirdi. ABD'li fotoğraf ve baskı teknolojileri şirketi Eastman Kodak, 2023'te durdurduğu mikrofilm üretimine döneceğini 8 Aralık'ta duyurdu. Fujifilm'in 2025'te pazardan çıkmasının ardından oluşan boşluğu hedefleyen şirket, İngiliz arşivleme firması Genus ile 2027'de kamu kurumları, üniversiteler ve kütüphanelere 16 ve 35 milimetrelik üç farklı arşiv filmi sunmaya hazırlanıyor. Uygun koşullarda 500 yıl dayanabilen bu filmler, dijital sistemleri silebilecek saldırılara karşı kalıcı yedekleme imkanı sağlıyor.",
+      "Uzmanlar, kağıdın dijital işleyişin yerini almasını beklemiyor ve basılı kopyaların kalıcı bir dönüşten çok kesinti hazırlığı olarak görülmesi gerektiğini belirtiyor.",
+      "Çevrim dışı yedekleme beklentisi ABD borsalarında yazıcı, arşiv ve kağıt şirketlerinin hisselerine alım getirdi. Buna karşın büyük şirketlerden siber saldırı kaynaklı yeni bir toplu sipariş açıklaması yapılmadı. Örneğin ABD'li baskı ve belge yönetimi şirketi Xerox ekimde ortaklarına kar payı dağıtımını durdurup yıllık kar beklentisini düşürmüş, üçüncü çeyrek gelirleri de geçen yıla göre yüzde 4,7 azalarak 1,87 milyar dolara inmişti.",
+      "Buna rağmen Xerox hisseleri aralık ortasından bu yana iki katından fazla yükseldi. Haziran sonunda 3,11 dolar olan hisse, 16 Aralık'ta 0,55 dolara kadar gerilemişti. Hissenin düşeceğine oynayan yatırımcıların zarar kesmek için hızla alıma geçmesinin de etkisiyle Xerox, 24 Aralık'ı 1,31 dolardan kapattı. ABD'li fotoğraf ve baskı teknolojileri şirketi Eastman Kodak'ın hisseleri haziran sonunda 9,25 dolarken 4 Kasım'da 7,51 dolara kadar indi. Mikrofilm üretimine dönüş kararının açıklandığı 8 Aralık'ta 7,63 dolar olan hisse, 24 Aralık'ta 11,16 dolara çıktı. ABD'li bilgisayar ve yazıcı üreticisi HP'nin hisseleri de 15 Aralık'taki 27,34 dolar seviyesinden üst üste yedi işlem günü yükselerek 24 Aralık'ta 32,94 dolara ulaştı. Öte yandan alımlar kağıt üreticilerine de yansıdı. ABD merkezli ofis kağıdı üreticisi Sylvamo'nun hisseleri 23 Aralık'ta yaklaşık yüzde 5 yükseldi."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "SİBER GÜVENLİK",
+      "TEKNOLOJİ",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-kaynakli-siber-guvenlik-kaygilari-kagit-ve-mikrofilmi-yeniden-gundeme-tasidi/4171569",
+      "image": "/img/yapay-zeka-kaynakl-siber-g-venlik-kayg-lar-ka-t-ve-mikrofilm-8r5pzp.jpg"
+    },
+    "publishedAt": "2026-12-26T08:27:47.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "18usebl",
+    "rawTitle": "Yapay zeka kaynaklı siber güvenlik kaygıları kağıt ve mikrofilmi yeniden gündeme taşıdı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_135m1u0_my48lcfu",
+    "slug": "maserati-nin-efsane-modelleri-granturismo-ve-grancabrio-turkiye-ye-geliy-4xmo8s",
+    "title": "Maserati'nin efsane modelleri GranTurismo ve GranCabrio Türkiye'ye geliyor",
+    "excerpt": "İtalyan lüks otomobil üreticisi Maserati'nin güçlü motorları ve tamamen elektrikli Folgore versiyonlarıyla öne çıkan yeni modelleri 2027'nin ilk çeyreğinde satışa çıkıyor.",
+    "body": [
+      "İtalyan lüks otomobil üreticisi Maserati, Gran Turismo geleneğinin en güçlü iki temsilcisi GranTurismo ve GranCabrio’yu Türkiye yollarıyla buluşturmaya hazırlanıyor.",
+      "Henüz fiyatları açıklanmayan araçlar hakkında yapılan açıklamada, yenilenen tasarımları, Formula 1 teknolojisinden ilham alan 590 HP’ye varan güçteki V6 Nettuno motorları, 760 HP güç üreten tamamen elektrikli Folgore versiyonları ve genişletilen kişiselleştirme seçenekleriyle dikkat çeken yeni GranTurismo ve GranCabrio, 2027 yılının ilk çeyreğinde Türkiye’de satışa sunulacak denildi.",
+      "GranTurismo Folgore, 325 km/s maksimum hızı ve 540 kilometrenin üzerindeki menziliyle öne çıkarken, GranCabrio Folgore ise 290 km/s maksimum hızıyla dünyanın en hızlı tamamen elektrikli üstü açık otomobilleri arasında yer alıyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "OTOMOBİL",
+      "MASERАТİ",
+      "ELEKTRİKLİ ARAÇ"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/maserati-granturismo-ve-grancabrio-turkiyeye-geliyor/",
+      "image": "/img/maserati-granturismo-ve-grancabrio-t-rkiye-ye-geliyor-19xak9.jpg"
+    },
+    "publishedAt": "2026-12-26T08:20:49.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "4xmo8s",
+    "rawTitle": "Maserati GranTurismo ve GranCabrio, Türkiye’ye geliyor",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_11vkw5o_my48lcg6",
+    "slug": "1-uluslararasi-filistin-filmleri-festivali-nde-oduller-sahiplerini-buldu-v8bqaa",
+    "title": "1. uluslararası filistin filmleri festivali'nde ödüller sahiplerini buldu",
+    "excerpt": "Kültür ve Turizm Bakanlığı desteğiyle düzenlenen 1. Uluslararası Filistin Filmleri Festivali, Atatürk Kültür Merkezi'nde gerçekleştirilen törenle sona erdi.",
+    "body": [
+      "1. Uluslararası Filistin Filmleri Festivali'nde ödüller sahiplerini buldu",
+      "Kültür ve Turizm Bakanlığı Sinema Genel Müdürlüğünün destekleri ve İstanbul Valiliğinin ev sahipliğinde düzenlenen 1. Uluslararası Filistin Filmleri Festivali sona erdi.",
+      "Özgürlüğün İnşası temasıyla, Fatih Belediyesi himayesinde 21 Aralık'ta 500'ü aşkın konuğun katılımıyla açılan festivalin yarışmasına, 29 ülkeden 1600'ü aşkın başvuru geldi. Dört gün süren gösterim, söyleşi ve buluşmaların ardından 12 finalist ve 12 özel seçki olmak üzere toplam 24 yapım izleyiciyle buluştu.",
+      "Atatürk Kültür Merkezi (AKM) Yeşilçam Sineması'ndaki kapanış töreninde konuşan Festival Direktörü Ceyhan Aksoy, ateşkes sürecinin ardından gündemde geri plana itilen Gazze'yi yeniden tartışmaya açmak istediklerini belirterek, katılımcılara ve destek veren kurumlara teşekkür etti.",
+      "Festivalin ilk yılında birincilik ödülü, Hopeless Clap (Umutsuz Alkış) filminin yönetmeni Omar Saleh'e verildi.",
+      "Saleh, ödülü almasının ardından Filistin'i konu alan filmlere manevi ve maddi destek verilmesi gerektiğini dile getirerek, sinemanın özünde insan için yapıldığını söyledi.",
+      "AA muhabirine de açıklamada bulunan Saleh, ödülün kendisi için birincil amaç olmadığını vurgulayarak, \"Haberi ilk aldığım zaman gerçekten çok duygulandım. Çünkü amaç ödül almak değil, sadece gazetede insanlardan aldığımız hikayeleri buraya taşımak ve dereceyi almak beni çok mutlu etti.\" dedi.",
+      "Gerçek bir hikayeye dayanan filmin asıl sahiplerinin bulunduğunu anlatan Saleh, \"Bu hikayenin sahipleri, yaşasalar da yaşamasalar da gerçek insanlar. Filmin ödül alması, bu hikayenin artık gizli kalmadığı ve tüm dünyaya ulaştığı anlamına geliyor.\" diye konuştu.",
+      "Festivalde ikincilik ödülü ise Hind Under Siege (Hind Kuşatma Altında) filmiyle yönetmen Naji Mustafa'ya, üçüncülük ödülü ise Chalk (Tebeşir) filmiyle yönetmen Abdullah Alonqy'a verildi.",
+      "Bu yıl Hind Receb Özel Ödülü'nün sahibi Lullaby of Silence (Sessizliğin Ninnisi) filmi oldu. Ödül, filmin yönetmeni Serhat Boylu'ya takdim edildi.",
+      "Özel Teşekkür Plaketi, jüri değerlendirmesinde ilk üçle arasında yarım puan fark bulunan Anka Kuşu Gazze (Gaza the Phoenix) filminin yönetmenleri Kübra Kuruali ve Kaan Burak Şen'e verildi.",
+      "Festivalde ödül töreninin ardından kapanış filmi olarak Hopeless Clap gösterildi. Program, Fares Anbar, Ahmet Madhoun ve Elamine Larba'nın seslendirdiği Filistin şarkılarıyla sona erdi.",
+      "İstanbul'da ilk kez gerçekleştirilen 1. Uluslararası Filistin Filmleri Festivali, Filistin anlatılarına uluslararası sinema dünyasında daha geniş bir alan açmak amacıyla gelecek yıllarda da çalışmalarını sürdürmeyi hedefliyor."
+    ],
+    "category": "sinema",
+    "tags": [
+      "FESTİVAL",
+      "SİNEMA",
+      "FİLİSTİN"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/kultur/1-uluslararasi-filistin-filmleri-festivalinde-oduller-sahiplerini-buldu/4171561",
+      "image": "/img/1-uluslararas-filistin-filmleri-festivali-nde-d-ller-sahiple-1yth3q.jpg"
+    },
+    "publishedAt": "2026-12-26T08:20:10.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "v8bqaa",
+    "rawTitle": "\"1. Uluslararası Filistin Filmleri Festivali\"nde ödüller sahiplerini buldu",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_o3yr1u_my48lcga",
+    "slug": "render-nedir-ve-bilgisayar-teknolojilerinde-ne-amacla-kullanilir-t52fd",
+    "title": "Render nedir ve bilgisayar teknolojilerinde ne amaçla kullanılır?",
+    "excerpt": "3D modelleme programlarından video kurgu yazılımlarına kadar render alma işleminin mantığı, CPU ile GPU farkları ve popüler yazılımlardaki kullanımı.",
+    "body": [
+      "3D programlardan video kurgusuna kadar render'ın nasıl çalıştığını, Blender'daki render motorlarını ve Premiere Pro'da render almayı anlattık.",
+      "İşlemci (CPU) ile grafik kartı (GPU) arasındaki render farkları da içerikte detaylandırıldı."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "RENDER",
+      "DONANIM",
+      "YAZILIM"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/render-ne-demek",
+      "image": "/img/render-ne-demek-render-almak-ne-i-e-yarar-1g2d5t.jpg"
+    },
+    "publishedAt": "2026-12-26T08:18:29.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 8.2,
+    "dedupeKey": "t52fd",
+    "rawTitle": "Render Ne Demek? Render Almak Ne İşe Yarar?",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1p4red6_my48lcfs",
+    "slug": "2026-yilindaki-dunya-capindaki-arkeolojik-kesifler-insanlik-tarihine-isi-57hgsg",
+    "title": "2026 yılındaki dünya çapındaki arkeolojik keşifler insanlık tarihine ışık tuttu",
+    "excerpt": "Güney Afrika'da tespit edilen en erken zehirli ok uçlarından Vezüv papirüslerinin deşifresine kadar 2026'da gün yüzüne çıkan bulgular tarihin bilinmeyen yönlerini araladı.",
+    "body": [
+      "BAŞLIK: Dünya genelinde 2026'daki arkeolojik bulgular insanlığın geçmişine dair yeni ipuçları sundu",
+      "Güney Afrika'daki ok uçlarında zehrin en erken kullanımlarından birinin tespitinden Vezüv Yanardağı'nın kömürleştirdiği papirüslerin deşifresine kadar 2026'daki arkeolojik gelişmeler, insanlığın kadim tarihine ve kültürel mirasına ışık tuttu.",
+      "Siyasi çalkantılar ve bölgesel çatışmaların damga vurduğu 2026, dünyanın dört bir yanında yapılan arkeolojik keşiflerle insanlığın geçmişine ilişkin yeni bilgilerin gün yüzüne çıkarıldığı bir yıl oldu.",
+      "Bu kapsamda AA muhabiri, 2026'da gerçekleştirilen arkeolojik kazıları derledi.",
+      "Mısır'ın kuzeyindeki Menufiye vilayetinde yürütülen arkeolojik kazılar, antik mezarlığı gün yüzüne çıkardı.",
+      "Ebu Bellu arkeolojik alanında yürütülen çalışmalar sonucunda çok sayıda mezar ve tabutun bulunduğu geniş nekropol alanı ortaya çıkarıldı, alanda taş ve seramik tabutların yanı sıra ahşap tabut kalıntıları, kerpiçten inşa edilmiş kubbeli mezarlar ile iç bölümleri kireç taşından yapılmış mezar yapıları bulundu.",
+      "Çalışmalarda ayrıca insan biçiminde tasarlanmış seramik tabutlar, insan kalıntıları, altından yapılmış dil figürleri, küpeler, kolyeler, muskalar, böcek biçimli tılsımlar ve mezar heykelcikleri de gün yüzüne çıkarıldı.",
+      "İlk incelemelerin bu alanın orta gelir kesimine mensup kişilerin defnedildiği mezarlık olabileceğine işaret ettiği belirtildi.",
+      "Mısır'ın Kalubiye vilayetinde de benzer şekilde, farklı mimari stillere ait çok sayıda kayaya oyulmuş mezar keşfedildi.",
+      "Tel Yahudiye arkeolojik alanında faaliyet yürüten arkeologların keşfettiği mezarların yakınlarında kullanıldıkları zaman diliminin tespit edilmesine yardımcı olacak çok sayıda taşınabilir eser de bulundu.",
+      "Uzmanlara göre bölgenin killi ve alüvyonlu toprak yapısı nedeniyle bu tür kaya oyma mezarlara bölgede nadiren rastlanıyor.",
+      "Güney Afrika'da zehrin en erken kullanımı",
+      "Stockholm Üniversitesi öncülüğündeki araştırmacılar, Güney Afrika'nın doğusundaki Umhlatuzana kaya sığınağında 1985'te gün yüzüne çıkarılan ok uçlarını inceledi.",
+      "Araştırmacılar, kuvarstan yapılan ok uçlarında, bölgede yetişen \"Boophone disticha\" adlı bitkiden elde edildiği değerlendirilen iki zehirli bileşiğin kalıntılarını tespit etti.",
+      "Böylece, daha önce 35 bin yıl öncesine dayanan zehirli silah kullanımına ilişkin en eski kanıt, söz konusu keşifle 25 bin yıl daha geriye taşınmış oldu.",
+      "Araştırmacılara göre bu, ilk insanların bugünlere yakın bilişsel yeteneklere sahip olduğu yönündeki bilimsel kanıtları güçlendiriyor.",
+      "Vezüv Yanardağı'nın patlamasında kömürleşen yaklaşık 2 bin yıllık papirüsler deşifre edildi",
+      "Bilim insanları, Vezüv Yanardağı'nın yaklaşık 2 bin yıl önce patlaması sonucu kömürleşen ve 1752'de İtalya'nın antik Herculaneum kentinde gün yüzüne çıkarılan papirüslerin deşifre edilmesinde önemli ilerleme kaydetti.",
+      "Kentte Roma İmparatorluğu'nun temellerini atan Jül Sezar'ın kayınpederine ait olduğu düşünülen villada bulunan 400'den fazla papirüs, kırılgan yapıları nedeniyle yüzyıllar boyunca tam olarak okunamadı.",
+      "ABD'deki Kentucky Üniversitesi ve \"Vesuvius Challenge\" Projesi bünyesindeki araştırmacılar, gelişmiş görüntüleme teknolojileri ve makine öğrenimi yöntemleriyle papirüsleri fiziksel müdahalede bulunmadan dijital ortamda açmayı başardı.",
+      "Araştırmacılar, bir papirüsün bugünlere ulaşan yaklaşık 20 sütunluk bölümünün tamamını okumayı başardı, çeşitli papirüslerde en az 230 sütunluk metni de deşifre etti.",
+      "Bulgular arasında filozof Philodemos'un daha önce tek bölümden oluştuğu düşünülen \"Tanrılar Üzerine\" adlı eserinin 8 kısımdan oluştuğuna ilişkin kanıtlar da yer aldı.",
+      "Şimdiye kadar papirüslerin yalnızca yaklaşık yüzde 10'unun tarandığı belirtilirken kullanılan teknolojinin antik dünyaya ilişkin yeni bilgilerin ortaya çıkarılmasına olanak sağlayabileceği değerlendiriliyor.",
+      "Maya matematikçisinin kimliği ilk kez tespit edildi",
+      "Guatemala'daki Xultun antik kentinde çalışmalar yürüten arkeologlar, 8'inci yüzyılda yaşamış Maya matematikçisi ve astronomunun adını ilk kez tespit etti.",
+      "2010'da keşfedilen odanın duvarlarındaki hiyeroglifleri inceleyen araştırmacılar, \"Beyaz Göğüslü Tilki\" anlamına gelen \"Sak Tahn Waax\" ismini deşifre etti.",
+      "Araştırmacılar, bu kişiye atfedilen matematiksel hesaplamaların Venüs ve Mars'ın hareketlerine ilişkin olduğunu belirledi.",
+      "Hesaplamaların yer aldığı odanın, Maya astronomlarının bilimsel çalışmalarını yürüttüğü atölye olarak kullanıldığı değerlendiriliyor.",
+      "Keşif, antik Maya uygarlığında bilimsel çalışmalarıyla ilişkilendirilerek kimliği belirlenen ilk matematikçi ve astronomu ortaya çıkarması açısından önem taşıyor.",
+      "Mısır'da 3 bin 500 yıldan daha eski firavun dönemi mezarı bulundu",
+      "Mısır'ın güneyindeki Luksor kentinin batı yakasında bulunan Deyrü'l-Bahri'deki Kraliçe Hatşepsut Tapınağı yakınlarındaki Doğu Asasif bölgesinde yürütülen kazı çalışmaları sırasında bir mezar keşfedildi.",
+      "Bu mezarın, 17. Hanedanlık döneminden kalma \"Teti Nefer\" adlı üst düzey devlet görevlisine ait olduğu kaydedildi.",
+      "Keşifle birlikte, orijinal arkeolojik bağlamı içinde eksiksiz cenaze eşyası grubuna da ulaşıldığı belirtildi.",
+      "Peru'da 1600 yıllık mezarlıkta tek gözlü bebek iskeleti kalıntıları bulundu",
+      "Güney Amerika ülkesi Peru'da yapılan kazılar ilginç bir durumu ortaya çıkardı.",
+      "Palpa Vadisi'ndeki antik Nazca halkına ait mezarlıkta yapılan kazılarda siklopya (tek gözlülük) vakası görülen bebeğin iskeleti bulundu.",
+      "DNA analizlerinde yaklaşık 1600 yıl önce yaşamış bebeğin 13'üncü kromozomunun fazladan bir kopyasını taşıdığı belirlendi.",
+      "Tayland'da 2 bin yıl öncesine ait altın yüzükler bulundu",
+      "Tayland'ın Phetchaburi bölgesindeki \"Don Yai Thong\" arkeolojik alanı, bölge sakinlerinin yılın başlarında pirinç tarlasında antik bronz davullara ait parçalar bulmasının ardından keşfedildi.",
+      "Kazı çalışmalarının ardından bu alanın 1500 ila 2500 yıl öncesine dayanan döneme ait olduğu saptandı.",
+      "Başkent Bangkok'un yaklaşık 130 kilometre güneybatısında bulunan \"Don Yai Thong\"da yıl ortalarında gerçekleştirilen kazı çalışmaları sırasında ise 2 bin yıl öncesine ait olduğu düşünülen iki altın yüzük bulundu.",
+      "Bu yüzüklerin birinde eski Hint yazı sistemi Brahmi alfabesine ait olduğu düşünülen karakterler yer alırken diğerinde ise herhangi bir desen tespit edilmedi.",
+      "Yetkililer, bunun Hint toplumunda tüccar sınıfını oluşturan \"Vaishya\" kastına mensup tüccara ait olduğunun değerlendirildiğini kaydetti.",
+      "Kuzey Kore'de Neolitik ve Bronz Çağ'a ait kalıntılar",
+      "Kuzey Kore'nin güneybatısındaki Nampho şehrinin Onchon bölgesinde kazı çalışmaları yapıldı.",
+      "5 bin ila 5 bin 500 yıl öncesine ait bazı arkeolojik kalıntılar bulan araştırmacılar, analizler sonucunda bunların tuz depolama ve işleme tesislerine ait olduğunu tespit etti.",
+      "Ayrıca, bölgede bulunan çömlek parçasına dayanılarak kalıntıların Neolitik Çağ'dan Bronz Çağ'a kadar uzanan dönemde faaliyet gösteren tesise ait olduğu belirlendi."
+    ],
+    "category": "bilim",
+    "tags": [
+      "ARKEOLOJİ",
+      "TARİH",
+      "BİLİM"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/kultur/dunya-genelinde-2026daki-arkeolojik-bulgular-insanligin-gecmisine-dair-yeni-ipuclari-sundu/4171552",
+      "image": "/img/d-nya-genelinde-2026-daki-arkeolojik-bulgular-insanl-n-ge-mi-1o47b6.jpg"
+    },
+    "publishedAt": "2026-12-26T08:13:29.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "57hgsg",
+    "rawTitle": "Dünya genelinde 2026'daki arkeolojik bulgular insanlığın geçmişine dair yeni ipuçları sundu",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1cy6334_my48lcgb",
+    "slug": "take-two-interactive-den-surpriz-marka-basvurusu-sixm-nedir-qj604p",
+    "title": "Take-Two ınteractive'den sürpriz marka başvurusu: SixM nedir?",
+    "excerpt": "GTA 6'nın yayıncısı Take-Two, özel oyun sunucusu yazılımlarını ve sanal pazar yerlerini kapsayan 'SixM' için resmi marka başvurusunda bulundu.",
+    "body": [
+      "GTA 6'nın yayıncısının başvuruları özel oyun sunucusu yazılımlarını ve sanal eşya satılan bir pazar yerini de içeriyor.",
+      "Aynı adı taşıyan hayran projesinin daha önce beta aşamasına çıktığı biliniyor."
+    ],
+    "category": "sinema",
+    "tags": [
+      "TAKE-TWO",
+      "OYUN",
+      "GTA"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/take-two-sixm-marka-basvurusu-gta-6",
+      "image": "/img/take-two-sixm-i-in-marka-ba-vurusu-yapt-zncqbn.jpg"
+    },
+    "publishedAt": "2026-12-26T08:07:43.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 8.2,
+    "dedupeKey": "qj604p",
+    "rawTitle": "Take-Two SixM için marka başvurusu yaptı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1ctwtcj_my48lcg0",
+    "slug": "abd-deki-yapay-zeka-patlamasi-veri-merkezlerinin-su-ve-enerji-tuketimini-hyn8cl",
+    "title": "ABD'deki yapay zeka patlaması veri merkezlerinin su ve enerji tüketimini uçuruyor",
+    "excerpt": "ABD'de hızla yayılan yapay zeka teknolojileri, veri merkezlerinin elektrik ve su ihtiyacını katlayarak artırırken, 2030 yılı için çevre ve altyapı uyarıları yapılıyor.",
+    "body": [
+      "ABD'deki yapay zeka talebi veri merkezlerinin su ve enerji ihtiyacını artırıyor",
+      "ABD'de yapay zeka talebinin artması, veri merkezlerinin elektrik ve su tüketimini yükseltirken, tesislerin 2030'da ülkenin toplam elektrik tüketiminin yüzde 11,8'ini oluşturabileceği ve su kaynakları üzerindeki baskının derinleşebileceği öngörülüyor.",
+      "Giderek yaygınlaşan yapay zeka modellerinin eğitilmesi ve kullanılması için daha fazla bilgi işlem gücüne ihtiyaç duyuluyor. Bu nedenle ABD'nin enerji talebindeki artışta veri merkezleri önemli rol oynuyor.",
+      "Lawrence Berkeley Ulusal Laboratuvarı Enerji Analizi Bölümü tarafından bu yıl yayımlanan \"ABD Veri Merkezlerinin Enerji Kullanımı Raporu: 2025 Güncellemesi\", bu eğilimin gelecek yıllarda belirginleşeceğine işaret ediyor.",
+      "Rapora göre, ABD'deki veri merkezlerinin elektrik tüketimi 2024'te 192 teravatsaatle ülkenin toplam elektrik tüketiminin yüzde 4,7'sini oluşturdu.",
+      "Bu miktarın 2030'da 649 teravatsaate yükselmesi, veri merkezlerinin toplam elektrik tüketimindeki payının 2,5 katına çıkarak yüzde 11,8'e ulaşması bekleniyor.",
+      "Çeşitli senaryolarda ülkedeki veri merkezlerinin 2030'daki elektrik tüketiminin 521 ile 843 teravatsaat arasında değişebileceği, bu miktarın ABD'nin toplam elektrik tüketiminin yüzde 9,5 ila 15,3'üne karşılık gelebileceği tahmin ediliyor.",
+      "Önceki raporda veri merkezlerinin ABD'nin toplam elektrik tüketimindeki payının 2028'e kadar yüzde 6,7 ile yüzde 12 arasında öngörüldüğü dikkate alındığında, veri merkezlerinin elektrik tüketimine ilişkin beklentilerin yükseldiği görülüyor.",
+      "Veri merkezlerinin boyutu ve güç yoğunluğu artıyor",
+      "Yeni veri merkezlerinin devreye alınmasının yanı sıra tesislerin fiziksel büyüklüğünün ve birim alan başına güç yoğunluğunun artması, bu tesislerin elektrik kapasitesindeki büyümeye yansıyor.",
+      "Goldman Sachs Research'ün proje bazlı veriler üzerinden yaptığı analiz de ABD'de veri merkezlerinin enerji ihtiyacındaki artışın hızlanacağına işaret ediyor.",
+      "Analize göre, veri merkezlerinin elektrik kapasitesinin 2027'de 28 gigavat artarak 92 gigavata ulaşması bekleniyor. Bu tutarın, 2026 yılı için öngörülen 18 gigavatlık artışın üzerinde olacağı öngörülüyor.",
+      "Mevcut proje takvimlerine göre 2028'de devreye alınacak yeni veri merkezi elektrik kapasitesinin 52 gigavat olacağı öngörülürken, bu kapasite artışının Virginia ve Texas'ta yoğunlaşacağını tahmin ediliyor.",
+      "2020'de ortalama 16 megavat olan bir veri merkezinin elektrik kapasitesinin, bu yıl yaklaşık 2 katına çıkarak 31 megavata, 2028'de ise 49 megavata yükselmesi bekleniyor.",
+      "Elektrik tüketimi su kullanımını da artırıyor",
+      "Veri merkezlerinde kullanılan yüksek kapasiteli işlemcilerin çalışma sırasında önemli miktarda ısı üretmesi dolayısıyla ekipmanların soğutulması gerekiyor.",
+      "Yaygın kullanılan buharlaşmalı soğutma sistemlerinde suyun bir bölümü buharlaşma yoluyla kaybediliyor. Alternatif soğutma teknolojileri ise doğrudan su tüketimini azaltsa da bu yöntemlerin daha fazla elektrik gerektirmesi enerji üretiminden kaynaklanan dolaylı su tüketimini artırıyor.",
+      "Veri merkezlerinin elektrik ihtiyacının sürekli artması da enerji üretimi sırasında kullanılan su miktarını gündeme getiriyor. Soğutma süreçlerinde önemli miktarlarda su kullanan elektrik santralleri, bu elektriği kullanan veri merkezlerinin dolaylı su tüketimine katkıda bulunuyor.",
+      "ABD merkezli düşünce kuruluşu Stratejik ve Uluslararası Çalışmalar Merkezi (CSIS) tarafından bu ay yayımlanan bir çalışmada, ülkedeki veri merkezlerinin 2023'te soğutma amacıyla doğrudan 66 milyar litre su tükettiği belirtiliyor.",
+      "Söz konusu çalışmada, veri merkezlerinin elektrik üretiminden kaynaklanan dolaylı su tüketiminin, doğrudan su tüketiminin 12 katına ulaştığı tahmin ediliyor.",
+      "CSIS'in aktardığı tahminlere göre, 2027 yılına gelindiğinde soğutma ve enerji üretimiyle bağlantılı toplam su çekim miktarının 4,2 ila 6,6 trilyon litreye ulaşabileceği öngörülüyor.",
+      "Lawrence Berkeley Ulusal Laboratuvarı ise ABD'deki veri merkezlerinin 2023 yılındaki doğrudan ve dolaylı su tüketiminin yıllık 866 milyar litreye ulaştığını hesaplıyor.",
+      "Bölgesel su kaynakları ve altyapı üzerinde baskı",
+      "Veri merkezlerinin özellikle su kaynaklarının halihazırda baskı altında olduğu bölgelerde yoğunlaşmasının yerel sorunlara neden olabileceği belirtiliyor.",
+      "Örneğin Arizona eyaletinin Phoenix kentinde planlanan veri merkezlerinin şehrin yıllık su bütçesinin yüzde 18'ini tüketebileceği, Teksas'ta ise bu tesislerin 2040'a kadar toplam su kullanımının yüzde 9'unu gerçekleştirebileceği öngörülüyor.",
+      "Çalışmada ayrıca, ABD'deki veri merkezlerinin 2030 yılına gelindiğinde günlük toplam 2,64 ila 5,49 milyar litre ek su kapasitesine ihtiyaç duyabileceği, bu ihtiyacın karşılanması için 7 milyar ila 58 milyar dolar arasında yeni altyapı yatırımı gerekebileceği tahminine yer veriliyor.",
+      "ABD'deki su altyapısının önemli bir kısmının yetersiz veya eski durumda olduğu göz önünde bulundurulduğunda, mevcut sistemlerin bakımı için 91 milyar dolarlık bir finansman açığı bulunduğu belirtiliyor."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "VERİ MERKEZİ",
+      "ENERJİ",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abddeki-yapay-zeka-talebi-veri-merkezlerinin-su-ve-enerji-ihtiyacini-artiriyor/4171528",
+      "image": "https://swipeline.co/cdn/2026/04/m-1.webp"
+    },
+    "publishedAt": "2026-12-26T08:02:49.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "hyn8cl",
+    "rawTitle": "ABD'deki yapay zeka talebi veri merkezlerinin su ve enerji ihtiyacını artırıyor",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1ilwut8_my48lcft",
+    "slug": "mutfaklarda-kusursuz-estetik-tam-entegre-davlumbazlar-nasil-tasarlaniyor-1ctgoz",
+    "title": "Mutfaklarda kusursuz estetik: tam entegre davlumbazlar nasıl tasarlanıyor?",
+    "excerpt": "Açık mutfak tasarımlarında üst dolapların çizgisini bozmayan tam entegre davlumbazlar, doğru ölçü planlaması ve işlevsel yapısıyla modern alanlar yaratıyor.",
+    "body": [
+      "Dolabın İçinde Görünmeyen Davlumbaz: Entegre Modeller Mutfak Tasarımına Nasıl Uyum Sağlıyor?",
+      "Üst dolaplar kapalıyken davlumbazın gövdesi gözden kayboluyor. Tam entegre modellerde bu görünümün arkasında dolap ölçüleri, hava yolu ve kolay erişim düşünülerek yapılmış bir tasarım var.",
+      "Açık mutfağa salondan baktığınızda ilk gördüğünüz şeylerden biri üst dolapların oluşturduğu çizgi. Davlumbaz duvarda tek başına durduğunda bu çizgi bölünebiliyor. Dolabın içine yerleşen bir modelde ise mutfağa önden baktığınızda cihazın gövdesini görmüyorsunuz.",
+      "Siemens’in tam entegre davlumbazlarında fikir, emiş bölümünü ocağın üzerinde bırakırken motor ve hava yolu gibi parçaları dolabın içine almak. Bu yerleşimden en iyi sonucu almak için mobilya ve cihazın birlikte planlanması gerekiyor.",
+      "Dolabın içinde ne kalıyor, alttan ne görünüyor?",
+      "Davlumbazın motor gövdesi dolabın içine yerleşiyor, ocağın üzerinden havayı alan bölüm ise dolabın alt yüzeyinde kalıyor. Modele göre alttan yalnızca filtreyi, aydınlatmayı ve kumanda panelini görüyorsunuz. Böylece mutfağın karşısından baktığınızda dolap kapakları kesintisiz bir bütün oluşturuyor.",
+      "Sade görünüm doğru ölçülerle başlıyor.",
+      "Cihazın dolaba sığması için dolabın genişliği ve derinliği, ocağa göre konumu ve hava kanalının geçeceği yer birlikte planlanıyor. Bu planlamada kurulum biçimi de belirleyici oluyor. Dışarı atışlı kurulumda hava bir kanal üzerinden evin dışına veriliyor. Hava dolaşımlı kurulumda ise hava koku filtresinden geçtikten sonra mutfağa geri dönüyor. Bu nedenle aynı dolap kapağının arkasında boru ve hava çıkışı için ayrılan alan, seçilen kurulum biçimine göre değişiyor.",
+      "Siemens tam entegre davlumbazların teknik çizimlerinde her iki kurulum için gereken alan ayrı ayrı gösteriliyor. Üst dolabı yaptırmadan önce bu çizimlere bakmak, ölçüleri doğru belirlemenizi sağlıyor.",
+      "Sade görünüm ve kolay bakım nasıl bir arada sunuluyor?",
+      "Tam entegre davlumbazda bakım gerektiren parçalar dolabın alt yüzeyinde, elinizin kolayca ulaşabileceği noktada duruyor. Modele göre metal yağ filtresine ve kumanda paneline alttan ulaşabiliyorsunuz. Filtreyi çıkarıp temizlemek için dolabı açmanız gerekmiyor. Düz alt yüzeyi nemli bir bezle silmek de mutfağın sade görünümünü korumaya yardımcı oluyor. Mutfak yenilenirken ürünü mobilya ölçüleri kesinleşmeden seçmek, bu ayrıntıları baştan planlamayı kolaylaştırıyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "TASARIM",
+      "MUTFAK",
+      "TEKNOLOJİ"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/dolap-icinde-gizlenen-tam-entegre-davlumbaz-tasarimi-h229645.html",
+      "image": "/img/dolab-n-i-inde-g-r-nmeyen-davlumbaz-entegre-modeller-mutfak--cjoasp.jpg"
+    },
+    "publishedAt": "2026-12-26T07:45:07.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1ctgoz5",
+    "rawTitle": "Dolabın İçinde Görünmeyen Davlumbaz: Entegre Modeller Mutfak Tasarımına Nasıl Uyum Sağlıyor?",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_13eiq1t_my48lcg7",
+    "slug": "davlumbazin-etrafindaki-bos-alanlar-mutfakta-kullanisli-raflara-donusebi-111iu2",
+    "title": "Davlumbazın Etrafındaki Boş alanlar mutfakta kullanışlı raflara Dönüşebilir mi?",
+    "excerpt": "Siemens'in T biçimli entegre davlumbaz tasarımları, cihaz çevresindeki boşlukları baharatlar ve sık kullanılan mutfak gereçleri için depolama alanına çeviriyor.",
+    "body": [
+      "Davlumbazın Etrafındaki Boş Alan Kullanışlı Bir Saklama Alanına Dönüşebilir mi?",
+      "Ocağın üstündeki dolaba bakınca orada yalnızca davlumbaz ve hava kanalı için yer var gibi görünebilir. Bazı entegre modellerin gövdesi, iki yanda raf için alan bırakıyor.",
+      "Yemek yaparken en sık elinizin gittiği şeyler genellikle tuz, baharat ve küçük mutfak gereçleri. Bunları ocağa yakın tutmak istiyorsunuz ama üst dolabın içini davlumbaz kaplıyorsa geriye çok az yer kalabiliyor.",
+      "Siemens’in bazı entegre davlumbazlarında gövde ve hava yolu, dolabın içindeki alanı daha verimli kullanacak biçimde tasarlanmış. Cihazın iki yanında kalan alanlar, doğru bir mutfak planıyla kullanışlı raflara dönüşebiliyor.",
+      "Davlumbazın gövdesi ortada, iki yanı raflara ayrılıyor.",
+      "Bu tasarımlarda hava kanalı ve motor gövdesi dolabın orta bölümünde toplanıyor. Ocağın üzerindeki havayı alan geniş emiş bölümü ise dolabın alt kısmında kalıyor. Gövde dolabın üst bölümünü bir uçtan öteki uca doldurmadığı için iki yanda raf veya küçük saklama bölmeleri için yer açılıyor.",
+      "T biçimli tasarım dolapta ne kazandırıyor?",
+      "Tasarımın mantığı, emiş bölümü ile gövdenin aynı genişlikte olmak zorunda olmaması. Ocağın üzerinde geniş bir emiş bölümü bulunurken üstteki gövde dolabın ortasında daha dar bir yer kaplıyor. Siemens, T biçimli entegre davlumbazlarında bu yerleşim sayesinde açılan raflar için her iki tarafta ayrı ayrı 10 kg’a kadar depolama kapasitesi sunuyor. Böylece baharat kavanozları, yağ şişeleri ya da sık kullanılan mutfak gereçleri ocağın hemen üstünde, el altında durabiliyor.",
+      "Ocağa yakın bir raf neden işe yarıyor?",
+      "Tencereyi karıştırırken sık kullandığınız baharatlara uzanabilmek, gün içinde tekrar eden küçük ama değerli bir kolaylık. Üst dolabın tamamını tek bir cihaza ayırmak yerine davlumbazı ve çevresindeki alanı birlikte planlayabiliyorsunuz. Planlama yaparken depolama kapasitesinin modele ve kurulum şekline göre değişebileceğini, servis için ulaşılması gereken bölümlerin de açık bırakılması gerektiğini göz önünde bulundurmak yeterli."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "MUTFAK",
+      "TASARIM",
+      "TEKNOLOJİ"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/entegre-davlumbaz-yanlarinda-depolama-alani-h229639.html",
+      "image": "/img/davlumbaz-n-etraf-ndaki-bo-alan-kullan-l-bir-saklama-alan-na-1gkykh.jpg"
+    },
+    "publishedAt": "2026-12-26T07:44:47.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 8.2,
+    "dedupeKey": "111iu21",
+    "rawTitle": "Davlumbazın Etrafındaki Boş Alan Kullanışlı Bir Saklama Alanına Dönüşebilir mi?",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1ahh540_my48lcfp",
+    "slug": "milli-muharip-ucak-kaan-in-ilk-ucusunda-yerli-grafik-kutuphanesi-kullani-fvzagq",
+    "title": "Milli muharip uçak kaan'ın ilk uçuşunda yerli grafik kütüphanesi kullanıldı",
+    "excerpt": "HAVELSAN tarafından geliştirilen ve emniyet kritiklik seviyesine uygun millileştirilen grafik kütüphanesi, KAAN-1 prototipinin ilk uçuşunda pilotlara anlık veri aktarımı sağladı.",
+    "body": [
+      "HAVELSAN tarafından millileştirilen grafik kütüphanesi başta olmak üzere, birçok yerli ve milli yazılım, Milli Muharip Uçak KAAN Projesi'nin seri üretime esas prototipi KAAN-1'in ilk uçuşunda kullanıldı.",
+      "HAVELSAN'dan yapılan açıklamaya göre, uçağın kokpitindeki dijital ekranların ve kask sistemlerinin uçuş verilerini pilotlara anlık, gecikmesiz ve hatasız bir şekilde görselleştirmesi için altyapıyı sağlayan grafik kütüphanesi, uçuş ve navigasyon gibi önemli verilerin işlenerek kesintisiz şekilde pilotlara aktarılmasında kritik bir rol üstleniyor.",
+      "Uçuş ve navigasyon verilerini çizerek hız, irtifa, ufuk çizgisi, rota ve motor değerleri gibi hayati bilgileri geniş alan ekranına ve baş üstü göstergelere aktarılıyor.",
+      "DO-178C DAL-A emniyet kritiklik seviyesine uygun olarak geliştirilen milli grafik kütüphanesi, KAAN'ın aviyonik sistemlerinden gelen navigasyon, hız, irtifa, ufuk çizgisi, rota ve motor değerleri gibi hayati bilgileri geniş alan ekranına ve baş üstü göstergelere kesintisiz şekilde aktarılmasında kritik bir altyapı oluşturuyor.",
+      "HAVELSAN, Türk Havacılık ve Uzay Sanayii Kahramankazan tesislerindeki HAVELSAN KAAN Teknoloji Merkezi bünyesinde birçok faaliyet yürütüyor. KAAN’ın eğitim sistemlerini, pilot eğitim simülatörlerini ve yer personeli eğitim yardımcılarını geliştiren HAVELSAN, gömülü eğitim sistemi için de çalışmalarını sürdürüyor.",
+      "HAVELSAN projeye, çoklu veri bağı işlemcisi, yer görev planlama sistemi, Hava Kuvvetleri bilgi sistemi kaynak yönetimi modülü uyarlaması, mühendislik simülatörleri ve mühendislik desteği gibi katkıları da sağlıyor.",
+      "Açıklamada görüşlerine yer verilen HAVELSAN Genel Müdür Mehmet Akif Nacar, üstlendikleri kritik görevlerle, KAAN programında sistem doğrulama faaliyetlerine ve eğitim altyapısına katkı sunmaya devam ettiklerini belirtti.",
+      "Nacar, KAAN projesinde kokpit yazılımlarından pilot eğitim sistemlerine, görev planlamadan lojistik destek çözümlerine kadar farklı alanlarda sorumluluk üstleniyoruz ifadesini kullandı.",
+      "KAAN'ın ilk uçuşunda kullanılan millileştirilmiş grafik kütüphanesinin uçuş emniyeti bakımından en katı doğrulama ve geçerleme aşamalarını kapsadığını vurgulayan Nacar, geliştirilen altyapının, KAAN’ın yerli sistemlerle donatılması hedefi doğrultusunda önemli bir alt iş paketi olduğunu kaydetti."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "HAVELSAN",
+      "KAAN",
+      "SAVUNMA SANAYİİ"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/havelsanin-gelistirdigi-grafik-kutuphanesi-kaan-p1in-ilk-ucusunda-kullanildi/4171509",
+      "image": "/img/havelsan-n-geli-tirdi-i-grafik-k-t-phanesi-kaan-p1-in-ilk-u--1ysw7j.jpg"
+    },
+    "publishedAt": "2026-12-26T07:22:32.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "fvzagq",
+    "rawTitle": "HAVELSAN'ın geliştirdiği grafik kütüphanesi KAAN P1'in ilk uçuşunda kullanıldı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_18lpe8a_my48lcfv",
+    "slug": "7-5-inc-dev-ekranli-hibrit-model-honor-tablet-x10-note-tanitildi-i30sp2",
+    "title": "7,5 inç dev ekranlı hibrit model Honor Tablet X10 Note tanıtıldı",
+    "excerpt": "Tablet ve telefon dünyasını buluşturan Honor Tablet X10 Note, geniş ekranı, güçlü pili ve dayanıklılık sertifikalarıyla Çin'de kullanıcı karşısına çıktı.",
+    "body": [
+      "Tablet ve telefon hibriti bir seçenek olarak Çin’de tanıtılan Honor Tablet X10 Note, özellikle 16:9 en boy oranına sahip 7,5 inç boyutundaki 1920 x 1080 piksellik 120 Hz LTPS LCD ekranıyla dikkat çekiyor.",
+      "Geniş bir yapıyı benimseyen model, gücünü 4 nm temelli Snapdragon 4 Gen 4 işlemciden ve 6/8 GB RAM’den alıyor. 45W şarj destekli 9.000 mAh batarya ile donatılan 278 gramlık cihaz, Honor’un iddiasına göre 25 saate kadar video oynatma, 13 saate kadar görüntülü görüşme veya çift hoparlör üzerinden 71 saate kadar sesli kitap dinleme süresi sunabiliyor.",
+      "IP66, IP68, IP69 ve IP69K sertifikalarıyla gelen Tablet X10 Note, çift SIM yuvasına sahip ve önünde 5 megapiksellik, arkasında ise tek bir 50 megapiksellik geniş açı kamera taşıyor.",
+      "Çin’de 30 Aralık’ta yaklaşık 283 dolardan başlayan fiyatlarla piyasaya çıkacak hibrit cihazın diğer ülkelerde satılıp satılmayacağı henüz belli değil."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "HONOR",
+      "AKILLI TELEFON",
+      "TABLET"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/75-inc-ekrana-sahip-honor-tablet-x10-note-tanitildi/",
+      "image": "/img/7-5-in-ekrana-sahip-telefon-modeli-honor-tablet-x10-note-tan-hhlo98.jpg"
+    },
+    "publishedAt": "2026-12-26T07:14:59.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "i30sp2",
+    "rawTitle": "7,5 inç ekrana sahip telefon modeli Honor Tablet X10 Note tanıtıldı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_7tgf0s_my48lcg2",
+    "slug": "biyokimyasal-yasamin-hizlandiricilari-enzimler-nasil-calisir-ve-hangi-fa-wzw6ih",
+    "title": "Biyokimyasal yaşamın hızlandırıcıları: enzimler Nasıl çalışır ve hangi faktörlerden etkilenir?",
+    "excerpt": "Canlılardaki kimyasal tepkimelerin aktivasyon enerjisini düşüren enzimlerin yapıları, çalışma prensipleri, sıcaklık ve pH değişimlerinden nasıl etkilendikleri inceleniyor.",
+    "body": [
+      "Enzimler, canlılardaki biyokimyasal tepkimelerin aktivasyon enerjisini düşürerek bu tepkimeleri hızlandıran biyolojik katalizörlerdir.",
+      "Neredeyse tümü amino asit zincirlerinden oluşan proteinlerdir ve aktif bölge adı verilen kesimlerine bağlanan molekülleri ürüne dönüştürmektedir.",
+      "Sıcaklık ve pH gibi çevresel etkenler enzimlerin üç boyutlu yapısını etkileyerek çalışma hızlarını doğrudan değiştirmektedir."
+    ],
+    "category": "bilim",
+    "tags": [
+      "BİYOLOJİ",
+      "ENZİM",
+      "BİLİM"
+    ],
+    "source": {
+      "name": "Evrim Ağacı",
+      "url": "https://evrimagaci.org/enzim-nedir-nasil-calisir-sicaklik-ve-ph-enzimleri-nasil-etkiler-24441",
+      "image": "/img/enzim-nedir-nas-l-al-r-s-cakl-k-ve-ph-enzimleri-nas-l-etkile-1pvj4q.jpg"
+    },
+    "publishedAt": "2026-12-26T07:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 9.3,
+    "dedupeKey": "wzw6ih",
+    "rawTitle": "Enzim Nedir, Nasıl Çalışır? Sıcaklık ve pH Enzimleri Nasıl Etkiler?",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_i0t25y_my48lcfw",
+    "slug": "bakan-kacir-duyurdu-otomotiv-sanayisi-yatirim-ve-donusum-plani-ocakta-ac-cknv58",
+    "title": "Bakan kacır duyurdu: otomotiv sanayisi yatırım ve dönüşüm planı ocakta açıklanıyor",
+    "excerpt": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Avrupa'nın 'Made in EU' düzenlemelerine karşı Türkiye'nin kendi yol haritasını çizeceğini ve otomotiv dönüşüm planının ocakta açıklanacağını belirtti.",
+    "body": [
+      "Bakan Kacır, 737 milyon liralık yatırımla kurulan Volta Motor Magnezyum Döküm Tesisi’nin açılışına katıldı. Kacır bu açılışta Avrupa’nın “Made in EU” planına yönelik açıklamalarda da bulundu: “Bildiğiniz üzere, son dönemde Avrupa Birliği’nin bilhassa otomotiv sektöründe hayata geçirmeyi planladığı, kamuoyunda “Made in Europe” olarak bilinen düzenlemelere ilişkin tartışmalar gündemde önemli bir yer tutuyor.",
+      "Bizler, 30 yıldır Gümrük Birliği çerçevesinde Avrupa sanayisiyle ileri düzeyde bir entegrasyon tesis etmiş, Avrupa’nın üretim ve tedarik zincirlerinin ayrılmaz bir parçası haline gelmiş Türkiye’nin bu düzenlemelerin dışında kalmasının hem ortaklık hukukumuza hem de Avrupa’nın kendi menfaatlerine aykırı olduğunu muhataplarımızla her platformda paylaşıyoruz. Avrupa’nın, Türkiye ile arasına mesafe koyarak küresel rakipleriyle arasındaki mesafeyi kapatması mümkün değil.",
+      "“Made in Türkiye”yi kapsamayan bir “Made in Europe” kesinlikle eksik kalacak. Bu anlayışla Avrupa Birliği nezdinde girişimlerimizi en üst düzeyde sürdürüyoruz.",
+      "## ChatGPT ve Codex artık gerçekçi ses efektleri, ortam sesleri, müzikler ve seslendirmeler üretebiliyor",
+      "Şunun da altını bilhassa çizmek isterim. Türkiye, sanayisinin geleceğini başka başkentlerde alınacak kararlara terk edecek, teslim edecek bir ülke asla değildir. Bizim hedeflerimiz var, önceliklerimiz var, kendi yol haritamız var. Otomotiv sanayimizin tüm paydaşlarıyla istişare içerisinde hazırlıklarını sürdürdüğümüz Otomotiv Sanayisi Yatırım ve Dönüşüm Planımızı inşallah ocak ayında kamuoyuyla paylaşacağız.",
+      "Elektrikli araçlara geçişi hızlandıracak, önümüzdeki on yılda otomotiv sanayimizde gerçekleştirilecek yatırımlara yön verecek adımları ilan edeceğiz. Kamu alımlarından yatırım teşviklerine, emisyon düzenlemelerinden ticari araçlara yönelik desteklere elimizdeki tüm politika araçlarını üretimi ve katma değeri artıracak şekilde değerlendireceğiz. Elektrikli araçların kritik bileşenlerinin Türkiye’de üretilmesine yönelik daha güçlü teşvikler sunacağız.",
+      "Avrupa pazarındaki kazanımlarımızı muhafaza ederken, dünyanın farklı coğrafyalarında sanayicilerimizin önünde yeni ticaret ve yatırım kapıları açacağız.”",
+      "## Bakan Kacır: “Türkiye, Avrupa’nın dördüncü büyük bisiklet üreticisi konumunda”"
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "OTOMOTİV",
+      "SANAYİ",
+      "EKONOMİ"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/bakan-kacirdan-made-in-eu-odakli-yeni-aciklama-otomotiv-sanayisi-yatirim-ve-donusum-plani-ocak-ayinda-aciklanacak/",
+      "image": "/img/bakan-kac-r-dan-made-in-eu-odakl-yeni-a-klama-otomotiv-sanay-s6gerw.jpg"
+    },
+    "publishedAt": "2026-12-26T06:50:18.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "cknv58",
+    "rawTitle": "Bakan Kacır’dan ‘Made in EU’ odaklı yeni açıklama: “Otomotiv sanayisi yatırım ve dönüşüm planı ocak ayında açıklanacak”",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1mtppuz_my48lcfx",
+    "slug": "bakan-kacir-acikladi-turkiye-avrupa-nin-dorduncu-buyuk-bisiklet-ureticis-11yxla",
+    "title": "Bakan Kacır açıkladı: türkiye, avrupa'nın dördüncü büyük bisiklet üreticisi",
+    "excerpt": "Düzce'de kurulan Volta Motor Magnezyum Döküm Tesisi'nin açılışında konuşan Bakan Kacır, Türkiye'nin bisiklet üretimindeki güçlü konumuna dikkat çekti.",
+    "body": [
+      "Bakan Kacır, Düzce’nin Gümüşova Organize Sanayi Bölgesi’nde 737 milyon liralık yatırımla kurulan Volta Motor Magnezyum Döküm Tesisi’nin açılışına katıldı.",
+      "Törende konuşan Bakan Kacır, bakanlığın Teknoloji Hamlesi Programı kapsamında desteklenen tesisin yıllık 500 bin magnezyum alaşımlı şasi ve 100 bin elektrikli bisiklet üretim kapasitesiyle 150 kişiye doğrudan istihdam sağlayacağını belirtti: “Volta Motor, Gümüşova Organize Sanayi Bölgemizde hayata geçirdiği yatırımla, ülkemizde ilk kez yarı katı magnezyum döküm teknolojisini elektrikli bisiklet gövdesi üretiminde kullanıyor.",
+      "737 milyon liralık yatırımla hayata geçen tesis, yıllık 500 bin magnezyum alaşımlı şasi ve 100 bin elektrikli bisiklet üretim kapasitesiyle Düzce’mizde 150 kardeşimize doğrudan istihdam sağlayacak. Tam kapasiteyle faaliyete geçtiğinde, yalnızca magnezyum alaşımlı şasi üretiminde yıllık 25 milyon dolarlık üretim gerçekleştirecek tesis, ülkemizin ihracatına en az 15 milyon doları aşan katkı sağlayacak.",
+      "## ChatGPT ve Codex artık gerçekçi ses efektleri, ortam sesleri, müzikler ve seslendirmeler üretebiliyor",
+      "Özellikle kısa mesafeli yolculuklarda ekonomik, çevreci ve pratik ulaşım çözümlerine yönelik artan talep, elektrikli bisiklet ve motosikletlerin kullanımını dünya genelinde hızla yaygınlaştırıyor. Halihazırda yıllık 1 milyon 400 bin bisiklet ve elektrikli bisiklet üretimiyle Avrupa’nın dördüncü büyük bisiklet üreticisi konumunda olan Türkiye için bu gelişme önemli fırsatları beraberinde getiriyor. Sahip olduğumuz güçlü üretim altyapısını ileri teknolojilerle buluşturarak ülkemizin küresel bisiklet pazarından çok daha fazla pay alması arzusundayız. Bu doğrultuda tasarımdan malzeme teknolojilerine, elektronik aksamdan batarya sistemlerine değer zincirinin tüm halkalarında yetkinliklerimizi geliştirmemiz çok önemli.”",
+      "## Epic Games Store, yeni oyun hediyesini duyurdu [25 Aralık]"
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "BİSİKLET",
+      "SANAYİ",
+      "YATIRIM"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/bakan-kacir-turkiye-avrupanin-dorduncu-buyuk-bisiklet-ureticisi-konumunda/",
+      "image": "/img/bakan-kac-r-t-rkiye-avrupa-n-n-d-rd-nc-b-y-k-bisiklet-retici-17tf5k.jpg"
+    },
+    "publishedAt": "2026-12-26T06:46:04.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "11yxlat",
+    "rawTitle": "Bakan Kacır: “Türkiye, Avrupa’nın dördüncü büyük bisiklet üreticisi konumunda”",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1y1pkvy_my48lcg3",
+    "slug": "esmahan-devran-inci-den-mek-n-ve-hafiza-odakli-dokuz-oyku-yer-i-zi-1u38ma",
+    "title": "Esmahan Devran inci'den mekân ve hafıza odaklı dokuz öykü: yer İzi",
+    "excerpt": "Mimarlık birikimini edebiyata aktaran Esmahan Devran İnci, yeni eseri Yer İzi'nde mekânı insan ruhunun ve kuşaklar arası hafızanın taşıyıcısı olarak ele alıyor.",
+    "body": [
+      "Mimarlık birikimini edebiyata taşıyan yazar, Yer İzi’nde mekânı yalnızca bir arka plan değil, insan ruhunun ve kuşaklar arası hafızanın taşıyıcısı olarak kurguluyor. Öyküler boyunca birine saray diğerine hapishane olan evlerde aynı yazgıyı paylaşan kadınların sessiz bekleyişleri, geçmişine tutunan mahalleler ve “ev” kavramına duyulan derin özlem iç içe geçiyor.",
+      "## “Ev ile evim arasındaki, sadece iki harflik fakat etkisi büyük farkı yaratan nedir?”",
+      "Esmahan Devran İnci, mekânı insan hikâyelerinin sessiz bir tanığı olmaktan çıkarıp anlatının kahramanlarından biri haline getiriyor öykülerinde. Asırlık bir kapı dile geliyor, mezar taşları unutulmuş hikâyeleri günümüze taşıyor; yıkılmaya mahkûm bir mahalle, sakinlerinin belleğinde direniyor, dünya yeni bir uyanışla gelecek nesillere emanet ediliyor. Kimi sığındığı yerden kaçmanın, kimi kendine ait bir yer bulmanın peşinde. Bir öyküde terk edilen evin kapısı bir başka öyküde yeniden açılıyor. Gidenlerin bıraktığı boşluklarsa başka hayatlar dolduruyor.",
+      "Suyun Şarkısı’yla Türkan Saylan Sanat Ödülü’ne değer görülen, Çemberi Kıran’la Everest İlk Roman Yarışması’nı kazanan Esmahan Devran İnci, Yer İzi’nde insanla mekân arasındaki çetrefil ilişkiye eğiliyor. Mimarlığın edebiyatla buluştuğu, birbirine ince bağlarla eklemlenen dokuz öyküde aidiyetin, yersiz yurtsuzluğun, geçmişten devralınan yaraların, mekânla birlikte yeniden var olmanın izini sürüyor. Herkesin bir bahçesi olmalı, dışarıda bir kuyuda yahut içinde bir yerde. Ara sıra çıkıp nefes alabildiği, kıymetli yalnızlığıyla yeniden yaşama tutunabildiği… Bahçem çoktandır gücenik, içimdeki bahçe gibi."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "EDEBİYAT",
+      "ÖYKÜ",
+      "KİTAP"
+    ],
+    "source": {
+      "name": "Edebiyat Haber | Türkiye'nin Edebiyat Platformu",
+      "url": "https://www.edebiyathaber.net/odullu-yazar-esmahan-devran-inciden-mekan-ve-hafiza-uzerine-dokuz-oyku-yer-izi/",
+      "image": "https://www.edebiyathaber.net/wp-content/uploads/2026/12/unnamed-9.jpg"
+    },
+    "publishedAt": "2026-12-26T06:08:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1u38max",
+    "rawTitle": "Ödüllü Yazar Esmahan Devran İnci’den mekân ve hafıza üzerine dokuz öykü: Yer İzi",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_pj3wy2_my48lcfq",
+    "slug": "toprak-isik-in-kaleminden-dunya-nin-derinliklerine-eglenceli-bir-bilim-y-2bufph",
+    "title": "Toprak ışık'ın kaleminden dünya'nın derinliklerine eğlenceli bir bilim yolculuğu",
+    "excerpt": "Maarif Modeli'ne uygun olarak hazırlanan Bilim Kulübü serisinin ikinci kitabı, çocukları eğlenceli öyküler eşliğinde fen bilimleriyle buluşturuyor.",
+    "body": [
+      "Maarif Modeli’ne uygun olarak hazırlanan dört kitaplık Bilim Kulübü serisinin ikinci kitabı olan eser, 3. sınıf Fen Bilimleri müfredatında yer alan ”Yer Bilimciler İş Başında” ve ”Maddeyi Tanıyalım, Karıştırıp Ayıralım” temalarıyla örtüşüyor.",
+      "Her bölümün sonunda yer alan sorular ve etkinlik önerileri, çocukları öğrendiklerini sorgulamaya, fikirlerini paylaşmaya ve birlikte çözüm üretmeye teşvik ediyor.",
+      "Bilimsel bilgiyi eğlenceli öykülerle buluşturan Bilim Kulübü – Dünya’nın İçinde Neler Var?, sınıfta birlikte okunup tartışılabilecek, öğrenmeyi merak ve keşifle destekleyen bir okuma deneyimi sunuyor."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "KİTAP",
+      "ÇOCUK KİTABI",
+      "EDEBİYAT"
+    ],
+    "source": {
+      "name": "Edebiyat Haber | Türkiye'nin Edebiyat Platformu",
+      "url": "https://www.edebiyathaber.net/toprak-isiktan-dunyanin-icine-dogru-bir-yolculuk/",
+      "image": "https://www.edebiyathaber.net/wp-content/uploads/2026/12/9786253801113_front_cover.jpg"
+    },
+    "publishedAt": "2026-12-26T06:01:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "2bufph",
+    "rawTitle": "Toprak Işık’tan Dünya’nın içine doğru bir yolculuk",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_he5qmh_my48lcfr",
+    "slug": "milli-mucadele-nin-ressami-ve-tasarimcisi-ali-cemal-benim-in-hayati-kita-hfg3v2",
+    "title": "Milli Mücadele'nin ressamı ve tasarımcısı Ali Cemal Benim'in hayatı kitaplaştı",
+    "excerpt": "Erken Dönem Cumhuriyet İkonografisi'nin oluşumuna öncülük eden ressam ve tasarımcı Ali Cemal Benim'in yaşamı ile eserleri Lebriz tarafından okurla buluşturuldu.",
+    "body": [
+      "1881’de Beyrut’ta doğan Ali Cemal Benim, Sanayi-i Nefise Mektebi’ni birincilikle bitirdi. Şişli Atölyesi’nde 1914 Kuşağı sanatçılarından İbrahim Çallı, Namık İsmail, Ruhi Arel, Hikmet Onat ve Sami Yetik’le birlikte savaş resimleri üreten Benim, ayrıca afiş, kartpostal ve pul olarak çoğaltılan eserleri ile de cephe arkası neferlerinden biri olarak milli mücadeleye hizmet etti.",
+      "Ressam kimliğinin yanı sıra tasarımcı olarak gerçekleştirdiği, önde gelen gazete ve dergilerde yayınlanan çalışmaları ile Erken Dönem Cumhuriyet İkonografisinin oluşmasına öncülük etti.",
+      "1933 yılında Mersin’e yerleşerek hayatının son yıllarını Halkevi’nde verdiği kurslarla tecrübesini ve yeteneğini yeni nesil Anadolu kadınlarına adayan kahraman sanatçı Ali Cemal Benim, bu dönemde ürettiği 1939 tarihli, bugün Cumhuriyet Müzesi koleksiyonunda bulunan devasa Atatürk portresi ile sanatsal üretimini sonlandırdı.",
+      "Lebriz tarafından yayınlanan kitap, alicemalbenim.com adresinden temin edilebilir."
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "SANAT",
+      "RESİM",
+      "KİTAP"
+    ],
+    "source": {
+      "name": "Edebiyat Haber | Türkiye'nin Edebiyat Platformu",
+      "url": "https://www.edebiyathaber.net/bir-cumhuriyet-neferi-ressam-ali-cemal-benim-kitabi-yayinlandi-2/",
+      "image": "https://www.edebiyathaber.net/wp-content/uploads/2026/12/Kapak-1.png"
+    },
+    "publishedAt": "2026-12-26T06:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "hfg3v2",
+    "rawTitle": "Bir Cumhuriyet Neferi: Ressam Ali Cemal Benim kitabı yayınlandı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1rltbuz_my48lcg4",
+    "slug": "on-yillik-sessizligi-bozan-sicilya-polisiyesi-jaguarlar-her-yerde-cikti-j52rmb",
+    "title": "On Yıllık Sessizliği Bozan Sicilya polisiyesi: Jaguarlar Her Yerde çıktı",
+    "excerpt": "Tommaso Pagano'nun kaleme aldığı Jaguarlar Her Yerde, Siraküza'nın güneşli sokaklarında geçen karanlık bir cinayet ve hafıza soruşturmasını konu alıyor.",
+    "body": [
+      "Siraküza’nın güneşi altında, on üç yaşındaki Tommaso Coco’nun elinde tek bir zaman sınırı vardır: İntihar ettiğine inanılmayan annesi Anna Musumeci’nin ölümünün üzerinden on yıl geçmiştir ve belediye kararıyla kemiklerin ortak kemikliğe taşınmasına sadece günler kalmıştır. Annesinin gerçekte nasıl öldüğünü ortaya çıkarmaya kararlı olan Tommaso’nun bu “görev”deki tek müttefikleri ise seksen iki yaşındaki nevrotik büyükbabası Tommaso Musumeci ve turuncu kedileri Moana’dır.",
+      "Öte yandan Siraküza Asayiş Şube Müdürü Vito Prestia’nın önüne yıllar sonra yeniden düşen imla hatalarıyla dolu isimsiz ihbar mektupları, sadece kapanmış bir dosyanın değil; göçmen işçilerin sömürüldüğü tarım şirketlerinden emniyetin üst kademelerine ve ‘Ndrangheta bağlantılı karanlık ağlara uzanan tehlikeli bir düğümün de fitilini ateşler.",
+      "“Jaguarlar Gibidir Bazı Düşünceler…”",
+      "Tommaso Pagano, Jaguarlar Her Yerde’de yalnızca bir cinayetin ya da yolsuzluk ağının izini sürmüyor; aynı zamanda kayıpla, suçlulukla ve kuşaktan kuşağa aktarılan yaralarla yüzleşen karakterlerin iç dünyasını ustalıkla işliyor. Gölgelerde sabırla bekleyip doğru anda ortaya çıkan düşüncelerle yüzleşen okur, bir dedektiflik hikâyesinin çok ötesinde, unutulmaz bir büyüme ve vedalaşma anlatısına tanıklık ediyor."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "ROMAN",
+      "POLİSİYE",
+      "EDEBİYAT"
+    ],
+    "source": {
+      "name": "Edebiyat Haber | Türkiye'nin Edebiyat Platformu",
+      "url": "https://www.edebiyathaber.net/on-yillik-bir-sessizligi-bozan-sicilya-polisiyesi-tommaso-paganonun-jaguarlar-her-yerde-romani-cikti/",
+      "image": "https://www.edebiyathaber.net/wp-content/uploads/2026/12/jaguarlar-her-yerde-tommaso-pagano.webp"
+    },
+    "publishedAt": "2026-12-26T06:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "j52rmb",
+    "rawTitle": "On Yıllık Bir Sessizliği Bozan Sicilya Polisiyesi, Tommaso Pagano’nun Jaguarlar Her Yerde Romanı çıktı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_hg7ve8_my48lcg4",
+    "slug": "bana-dokunma-evreninin-merakla-beklenen-devam-kitabi-beni-birak-raflarda-1jmfq0",
+    "title": "Bana Dokunma evreninin merakla beklenen devam kitabı beni bırak raflarda",
+    "excerpt": "Milyonlarca okuru peşinden sürükleyen Yeni Cumhuriyet serisinin ikinci kitabı Beni Bırak, sırların savaşa dönüştüğü karanlık bir evreni okurla buluşturuyor.",
+    "body": [
+      "Dünyada milyonlarca okuru peşinden sürükleyen Bana Dokunma evreninde geçen Yeni Cumhuriyet serisinin nefes kesen ikinci kitabı, Beni Bırak.",
+      "Yeniden Kuruluş’un çöküşünün üzerinden on yıl geçti. Rosabelle Wolff’un bir planı vardı. Şimdiyse intikam istiyor. Kız kardeşini kurtarmak ve onu yaratan sistemi yok etmek için geri dönmek zorunda. Ama yıllardır hissiz kalmasını sağlayan duvarlar çatırdamaya başladı. Ve bunun tek bir sebebi var. James Anderson’ın da bir planı vardı. Şimdiyse düşman bir suikastçıya âşık. Rosabelle kurtuluşlarının anahtarı olabilir… ya da sonları. Aaron Warner Anderson ise yaklaşan tehlikeyi hissediyor. Çünkü Rosabelle’in gelişi daha büyük bir karanlığın habercisi. Kalplerin silaha, sırların savaşa dönüştüğü bir dünyada tehlike hiç bu kadar yakın olmamıştı. Yeni Cumhuriyet şimdi daha karanlık…"
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "ROMAN",
+      "FANTASTİK",
+      "KİTAP"
+    ],
+    "source": {
+      "name": "Edebiyat Haber | Türkiye'nin Edebiyat Platformu",
+      "url": "https://www.edebiyathaber.net/bana-dokunma-evreninde-gecen-yeni-cumhuriyet-serisinin-nefes-kesen-ikinci-kitabi-beni-birak-2/",
+      "image": "https://www.edebiyathaber.net/wp-content/uploads/2026/12/t-4.jpeg"
+    },
+    "publishedAt": "2026-12-26T06:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1jmfq00",
+    "rawTitle": "Bana Dokunma evreninde geçen Yeni Cumhuriyet serisinin nefes kesen ikinci kitabı “Beni Bırak”",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "f_nkbgye_my48nkjj",
+    "slug": "hbo-nun-yeni-harry-potter-dizisi-elestirmenleri-ikiye-boldu--nkbgye",
+    "title": "HBO'nun Yeni Harry Potter Dizisi Eleştirmenleri İkiye Böldü: 'Büyüleyici' mi Yoksa 'Para Tuzağı' mı?",
+    "excerpt": "Noel gününde ön gösterimsiz yayınlanan Harry Potter dizisi, J.K. Rowling tartışmalarının gölgesinde eleştirmenlerden zıt tepkiler aldı. Kimi yorumcular yapımı büyüleyici bir uyarlama olarak nitelerken, kimileri ise ruhunu yitirmiş ticari bir hamle olarak gördü.",
+    "body": [
+      "HBO'nun merakla beklenen \"Harry Potter\" uyarlamasının ilk iki bölümünü tatil öncesinde ön izleme imkanı sunmadan doğrudan Noel gününde yayınlaması, eleştirmenleri hayal kırıklığına uğratmış olabilir. Bu durum, birçok yazarın tatil planlarını erteleyerek diziyi izlemek ve alelacele görüşlerini kaleme almak zorunda kalmasına yol açtı. İdeal bir durum olmasa da eleştirmenler bu hınçlarını diziden çıkarmadı; hatta bazıları yapıma tam anlamıyla hayran kaldı.",
+      "Beş yıldızlı övgü dolu yazısında The Guardian'dan Michael Hogan diziyi \"hayal edilebilecek en büyülü televizyon yapımı\" olarak nitelendirdi ve şunları yazdı: \"Westeros'un evren kurma becerisini Paddington filmlerinin neşeli cazibesiyle harmanlıyor. Wallace ve Gromit süzgecinden geçmiş bir Star Wars gibi. The Traitors oynayan bir Tolkien dünyası. Noel döneminde izlenmek için hassas ayarlarla üretilmiş; mükemmel bir oyuncu kadrosuna, görsel bir cilaya ve kendinden emin bir tempoya sahip.\"",
+      "‘Harry Potter’ İncelemesi: HBO'nun Hantal Uyarlaması, Bu Yıpranmış Serinin Hak Ettiği İçerik Makyajı",
+      "‘The Other Bennet Sister’ Noel Özel İncelemesi: Tam da Tatil Sezonuna Yakışır Gerçek Bir Ziyafet",
+      "Bölüm başına 25 milyon dolar, toplamda ise yaklaşık 2 milyar dolarlık devasa bir yatırım yapan kablolu kanal için bu tür yorumlar büyük bir müjde niteliğinde. Tabii ki J.K. Rowling'in yarattığı büyücü çocuğun küresel çapta 7,7 milyar dolar hasılat elde eden bir film serisine imza atmış olması ve pek de anılmayan \"Fantastik Canavarlar\" yan ürünleri dahil edildiğinde bu rakamın 9,6 milyar dolara ulaşması işleri kolaylaştırıyor. Kitapların dünya çapında sattığı 600 milyon kopyadan ve Büyücülük Dünyası'nın fikri mülkiyet devini oluşturan tema parkı eğlencelerinden, oyunlardan ve oyuncaklardan bahsetmeye bile gerek yok.",
+      "\"Harry Potter\" neredeyse benzeri görülmemiş bir popülariteye sahip olsa da yaratıcısı etrafındaki tartışmalarla birlikte ekranlara geliyor. Rowling'in toplumsal cinsiyet politikalarına ilişkin görüşleri birçok kişi tarafından transfobik olarak değerlendiriliyor ve bu durum eleştirmenlerin incelemelerinde de yer buldu. Örneğin IndieWire'dan Ben Travers, HBO dizisini izlemenin doğrudan sonuçları olduğuna dikkat çekerek, \"Abonelik ücretinizin bir kısmı onun cebine gidecek ve o cepler yobazlık için bir örtülü ödenekten başka bir şey değil\" ifadelerini kullandı. Diziyi pek de beğenmeyen Travers, yapıma D+ notu vererek projeyi \"yeniden yaratmaya o kadar odaklanmış ki asıl yaratıcılığı unutmuş\" diyerek yerin dibine soktu.",
+      "TheWrap'ten Chase Hutchinson da diziyi beğenmeyenler arasındaydı. Yapımı \"meraktan ve duygudan yoksun, utanmazca bir para tuzağı\" olarak niteleyen Hutchinson, \"Rowling ve Harry Potter birbirlerini hak ediyor. Markaları muhtemelen her zaman her yerde var olmaya devam edecek; ancak bu büyücülük dünyasının harabelerinde kalan o azıcık büyü de artık yok oldu ve hiçbir büyü onu geri getiremez\" sözleriyle sert konuştu.",
+      "Ancak tüm sektörel yayınlar bu derece küçümseyici yaklaşmadı. Aramide Tinubu, \"Harry Potter\"ı \"eleştirmenlerin seçimi\" olarak belirledi ve dizi sorumlusu Francesca Gardiner'ın bu tanıdık hikayeyi taze hissettirecek bir dille anlatmayı başarmasını övdü. Tinubu, \"Dizi, Rowling'in dizginlenemez transfobisi mirasına gölge düşürmeye devam etse bile Büyücülük Dünyası'nın güzelliğinin ve cazibesinin artık hepimize ait olduğunu gösteriyor\" diye yazdı.",
+      "Empire dergisinden Jamie Graham da diziyi beğenenler arasındaydı; yapıma beş üzerinden dört yıldız verirken usta oyuncular ile yeni yeteneklerin harmanlandığı kadroyu takdir etti. Graham, Daniel Radcliffe, Alan Rickman, Maggie Smith ve İngiliz tiyatro dünyasının önde gelen isimlerinden bayrağı devralan oyuncu kadrosu hakkında, \"Başroldeki üç çocuk oyuncu da son derece doğal; John Lithgow (Dumbledore), Nick Frost (Hagrid), Janet McTeer (Profesör McGonagall), Paapa Essiedu (Severus Snape) ve Johnny Flynn (Lucius Malfoy) gibi isimler çok büyük rollerin altından başarıyla kalkıyor\" ifadelerini kullandı.",
+      "ScreenRant'ten Thomas Bacon ise Hogwarts'ta birkaç sezon geçirmeye hazır olduğunu belirterek diziyi \"büyüleyici\" bulduğunu ve hikayenin daha uzun süreden belirgin bir fayda sağladığını aktardı. Bacon, \"HBO'nun 'Harry Potter' uyarlamasının varlığını fazlasıyla haklı çıkardığını düşünüyorum. Birçok kişi tarafından hala sevilen bir dünyaya taze bir bakış sunuyor; harika performanslar ve çarpıcı set tasarımları içeriyor. 'Harry Potter'ın genç yıldızları gerçek birer cevher, yaşlarına rağmen inanılmaz derecede yetenekliler ve geleceğin süper starları olacaklarından hiç şüphem yok. Dizinin geri kalanı bu ilk bölümlerin seviyesini korursa, filmler kadar etkili bir yapıma dönüşebilir\" yorumunda bulundu.",
+      "Dizinin önceki nesil hayranlar için sinema filmlerinin taşıdığı etkiyi yaratabilmesi harika olurdu; fakat HBO yaptığı devasa harcamaları telafi etmek istiyorsa muhtemelen popüler bir izlenme kitlesine ulaşmayı yeterli görecektir.",
+      "\"Harry Potter\"ın ilk iki bölümü şu anda HBO Max üzerinden izlenebiliyor; yeni bölümler ise 7 Ocak'tan itibaren her pazar günü yayına girmeye devam edecek."
+    ],
+    "category": "sinema",
+    "tags": [
+      "IndieWire",
+      "Harry Potter",
+      "HBO",
+      "Dizi İncelemesi",
+      "Sinema"
+    ],
+    "source": {
+      "name": "IndieWire",
+      "url": "https://www.indiewire.com/news/breaking-news/harry-potter-hbo-series-splits-critics-jk-rowling-trans-views-1235239462/",
+      "image": "/img/hbo-s-harry-potter-series-splits-critics-t-s-either-spellbin-1ifng2.jpg"
+    },
+    "publishedAt": "2026-12-26T01:24:15.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:nkbgye",
+    "rawTitle": "HBO’s ‘Harry Potter’ Series Splits Critics: It’s Either ‘Spellbinding’ or a ‘Cash Grab,’ as Reviewers Grapple with J.K. Rowling’s Anti-Trans Views",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "f_ndxbzz_my3pxqmt",
     "slug": "savannah-guthrie-den-noel-arifesinde-duygusal-mesaj-kalpleri-ndxbzz",
     "title": "Savannah Guthrie'den Noel Arifesinde Duygusal Mesaj: 'Kalplerimizde Asla Kapanmayacak Bir Delik Var'",
@@ -129,6 +1143,50 @@
     "lang": "en"
   },
   {
+    "id": "f_sn5zf9_my48nkjk",
+    "slug": "upi-ve-los-angeles-times-in-kidemli-televizyon-yazari-rick-d-sn5zf9",
+    "title": "UPI ve Los Angeles Times'ın Kıdemli Televizyon Yazarı Rick Du Brow 94 Yaşında Hayatını Kaybetti",
+    "excerpt": "Amerikan basınında televizyon eleştirmenliğinin öncü isimlerinden Rick Du Brow, Meksika'daki bakımevinde 94 yaşında aramızdan ayrıldı. Usta yazar, Hollywood'da sinemanın hakim olduğu dönemde ekran dünyasının dinamiklerini yalın üslubuyla gazete sayfalarına taşımıştı.",
+    "body": [
+      "UPI, Los Angeles Herald-Examiner ve L.A. Times'ın Uzun Yıllara Dayanan Televizyon Yazarı Rick Du Brow 94 Yaşında Hayatını Kaybetti",
+      "UPI, Los Angeles Herald-Examiner ve Los Angeles Times gibi kurumlarda uzun yıllar görev yapan televizyon eleştirmeni ve köşe yazarı Rick Du Brow, 94 yaşında vefat etti.",
+      "Du Brow, 22 Aralık'ta Meksika'nın Rosarito kentindeki bir bakımevinde hayata gözlerini yumdu. Sağlığı bozulmadan önce Du Brow, 1990'lardan bu yana Palm Springs'te yaşıyordu.",
+      "Du Brow, rahat tavırları ve ünlü röportaj konuklarıyla samimi bağ kurabilme yeteneğiyle tanınıyordu. Sade ve gözleme dayalı yazı üslubu, United Press International haber ajansında muhabir olarak geçirdiği yirmi yıl boyunca edindiği vurucu anlatım ritmini yansıtıyordu. Du Brow, sinemanın Hollywood'u domine ettiği yıllarda televizyona ve bu mecranın arkasındaki isimlere odaklanan ilk gazetecilerden biriydi.",
+      "Du Brow, 1950'ler ve 60'larda yeni nesil Louella Parsons ve Hedda Hopper figürleri olarak öne çıkan etkili köşe ve dosya yazarları kuşağının bir parçasıydı. Bu listede Variety'den Army Archerd, Associated Press'ten Bob Thomas ve UPI'dan Vernon Scott gibi isimler bulunuyordu. Du Brow, sevecen kişiliği ve profesyonelliği sayesinde tüm sektörde büyük saygı gördü. Özellikle George Burns, Bob Hope ve Don Rickles gibi kıdemli yıldızların yanı sıra \"The Tonight Show\"un altın çağındaki Johnny Carson gibi komedyenleri kaleme alma konusunda özel bir yeteneğe sahipti.",
+      "Geçmişte müzik sektöründe menajer ve basın danışmanı olarak çalışan kızı Julie Du Brow, babasının televizyon gibi etkili bir mecranın perde arkasını aktarmayı çok sevdiğini belirtti.",
+      "Julie Du Brow, “İşine ve geliştirdiği özel gazetecilik tarzına inanılmaz derecede bağlıydı” dedi. “Televizyonun tüm potansiyeli ve kusurlarıyla yükselişine bizzat tanıklık etti; televizyon, film ve müzik dünyasındaki harika hikaye anlatıcılarına ve performans sanatçılarına büyük değer verdi. Özellikle daha rahat bir havanın hakim olduğu gece yarısı talk show programlarından keyif alırdı. Partilere ya da şatafatlı etkinliklere pek ilgisi yoktu; onun için asıl mesele, televizyon sektörünün işleyişini açık ve yalın bir şekilde anlatarak ortaya çıkan programların her birimizi nasıl etkilediğini herkesin görmesini sağlamaktı.”",
+      "Diğer kızı Amy Du Brow-Lassalle ise babasının ailesine olan sarsılmaz bağlılığını vurguladı. 60 yıllık eşi Alexa Du Brow, 2017 yılında yaşamını yitirmişti.",
+      "Du Brow-Lassalle, “Hayattaki diğer büyük aşkı, torunları ve 60 yıllık eşi de dahil olmak üzere ailesiydi. Ailenin her bir ferdinin hikayesine daima içten bir ilgi gösterir ve hepimizi kendi mesleğine duyduğu tutku düzeyinde bir kariyer yolu bulmaya teşvik ederdi” dedi.",
+      "Şu anda Chapman Üniversitesi'nde televizyon tarihi dersleri veren kıdemli eğlence basını gazetecisi Ray Richmond, Du Brow'un televizyon bilgisinin eşsiz olduğunu söyledi. İkili, 1980'lerin ortalarında Herald-Examiner gazetesinde birlikte çalışmıştı. Du Brow, Richmond'a gazeteden ayrıldıktan çok sonra bile akıl hocalığı yapmayı sürdürdü.",
+      "Richmond, “Televizyon hakkında Rick Du Brow'un çeyreği kadar bile bilgisi olan birine hiç rastlamadım” dedi. “O, kelimenin tam anlamıyla kusursuz bir televizyon uzmanıydı. Aynı zamanda inanılmaz derecede cömert ve yardımsever bir yöneticiydi. Herald'dan ayrıldığımda, Rick'in yönetiminde çalıştığım için televizyon hakkında çok daha fazla şey öğrenmiş durumdaydım.”",
+      "1932'de Brooklyn'de doğan Du Brow, New York ve New Jersey bölgesinde büyüdü. Şikago dışındaki Northwestern Üniversitesi'nde eğitim gördü. Mezuniyetinin ardından International News Service'e (INS) katılarak gece haberleri vardiyasını üstlendi. INS'in 1958'de United Press ile birleşerek United Press International'ı kurmasının ardından Du Brow, birkaç yıl boyunca Londra'da muhabir olarak görevlendirildi."
+    ],
+    "category": "yabanci-dizi",
+    "tags": [
+      "Variety TV",
+      "Medya",
+      "Televizyon",
+      "Vefat",
+      "Gazetecilik"
+    ],
+    "source": {
+      "name": "Variety TV",
+      "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
+      "image": "/img/rick-du-brow-longtime-tv-columnist-for-up-los-angeles-herald-f6y2tn.jpg"
+    },
+    "publishedAt": "2026-12-25T21:20:43.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:sn5zf9",
+    "rawTitle": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "n_n5vy77_my3pxabz",
     "slug": "sakaryali-cocuk-piyanistler-uluslararasi-yarismada-buyuk-basari-elde-ett-2yo138",
     "title": "Sakaryalı çocuk piyanistler uluslararası yarışmada büyük başarı elde etti",
@@ -183,6 +1241,81 @@
     "lang": "tr"
   },
   {
+    "id": "f_19zpcqq_my48qxfp",
+    "slug": "harry-potter-dizisinde-hagrid-i-canlandiran-nick-frost-rolun-19zpcq",
+    "title": "Harry Potter Dizisinde Hagrid'i Canlandıran Nick Frost Rolün Detaylarını Paylaştı",
+    "excerpt": "HBO'nun merakla beklenen yeni Harry Potter dizisinde Hagrid karakterine hayat veren Nick Frost, Robbie Coltrane'in mirasını devralma sürecini anlattı. Ünlü oyuncu, seçme sürecini ve sette devasa bir dublörle çalışmanın getirdiği deneyimleri aktardı.",
+    "body": [
+      "'Harry Potter' Yıldızı Nick Frost, Hagrid'i Yeniden Yorumlamak, 2 Metre 26 Santimetrelik Dublörü ve Doğru 'Sen Bir Büyücüsün, Harry' Vurgusunu Bulmak Üzerine Konuştu.",
+      "Bu yazı, şu anda HBO Max'te yayında olan 'Harry Potter and the Philosopher’s Stone' dizisinin ilk iki bölümünden olay örgüsü detayları içermektedir.",
+      "HBO'nun 'Harry Potter' dizisinin ilk bölümünde, Nick Frost'un canlandırdığı sevimli yarı dev Hagrid, serinin imza repliklerinden birini dile getiriyor: 'Sen bir büyücüsün, Harry.' Bu söz; 'Luke, ben senin babanım', 'Geçemezsin' ve 'Ben Inigo Montoya'yım' gibi tüm zamanların en ünlü fantastik film replikleri arasında yer alıyor. Ancak Frost, hayranların 25 yıl önce 'Harry Potter and the Sorcerer’s Stone'da aşık olduğu orijinal Hagrid aktörü Robbie Coltrane'in belirlediği yüksek çıtaya ulaşmak zorundaydı.",
+      "Frost Variety'ye yaptığı açıklamada, 'İnsanların Robbie'nin yaptıklarını ne kadar çok sevdiğinin farkındayım ve Robbie'nin canlandırdığı karakter J.K. Rowling'in kitabındaki Hagrid'di,' dedi. 'Robbie'nin yaptığı işi onurlandırmak istiyorum çünkü çok hoş, komik ve zekiceydi. Ancak bana da farklı yönleri sergileme şansı veriliyor.'",
+      "Frost, HBO'nun yeni 'Harry Potter' uyarlamasında Harry rolünde Dominic McLaughlin, Ron rolünde Alastair Stout, Hermione rolünde Arabella Stanton, Dumbledore rolünde John Lithgow ve McGonagall rolünde Janet McTeer ile birlikte rol alıyor. Hepsi, Hagrid'in bebek Harry'yi normal bir çocuk olarak büyümesi için Petunia Teyzesi ile Vernon Eniştesinin kapı eşiğine uçan bir motosikletle getirmesiyle başlayan ilk bölümde yer alıyor.",
+      "Kitapların ve orijinal filmlerin hayranlarının çok iyi bildiği gibi Harry kısa süre sonra sihirli yeteneklerini keşfediyor ve Hogwarts'a davet ediliyor; ancak Petunia ve Vernon ona engel olmaya çalışıyor.",
+      "Hogwarts mektuplarını uzak tutmak için çocuğu ıssız bir adaya götürüyorlar; fakat Hagrid onu bulup o meşhur 'Harry, sen bir büyücüsün' sözünü söylüyor. Ancak bu versiyonda, orijinal kitaptaki 'Harry, sen bir büyücüsün' ifadesine sadık kalınıyor. Ayrıca Vernon'un tüfeğini ikiye büküyor ve Harry'ye getirdiği doğum günü pastasını yiyen kuzeni Dudley'nin arkasında bir domuz kuyruğu çıkartıyor.",
+      "Hagrid ardından genç büyücüyü büyücülük dünyasıyla ilk kez tanışması için Diagon Yolu'na götürüyor. Harry burada Hogwarts hakkında her şeyi öğreniyor, Ollivanders'ta asasını seçiyor ve Draco Malfoy (Lox Pratt) ile Profesör Quirrell (Luke Thallon) ile karşılaşıyor. O ve Hagrid ayrıca Gringotts Bankası'na uğruyor; Harry burada vefat eden ailesi hakkında daha fazla bilgi edinirken Hagrid ise Dumbledore için gizemli bir paketi teslim alıyor. İkili daha sonra Harry'nin Hogwarts'taki ilk gününde yeniden bir araya geliyor.",
+      "Frost, 'Shaun of the Dead', 'Hot Fuzz' ve 'The World’s End' gibi filmlerdeki komedi yeteneğini Hagrid karakterine aktarırken Harry'ye karşı sergilediği sevecen ve nazik dev ruhunu da koruyor. İkili hızla yakın dost haline geliyor; üstelik tesadüf eseri Frost ve McLaughlin daha önce 2025 yapımı İngiliz komedisi 'Grow'da birlikte rol almışlardı. Variety ile yaptığı söyleşide Frost, Hagrid'i ekrana taşımayı, 'Koca Tony' lakaplı 2 metre 26 santimetrelik bir dublörle çekim yapmayı ve Hagrid'in daha sonra görünecek olan sihirli yaratıklar koleksiyonunu anlatıyor.",
+      "Hagrid rolü için seçme süreciniz nasıldı?",
+      "Son 20 yılda kendi projelerimin ve kendi ilgi alanlarımın büyük kısmını kendim ürettiğim için gerçekten çok şanslıyım. Bu yüzden seçmelerde pek başarılı sayılmam. Genelde bir şey için seçmeye katılırsam o rolü alamam. Bana verilen metin parçalarını ezberlemek için çok büyük çaba harcadım ve dört kez görüşmeye gittim. Mark Mylod ile tanıştım, oyuncu seçimi direktörü Lucy Bevan'ı biraz tanıyordum ve Francesca Gardiner ile tanıştım. Onlarla oturup konuştuğunuzda projeye olan tutkuları kesinlikle bulaşıcıydı. İlk seçmeden 'Aman Tanrım, bunu gerçekten yapmak istiyorum' diye düşünerek çıktım. Birkaç hafta bekliyorsunuz ve ben zaman zaman kesinlikle biraz karamsar olabiliyorum. İkinci haftanın sonunda eşime, 'Sanırım bu iş bitti. Hiçbir haber çıkmadı' dedim."
+    ],
+    "category": "yabanci-dizi",
+    "tags": [
+      "Variety TV",
+      "Harry Potter",
+      "Nick Frost",
+      "HBO Max",
+      "Yabancı Dizi"
+    ],
+    "source": {
+      "name": "Variety TV",
+      "url": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/",
+      "image": "/img/harry-potter-star-nick-frost-on-reimagining-hagrid-his-7-5-b-1nfru4.jpg"
+    },
+    "publishedAt": "2026-12-25T21:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:19zpcqq",
+    "rawTitle": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "n_51xdps_my48lcg7",
+    "slug": "obsession-yonetmeninin-yeni-korku-filmi-fragmani-izlenme-rekoru-kirdi-fyjrr2",
+    "title": "Obsession Yönetmeninin yeni korku filmi Fragmanı izlenme rekoru Kırdı",
+    "excerpt": "Curry Barker'ın yeni korku-komedi filmi Anything but Ghosts'un ilk fragmanı, ilk 24 saat içinde 45 milyon izlenmeyle stüdyonun rekorunu kırdı.",
+    "body": [
+      "Obsession ile 2026’nın dikkat çeken korku filmi yönetmenleri arasına giren Curry Barker’ın yeni projesi Anything but Ghosts, yayımlanan ilk fragmanıyla izlenme rekoruna imza attı. Focus Features tarafından yapılan açıklamaya göre fragman, yayımlanmasının ardından ilk 24 saat içinde 45 milyonun üzerinde görüntülenme elde etti.",
+      "Bu performans yapımı dağıtacak olan Focus Features’ın bugüne kadarki en çok izlenen fragman çıkışı oldu. Barker’ın yeni korku-komedi filmi, stüdyonun tanıtım çalışmalarında önemli bir başarı yakaladı."
+    ],
+    "category": "sinema",
+    "tags": [
+      "KORKU FİLMİ",
+      "SİNEMA",
+      "FRAGMAN"
+    ],
+    "source": {
+      "name": "Kayıp Rıhtım",
+      "url": "https://kayiprihtim.com/haber/anything-but-ghosts-fragmani-rekor-kirdi/",
+      "image": "/img/obsession-y-netmeninin-yeni-korku-filmi-fragman-ile-rekor-k--1np71m.jpg"
+    },
+    "publishedAt": "2026-12-25T20:51:46.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 8.7,
+    "dedupeKey": "fyjrr2",
+    "rawTitle": "Obsession Yönetmeninin Yeni Korku Filmi Fragmanı ile Rekor Kırdı: 24 Saatte 45 Milyon İzlenme",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
     "id": "f_jgvnjx_my3py56z",
     "slug": "avengers-doomsday-noel-gisesinde-ne-kadar-dusus-yasayacak-jgvnjx",
     "title": "'Avengers: Doomsday' Noel Gişesinde Ne Kadar Düşüş Yaşayacak?",
@@ -221,6 +1354,50 @@
     "score": 5.5,
     "dedupeKey": "foreign:jgvnjx",
     "rawTitle": "How Far Will ‘Avengers: Doomsday’ Drop at the Christmas Box Office?",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_1etgphg_my48qxfp",
+    "slug": "hbo-nun-agir-kalan-yeni-harry-potter-uyarlamasi-elestirmenle-1etgph",
+    "title": "HBO'nun Ağır Kalan Yeni Harry Potter Uyarlaması Eleştirmenleri Hayal Kırıklığına Uğrattı",
+    "excerpt": "Francesca Gardiner imzalı yeni HBO dizisi Harry Potter, ilk iki bölümüyle izleyicilere taze bir bakış açısı sunmakta yetersiz kalıyor. Uyarlama, orijinal filmlerin ve kitapların sadık bir kopyası olmanın ötesine geçememekle eleştiriliyor.",
+    "body": [
+      "HBO'nun yeni 'Harry Potter' dizisini izlemeli miyiz?",
+      "Genel anlamda bu, eleştirmenlerin bir inceleme yazarken değerlendirmesi beklenen ilk sorudur ve yanıtı genellikle biraz irdelemeyi gerektirir. Kalite ve içerik sorularının yanı sıra hedeflenen kitleye ve sanatsal yoruma yönelik değerlendirmeler bulunur. Sizi ne içeri çeker? Sizi ne uzaklaştırır? Size hitap etmiyorsa bile aynı unsurlar bir çocuğa, bir tarih meraklısına ya da belirli bir türün tutkununa hitap edebilir mi? Bu unsurlar hakkıyla işlenmiş mi yoksa tembelce araya mı sıkıştırılmış? Dizide Ted Danson var mı? Peki ya Carrie Coon ya da J.B. Smoove? Eğer yoklarsa oyuncu kadrosu onların eksikliğini telafi edebiliyor mu? Ve eğer varsalar, yapım onların yeteneklerine ayak uydurabiliyor mu? Bu imkânsız bir görev mi?",
+      "'Artificial' İncelemesi: Luca Guadagnino'nun Karanlık ve Kamp Teknoloji Komedisi, Daha Akıllı Yapay Zekaya Giden Yolun Ne Kadar Saçma Olduğunu Gösteriyor",
+      "'Coward' İncelemesi: Lukas Dhont'un Birinci Dünya Savaşı Askerleri Arasındaki Eşcinsel Özlemi İncelemesi Şimdiye Kadarki En İyi Filmi",
+      "Eleştirmenlerin işinin neden zor olduğunu anlayabilirsiniz. (Tabii ki kendini işine adamış eleştirmenlerin. Bendeniz gibi tembel eleştirmenler sadece Danson/Coon/Smoove projelerini seçer, onlara odaklanır ve en yüksek notları dağıtır.) Bir dizinin güçlü ve zayıf yönlerini değerlendirmek tüm işin sadece ufak bir parçasıdır; sadece tembel eleştirmenler görevlerini tek bir soruyu yanıtlamaya indirger: İzlemeli mi izlememeli mi? Ancak bu boyutu bile kolay değildir. Eleştirel gazeteciliğin hizmet yönü, kapsamlı bir analizi tutarlı bir teze ve ardından tek bir harf notuna indirgemeyi içerir; bu da kötü yapıldığında basite indirgenmiş, yetersiz ve hatta aşağılayıcı hissettirebilir.",
+      "Fakat bu durumda karar vermek aslında oldukça kolay.",
+      "HBO'nun yeni 'Harry Potter' dizisini izlemeli miyiz?",
+      "Daha fazla açıklamaya ihtiyacınız varsa –ki Noel sabahı evlerini 'Harry Potter'a açıp açmayacaklarına önceden karar vermiş olan on binlerce insandan daha fazlasını okuduğunuza göre öyle varsayıyorum– gelin bunu ayrıntılarına ayıralım.",
+      "Daveti geri çevirmek için ilk neden son derece bariz: Ne olacağını zaten biliyorsunuz. Kitaplar bir fenomendi. Filmler devasa ilgi gördü (başarıları, şüphesiz kitaplar yayımlanmaya devam ederken gösterime girmeleriyle daha da pekişti). 'Yeni' 'Harry Potter'ı izleyenlerin çoğunun eski 'Harry Potter'ı çok iyi bilme ihtimali son derece yüksek. Bu da oldukça kritik, çünkü 'yeni' projenin arkasındakiler eskisine sadık kalacakları konusunda son derece ısrarcı.",
+      "Her sezon kitaplardan birini işleyecek şekilde kurgulandı ve tüm dizi, kitaplara zaten oldukça sadık olan filmlere benzeyecek şekilde tasarlandı. Temelde HBO dizisi 'yeni' anlamında değil, yalnızca 'daha uzun' anlamında bir fazlalık vadediyor. Dünyanın her yerinde, bir tık uzağımızda duran bir hikâyenin kopyasının kopyası bu. Öyleyse bakış açınızı daraltmak yerine genişletmeye ne dersiniz?",
+      "Ancak diyelim ki 'Harry Potter' evrenine tamamen yabancısınız. 'The Gilded Age' öncesinde dönen fragmanları gördünüz ve 'Biliyor musun, komik kostümleri severim. Çılgın şapkaları severim. Tony ödüllü oyuncuları severim. Belki de bu hengamenin neyle ilgili olduğunu nihayet öğrenmenin zamanı gelmiştir' diye düşündünüz. Sakin ol bakalım opera meraklısı anne. Her 'Gilded Age' hayranı arabayı atın önüne koşmamak gerektiğini iyi bilir; aksi takdirde paradoksal bir şekilde komik bir biçimde arabanın ve atın altında ezilebilirsiniz.",
+      "Yeni 'Harry Potter'ı izlemeye gelince, bu tür düşüncesizce yapılan bir acelecilik insanlığa vurulmuş bir darbeye destek olmakla eşdeğerdir. Saygın yayınlar ve eleştirmenler tarafından ayrıntılı şekilde belgelendiği üzere, dizinin yönetici yapımcısı da olan 'Harry Potter'ın yazarı, bütün bir insan topluluğuna saldırmak, zarar vermek ve nihayetinde onları ortadan kaldırmak istiyor. Yanlış bilgilerle dolu, itici ve nefret dolu ideolojisini kitlelere dayatmaya o kadar kararlı ki kendi kişisel inançlarını yasa haline getirmek için kendi fonunu bile kurdu. Dolayısıyla dizisini izleme nedeniniz ne olursa olsun, abonelik ücretinizin bir kısmı onun cebine gidecek ve o cepler bağnazlık için kullanılan örtülü bir fondan farksız."
+    ],
+    "category": "sinema",
+    "tags": [
+      "IndieWire",
+      "Harry Potter",
+      "HBO",
+      "Dizi İncelemesi",
+      "Sinema"
+    ],
+    "source": {
+      "name": "IndieWire",
+      "url": "https://www.indiewire.com/criticism/shows/harry-potter-review-hbo-series-d-rating-1235238722/",
+      "image": "/img/harry-potter-review-hbo-s-sluggish-adaptation-s-the-content--1umg69.jpg"
+    },
+    "publishedAt": "2026-12-25T20:08:27.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1etgphg",
+    "rawTitle": "‘Harry Potter’ Review: HBO’s Sluggish Adaptation Is the Content Makeover This Worn-Out Franchise Deserves",
     "status": "published",
     "lang": "en"
   },
@@ -14060,6 +15237,81 @@
     "lang": "tr"
   },
   {
+    "id": "f_fauc2d_my48nkji",
+    "slug": "trump-yonetimi-washington-daki-yerli-kabilesinin-mezar-alani-fauc2d",
+    "title": "Trump Yönetimi Washington'daki Yerli Kabilesinin Mezar Alanı Davasını Reddetmek İçin BAAJA Yasasını Gerekçe Gösterdi",
+    "excerpt": "Adalet Bakanlığı, kutsal yerli mezarlıklarının tahrip edilmesine karşı Lummi Kabilesi tarafından açılan davada yeni altyapı yasasına sığındı. Yerli liderler, atalarına ait mirasın ticari ilerleme uğruna feda edilemeyeceğini belirterek federal hükümete tepki gösterdi.",
+    "body": [
+      "Adalet Bakanlığı geçen hafta, Washington'daki Point Roberts'ta bulunan ata mezarlarının tahrip edilmesi nedeniyle Lummi Kabilesi tarafından açılan davada federal hükümeti savunmak için yakın zamanda kabul edilen İki Partili Amerikan Karşılanabilirlik ve İstihdam Yasası'nı (BAAJA) ve yasanın izin süreçlerinde yaptığı değişiklikleri gerekçe gösterdi.",
+      "Bu adım, federal hükümetin kutsal Yerli alanlarına verilen zararlara ilişkin bir davada kendini savunmak için söz konusu yasaya başvurduğu ilk örnek oldu. Kabileler, yasanın kabul edilmesi durumunda tam olarak bu senaryonun yaşanacağı konusunda Kongre'yi uyarmıştı. Bu konu, yasanın kabulüne giden yasama sürecindeki en büyük tartışmalardan biriydi.",
+      "Lummi Kabilesi Başkanı Anthony Hillaire yaptığı açıklamada, “Amerika Birleşik Devletleri Lummi Kabilesi'ne anlaşmalarla sözler verdi ve bu sözler hükümet için zahmetli hale geldiğinde sona ermez” dedi. “ChelhTenem'deki [Kıyı Saliş dilinde Point Roberts] atalarımız bizim akrabalarımızdır ve her ailenin sevdikleri için isteyeceği saygıyı hak etmektedirler. Başkalarının ilerlemesi uğruna ödün üstüne ödün verdik. Atalarımız asla bu ödünlerden biri olmayacak.”",
+      "Kısaca BAAJA olarak bilinen İki Partili Amerikan Karşılanabilirlik ve İstihdam Yasası; Ulusal Çevre Politikası Yasası ve Ulusal Tarihi Koruma Yasası kapsamındaki korumaları geriye sararak federal izin süreçlerinde son yılların en büyük reformunu temsil ediyor. Ulusal Tarihi Koruma Yasası (NHPA), kültürel kaynaklarını ve kutsal alanlarını etkileyebilecek federal izinli projeler üzerinde kabilelerin söz sahibi olmasını sağlayan temel araç konumunda bulunuyor.",
+      "Dokuz ulusal ve bölgesel kabile örgütünden oluşan bir koalisyon, Ekim ayı başlarında kongre liderlerine yazdığı mektupta, yasanın koruma kanununda yaptığı değişikliklerin “egemen Kabile Ulusları ile hükümetler arası istişarede bulunma ve yeri doldurulamaz kültürel mirasımızı koruma yönündeki federal güven ve anlaşma yükümlülükleriyle derin bir çelişki içinde olduğunu” vurguladı."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "Ars Technica",
+      "Hukuk",
+      "Yerli Hakları",
+      "ABD",
+      "Kültürel Miras"
+    ],
+    "source": {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "image": "/img/trump-admin-cites-baaja-to-dismiss-washington-tribe-s-burial-qj3fnu.jpg"
+    },
+    "publishedAt": "2026-12-23T12:00:55.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:fauc2d",
+    "rawTitle": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_rajfcj_my48qxfo",
+    "slug": "ars-technica-grand-theft-auto-vi-yilinda-2026-nin-en-iyi-oyu-rajfcj",
+    "title": "Ars Technica Grand Theft Auto VI Yılında 2026'nın En İyi Oyunlarını Seçti",
+    "excerpt": "2026 yılı GTA VI çıkışıyla anılacak olsa da oyun sektörü yaratıcı ve şaşırtıcı yapımlarla zengin bir dönem geçirdi. Ars Technica editörleri, büyük bütçeli hitlerden bağımsız cevherlere uzanan yılın öne çıkan oyunlarını listeliyor.",
+    "body": [
+      "İnsanlar oyun dünyasında 2026 yılına dönüp baktıklarında, bu dönemi muhtemelen öncelikle Grand Theft Auto VI'nın nihayet piyasaya sürüldüğü yıl olarak hatırlayacaklar. Rekorlar kıran selefinin ardından geçen 13 yıllık aranın, bir dizi kamuya açık ertelemenin ve rakip oyunların önünden çekilmesine neden olan nihai çıkış tarihinin ardından bu yapım, sektörde genelde gişe canavarı olarak kabul edilen kavramları bile gölgede bırakan kültürel bir fenomene dönüştü. Oyunun bu listede yer alması neredeyse kaçınılmaz bir sonuçtu.",
+      "Ancak bu bariz seçeneğin ötesinde, 2026 yılı son derece geniş bir geliştirme bütçesi ve konsept yelpazesinde pek çok ilgi çekici oyunun çıktığını kanıtladı. Büyük bütçeli yeniden yapımlar ve devam oyunları, göründüğünden çok daha fazlasını sunan bir Souls-like, çok oyunculu iletişim kavramına yaratıcı bir yaklaşım, Balatro'nun bağımlılık yaratan 'sayıları büyütme' döngüsüne yeni bir rakip, sürükleyici bir kütüphane araştırması hikâyesi, basit türünü aşan bir üçlü eşleştirme oyunu ve hatta görünürde tek bir ışın kılıcı bile barındırmayan harika bir Star Wars oyunu gördük.",
+      "Bugünlerde, kalitesiz yapay zeka içeriklerinin, RAM kıtlığının ve 'ebedi oyunların' inatçı varlığının bir araya gelerek hevesli oyun geliştiricilerini her yönden köşeye sıkıştırdığına dair bolca endişe var. Ancak bu yıl en çok keyif aldığımız oyunlara baktığımda, taze fikirler ve denenmiş oyun dinamiklerine ustaca yaklaşımlarla bizi hâlâ şaşırtmayı başaran bir sektör görüyorum.",
+      "Bandai Namco Aces; PC, PS5, Xbox Series X|S",
+      "Ace Combat 8 ne olduğunu çok iyi biliyor. Bu oyun harika savaş uçaklarını uçurmak ve akılalmaz derecede abartılı mühendislik ürünü düşman hedeflerine gerçekçi olmayan miktarlarda füze ve bomba yağdırmakla ilgili. Bunu son derece iyi başarıyor; ancak temel oynanışın yanında gerçekleşen her şey de bu ikonik it dalaşı serisi için adeta bir zirve noktası niteliğinde. Öyle ki Ace Combat serisine yeni başlayanlar bile bu yapımdan büyük keyif alacaktır.",
+      "Ace Combat 8 tatmin edici olmak için tam kararında bir simülasyon derinliği sunuyor. Oyunu Standart modda oynamak mümkün olsa da uçağınızın yunuslama (pitch), yatış (roll) ve sapma (yaw) hareketleri üzerinde tam kontrol sağlayan ve tartışmalı bir isme sahip olan 'Uzman' modu en iyi deneyimi sunuyor. Bu kulağa geldiği kadar ürkütücü değil. Elbette süratsiz kalıp perdövites olabilir, çarpabilir ya da vurulabilirsiniz; ancak oyun hatalarınızı telafi etmeniz için size pek çok yol sunuyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "Ars Technica",
+      "Oyun",
+      "Teknoloji",
+      "GTA VI",
+      "Ace Combat 8"
+    ],
+    "source": {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "image": "/img/ars-technica-s-top-video-games-of-2026-v0xrxv.jpg"
+    },
+    "publishedAt": "2026-12-23T12:00:48.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:rajfcj",
+    "rawTitle": "Ars Technica's top video games of 2026",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "n_56xdv9_my0m75nd",
     "slug": "anket-abd-de-z-kusaginin-yarisindan-fazlasi-yapay-zekadan-yararlanilan-i-1fm5t0",
     "title": "Anket: abd'de Z kuşağının yarısından fazlası yapay zekadan yararlanılan içerikleri tüketmek istemiyor",
@@ -17097,6 +18349,50 @@
     "lang": "tr"
   },
   {
+    "id": "f_1evwu23_my48qxfo",
+    "slug": "openai-modelleri-etched-cipleri-uzerinde-cikarim-sureclerini-1evwu2",
+    "title": "OpenAI Modelleri Etched Çipleri Üzerinde Çıkarım Süreçlerini Rekor Sürede Hızlandırdı",
+    "excerpt": "OpenAI ve Etched iş birliği, yapay zeka modellerinin yeni donanımlar için çıkarım yazılımlarını otomatik optimize edebildiğini gösterdi. Kimi-K3 çekirdeği yalnızca 28 saat içinde teorik performans tavanının yüzde 97'sine ulaştırıldı.",
+    "body": [
+      "Daha iyi modellerden Etched ile daha hızlı çıkarıma.",
+      "Yeni silikonlar için çekirdek (kernel) geliştirmek ve optimize etmek geleneksel olarak hedef donanımın derinlemesine anlaşılmasını ve titiz bir çekirdek mühendisliğini gerektirmiştir.",
+      "OpenAI ve Etched, modellerimizin bu süreci nasıl çarpıcı biçimde hızlandırabileceğini; modellerin eğitim verilerinde yer almayan bir mimari için çıkarım yazılımını birkaç saat içinde otomatik olarak geliştirip optimize edebileceğini göstermek adına iş birliği yaptı.",
+      "Etched'ın programlama modeli ve mimarisine ilişkin belgeler sağlandığında modellerimiz, sayısal olarak hassas bir Kimi-K3 Gated MLA çekirdeği oluşturdu ve bunu 28 saat içinde teorik performans sınırının (roofline) %97'sine optimize etti.",
+      "OpenAI modelleri ayrıca hem ön doldurma (prefill) hem de kod çözme (decode) aşamalarında Etched donanımı üzerinde Kimi-K3-2.8T ve DeepSeek-V3.1 gibi hâlihazırda optimize edilmiş modellerin çıkarım performansını da artırmayı başardı.",
+      "Bu ilk sonuçlar, modellerimizin heterojen bilgi işlem platformları genelinde genelleme yapma potansiyelini ortaya koymaktadır.",
+      "Sıfırdan neredeyse tam teorik performansa ulaşmak.",
+      "Modellerimiz, yeni desteklenen modeller için mühendislerin tek başlarına yapabileceğinden çok daha hızlı bir şekilde yazılım geliştirebiliyor.",
+      "Etched'ın programlama modeli ve mimarisinin dokümantasyonu verildiğinde modellerimiz, sayısal olarak doğru bir Gated MLA çekirdeği oluşturdu ve bunu 28 saatte teorik performans sınırının %97'sine ulaştırdı. Roofline, donanımın işlem gücü ve bellek bant genişliği sınırları dikkate alındığında bir iş yükünün ulaşabileceği en yüksek performans tavanını ifade eder.",
+      "Etched için geliştirilen Kimi K3 MLA çekirdeğinde, 0.999'un üzerinde kosinüs benzerliği ile performans sınırının %97'sine ulaşıldı.",
+      "Bu gelişme, modellerimizin yeni donanımlardaki geliştirme süreçlerini nasıl hızlandırabileceğini; tarihsel olarak ekiplerin haftalarını ve aylarını alan işleri sadece saatler ve günler içinde başarabileceğini gösteriyor.",
+      "Etched'ın mimarisi ve programlama ortamı modellerimizin eğitim verilerinde yer almıyordu. Hem uzman çekirdek mühendisleri hem de yapay zeka aracıları tarafından önceden optimize edilmiş bir Kimi-K3 uygulamasından yola çıkan modellerimiz, 30 saat içinde çip başına ön doldurma verimini %14,2 artırdı. Güçlü ön doldurma performansı, giderek uzayan bağlam uzunluklarını ve istem boyutlarını işleyen modern çıkarım iş yükleri için kilit bir öneme sahiptir. Optimize edilen sürüm, kosinüs benzerliğinde 0.999'un üzerinde puan alarak orijinaliyle neredeyse birebir aynı çıktıları üretti."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "OpenAI News",
+      "Yapay Zeka",
+      "OpenAI",
+      "Etched",
+      "Donanım"
+    ],
+    "source": {
+      "name": "OpenAI News",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "image": "/img/from-better-models-to-faster-inference-with-etched-nphcer.png"
+    },
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1evwu23",
+    "rawTitle": "From better models to faster inference with Etched",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "f_ht39cj_my3c44fw",
     "slug": "akista-kalmak-yapay-zeka-destekli-arastirmalarda-insan-denet-ht39cj",
     "title": "akışta kalmak: yapay zeka destekli araştırmalarda insan denetimi nasıl ölçülüyor?",
@@ -19198,6 +20494,39 @@
     "lang": "tr"
   },
   {
+    "id": "f_gr6h65_my48qxfn",
+    "slug": "riz-ahmed-james-bond-yarisini-tiye-alan-yeni-dizisi-bait-hak-gr6h65",
+    "title": "Riz Ahmed James Bond Yarışını Tiye Alan Yeni Dizisi Bait Hakkında Konuştu",
+    "excerpt": "Riz Ahmed, James Bond oyuncu seçimi sürecini hicveden cesur ve mizahi yeni dizisi Bait ile izleyici karşısına çıkıyor. Ünlü aktör, projeyi hayata geçirme korkularını, Patrick Stewart anısını ve dizinin arkasındaki kişisel dinamikleri anlatıyor.",
+    "body": [
+      "Bu yıl James Bond oyuncu seçimi yarışını tiye alan Bait, o kadar can alıcı bir noktaya parmak basıyor ki Hollywood yıldızı projeyi hayata geçirmekten neredeyse on yıl boyunca korktu. Ahmed; benmerkezcilikten, Guz Khan tarafından eleştirilmekten ve kendisine 'şişkin ucube' diyen konuşan domuz kafasından bahsediyor. Sıradaki James Bond'un kim olacağı sorusu, bu yılın kültürel tartışmalarına can sıkıcı derecede damgasını vurdu. Ancak 007 seçme sürecini kimlik, dürüstlük ve aile temalarını işleyen son derece cüretkâr bir dramaya dönüştüren Riz Ahmed'in Bait dizisine söylenebilecek en son şey sıkıcı olduğudur. Ahmed, çaresiz bir aktör olan Shah Latif karakterine hayat veriyor."
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "The Guardian Culture",
+      "Riz Ahmed",
+      "James Bond",
+      "Bait",
+      "Kültür Sanat"
+    ],
+    "source": {
+      "name": "The Guardian Culture",
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
+      "image": "https://i.guim.co.uk/img/media/7d876b03ed2222482b24131b6c843e60bc300494/0_568_5504_4403/master/5504.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=36392fc6e86b7992585ad3140b5a4a2c"
+    },
+    "publishedAt": "2026-12-22T06:00:57.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 5.5,
+    "dedupeKey": "foreign:gr6h65",
+    "rawTitle": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "f_1pf9j0y_my2udb4w",
     "slug": "bakterilerle-calisan-canli-bilgisayar-buyudukce-cok-daha-guc-1pf9j0",
     "title": "Bakterilerle Çalışan Canlı Bilgisayar Büyüdükçe Çok Daha Güçlü Hale Geliyor",
@@ -19818,6 +21147,50 @@
     "rawTitle": "Google, kodlama ve yüksek hacimli işlemlere odaklanan yeni yapay zeka modeli Gemini Helium'u tanıttı",
     "status": "published",
     "lang": "tr"
+  },
+  {
+    "id": "f_1dx8si5_my48r41a",
+    "slug": "seni-neden-aldatayim-teknoloji-karsitligi-2026-da-ekranlari--1dx8si",
+    "title": "Seni Neden Aldatayım? Teknoloji Karşıtlığı 2026'da Ekranları Nasıl Ele Geçirdi",
+    "excerpt": "Artificial, The Altruists ve You Can See Everything bu yıl büyük teknoloji şirketlerini hedef alarak kasvetli manşetleri ve insanlığa yönelik varoluşsal tehditleri işledi. Yapay zeka ve OpenAI'ın yükselişi sinema dünyasında geniş yankı uyandırıyor.",
+    "body": [
+      "You Can See Everything filminde Nathan Fielder ve Elizabeth Holmes. Fotoğraf: A24/PA",
+      "Seni Neden Aldatayım? Teknoloji Karşıtlığı 2026'da Ekranları Nasıl Ele Geçirdi",
+      "Artificial, The Altruists ve You Can See Everything bu yıl büyük teknoloji şirketlerini hedef alarak kasvetli manşetleri ve insanlığa yönelik varoluşsal tehditleri işlediler.",
+      "Luca Guadagnino'nun OpenAI'ın yükselişini konu alan yakında vizyona girecek filmi Artificial, ABD sinemalarında muhtemelen Noel'e kadar boy göstermeyecek, ancak geniş halk kitleleri bunun gurur okşayıcı bir portre olmayacağını şimdiden fark edebiliyor.",
+      "Yakın zamanda yayınlanan bir tanıtım videosunda, şirketin yakında CEO'su olacak olan ve Dune'da rol alabilecek kadar delici mavi kontak lensleriyle Andrew Garfield tarafından tüyler ürpertici bir şekilde canlandırılan Sam Altman, bir teknoloji konferansındaki sıkıcı sunumunun ardından, makine öğrenmesi prototipi OpenAI’ın ChatGPT’sinin öncüsü olan Sovyet doğumlu bilgisayar bilimci İlya Sutskever’i (Anora'dan Yura Borisov) sıkıştırıyor.",
+      "Altman, onların teknobabblı tanışma anlarını – AGI, “özyinelemeli öz-dikkat” (recursive self-attention) ve Elon Musk, hepsi tamam! – temel farkları hakkındaki bir laf sokmayla hemen değiştiriyor: Altman’ın gözlemine göre Sutskever yalan söyleyemez. Ya Altman söyleyebilir mi? Bir çekiç inceliğiyle sorudan kaçınıyor. Omuz silerek, “Duruma göre değişir,” diyor ve genel olarak Amerikalıların “eğer mecbur kalırsak… eğer, şey, daha büyük bir amaca hizmet ediyorsa” yalan söyleyeceğini kabul ediyor.",
+      "Elizabeth Holmes kontrolü yeniden ele geçirmeye çalışıyor. You Can See Everything bunun sebebi mi?",
+      "Yalan söyleme konusu, OpenAI'ın modellerinin yüzyıllık başka bir matematik bulmacasını daha çözdüğünü duyurmasından bir gün sonra ön gösterimlerinde tesadüfen yakalayabildiğim Artificial'da sıkça gündeme geliyor. (Tabii ki onların sözüne güveneceksek.) Film boyunca Garfield'ın hortlak gibi boş bakışlı Altman'ı, Sutskever'ın kendisine güvenip güvenmediğini soruyor. Ona güvenmesi gerektiğini ısrarla vurguluyor. Sutskever – en azından senarist Simon Rich’in olay versiyonunda – ChatGPT’nin de onu yaratan insanlar gibi yalan söyleyebileceğini ve söyleyeceğini fark edene kadar ona güveniyor. Film, sahtekarlığın bir hata değil, temel özellik olduğunu savunuyor.",
+      "Artificial'ın iyi bir film olduğunu söyleyemem – düz bir tarihsel drama ile MadTV farsa arasında gidip gelerek (İke Barinholtz'un Musk taklidi hakkında ne kadar az şey söylenirse o kadar iyi), hem hantal hem de kendini beğenmiş bir halde sona eriyor. Ancak şirketler ve onların mesafeli, kafa karıştırıcı liderleri söz konusu olduğunda, güvenin gerekliliği ve kırılganlığı üzerine büyüyen kültürel hayal kırıklığını başarılı bir şekilde yakalıyor.",
+      "Altman’ın sadece kendine güvenilmesi yönündeki ikna edici olmayan ricaları, yılın sürpriz gişe rekorları kıran filmi You Can See Everything'de Elizabeth Holmes’un artık kötü ün salmış sadece kendisine inanılması yönündeki yalvarmalarını yansıtıyor. Ya da Netflix'in FTX dramatizasyonu The Altruists'te FaceTune'lanmış bir Sam Bankman-Fried’ın çaresiz çırpınışlarını. Veya The Social Reckoning filmindeki Mark Zuckerberg’in uzaylı versiyonunda Jeremy Strong’un sürüngenimsi güvencelerini.",
+      "Ya da biliyorsunuz, 2027 yılında insanlığın kaderini sanki bir spor tahmin piyasasıymış gibi halka açık bir şekilde tartışan Silikon Vadisi içindeki pek çok kişiden herhangi birini.",
+      "Artificial incelemesi – Luca Guadagnino, karmaşık teknoloji satirasında OpenAI'ı ele alıyor"
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "The Guardian Culture",
+      "OpenAI",
+      "Yapay Zeka",
+      "Sinema",
+      "Teknoloji"
+    ],
+    "source": {
+      "name": "The Guardian Culture",
+      "url": "https://www.theguardian.com/film/2026/dec/21/how-techlash-took-over-screens-2026",
+      "image": "https://i.guim.co.uk/img/media/23d920a4028fc02e2fea4e53c2f3a2f9454215e2/557_0_2107_1686/master/2107.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=96cfff27dddba5d7445a48a876e837e6"
+    },
+    "publishedAt": "2026-12-21T12:46:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1dx8si5",
+    "rawTitle": "Why would I deceive you? How the techlash took over screens in 2026",
+    "status": "published",
+    "lang": "en"
   },
   {
     "id": "f_1lu6w39_my0m9b9f",
@@ -20984,6 +22357,50 @@
     "lang": "tr"
   },
   {
+    "id": "f_ymbv6x_my48qxfp",
+    "slug": "bal-arisi-sperminin-olumcul-bir-parazite-karsi-gizli-silah-i-ymbv6x",
+    "title": "Bal Arısı Sperminin Ölümcül Bir Parazite Karşı Gizli Silah İçerdiği Keşfedildi",
+    "excerpt": "Bilim insanları, dünya genelinde arı kolonilerini tehdit eden ölümcül bir mantar parazitine karşı bal arılarının şaşırtıcı bir savunma mekanizmasını ortaya çıkardı. Erkek arıların sperm sıvısındaki doğal asitlerin kovanı koruduğu belirlendi.",
+    "body": [
+      "Bal arısı spermi, ölümcül bir parazite karşı gizli bir silah içeriyor.",
+      "Bilim insanları, dünya çapında kolonileri tehdit eden ölümcül bir mantar parazitinden bal arılarını korumaya yardımcı olabilecek şaşırtıcı bir doğal savunma keşfetti. UC Riverside bünyesindeki araştırmacılar, erkek bal arılarının, bağırsaklara zarar veren ve arıların içeriden açlıktan ölmesine yol açabilen Nosema parazitinin yayılmasını önlemek için sperm sıvılarında koruyucu asitler ürettiğini saptadı.",
+      "Limon ve kuzukulağında bulunan doğal asitler, bal arılarının kendi olağanüstü kimyasal savunmalarını güçlendirerek ölümcül bir parazitle savaşmalarına yardımcı olabilir. Fotoğraf: Shutterstock",
+      "Bal arıları potansiyel olarak ölümcül bir mantar parazitine karşı sıra dışı bir doğal savunmaya sahip. Kaliforniya Üniversitesi Riverside (UC Riverside) araştırmacıları, erkek bal arılarının sperm sıvısındaki asitlerin enfeksiyonla mücadeleye yardımcı olduğunu keşfetti. Bazıları limon ve kuzukulağında doğal olarak bulunan bu koruyucu bileşiklerden arılara ilave miktarlarda sağlamak, savunmalarını önemli ölçüde güçlendirebiliyor.",
+      "Proceedings of the National Academy of Sciences dergisinde yayımlanan bulgular, arıcılara enfekte olan arıları nihayetinde öldürebilen bir parazit olan Nosema'ya karşı kolonilerini korumaları için yeni bir yol sunabilir.",
+      "Makalenin başyazarı ve UCR entomoloji profesörü Boris Baer, 'Arının orta bağırsağında yaşar ve arının bağırsak dokusunu yer,' dedi. 'Arılar yiyeceklerini sindiremediğinde veya besinleri ememediğinde, içeriden dışarıya doğru açlıktan ölebilirler.'",
+      "Nosema ceranae dünya genelinde bal arılarını enfekte ediyor. Enfekte arılar sağlıklı görünse de parazit onların ömrünü belirgin biçimde kısaltabiliyor. Bunun ekonomik sonuçları da ağır olabiliyor. İspanya'da yapılan bir saha araştırmasında, tedavi uygulanmayan enfekte koloniler, tedavi gören kolonilere kıyasla kabaca yarı yarıya daha az bal üretti.",
+      "Ölümcül Parazitlere Karşı Gizli Bir Savunma",
+      "UCR Bütünleştirici Arı Araştırmaları Merkezi'ndeki (CIBER) araştırmacılar, bal arısı sperm sıvısında Nosema'ya karşı korunmaya yardımcı olan üç asit ve bir protein tespit etti. Bu maddelerin üreme sıvısında bulunması önemli bir evrimsel adaptasyonu yansıtıyor olabilir.",
+      "Bal arıları genellikle parazit sporlarını kontamine yiyecek veya sudan alarak enfekte olur. Ancak CIBER'in önceki araştırmaları başka bir bulaşma yolunu daha ortaya çıkarmıştı: Erkek bal arıları çiftleşme sırasında kraliçeyi enfekte edebiliyor.",
+      "Baer, 'Erkekler bu savunma mekanizmasını meni içinde geliştirdi, çünkü kovan için olabilecek en kötü şey kraliçeye bu hastalığı bulaştırmaktır,' dedi.",
+      "Sperm sıvısının Nosema ile savaşabileceğini daha önce ortaya koyan araştırmacılar, bu koruyucu etkilerden sorumlu maddeleri tam olarak belirlemek istedi. Yaptıkları analizde 165 bileşik ortaya çıkarıldı ve bunların arasında antifungal özellikleriyle bilinen üç asit tespit edildi: benzoik asit, sitrik asit ve oksalik asit."
+    ],
+    "category": "bilim",
+    "tags": [
+      "ScienceDaily",
+      "Bilim",
+      "Biyoloji",
+      "Bal Arıları",
+      "UC Riverside"
+    ],
+    "source": {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+      "image": "/img/honeybee-semen-contains-a-secret-weapon-against-a-deadly-par-1s7ibi.webp"
+    },
+    "publishedAt": "2026-12-19T04:11:40.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:ymbv6x",
+    "rawTitle": "Honeybee semen contains a secret weapon against a deadly parasite",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "n_941gge_my2u4m2l",
     "slug": "mistral-den-acik-agirlikli-iki-yeni-model-mistral-5-nano-ve-mistral-5-fl-10b317",
     "title": "Mistral’den açık ağırlıklı iki yeni model: Mistral 5 Nano ve Mistral 5 Flash",
@@ -21365,6 +22782,50 @@
     "lang": "en"
   },
   {
+    "id": "f_15ffs3x_my48nkjj",
+    "slug": "bilim-insanlari-dunya-da-yasami-baslatmis-olabilecek-minik-k-15ffs3",
+    "title": "Bilim İnsanları Dünya'da Yaşamı Başlatmış Olabilecek Minik Kıvılcımların Gizemini Çözdü",
+    "excerpt": "Fizikçiler, çarpışan parçacıklar arasındaki elektrik yükü akışını kontrol eden karbon bazlı moleküler bir kaplama keşfederek uzun süredir devam eden bir bilmeceyi aydınlattı. Bu keşif, Dünya'da yaşamın filizlenmesine ve gezegenlerin oluşumuna katkı sunan ilk kıvılcımların anlaşılmasını sağlıyor.",
+    "body": [
+      "Bilim insanları Dünya'da yaşamı başlatmış olabilecek minik kıvılcımların ardındaki sırrı keşfetti.",
+      "Avusturya Bilim ve Teknoloji Enstitüsü (ISTA).",
+      "Fizikçiler, çevresel karbon bazlı moleküllerden oluşan olağanüstü derecede ince bir kaplamanın, çarpışan parçacıklar arasındaki elektrik yükü akışını kontrol edebildiğini keşfederek uzun süredir devam eden bilimsel bir gizemi çözdü. Bu çığır açıcı gelişme, Dünya'da yaşamı başlatmış ve gezegenlerin oluşumuna katkıda bulunmuş olabilecek minik elektrik kıvılcımlarının açıklanmasına yardımcı olabilir.",
+      "Bilim insanları statik elektriğin ardında yatan ve yaşama ile gezegenlere hayat veren kıvılcımlara ışık tutabilecek gizli mekanizmayı gün yüzüne çıkardı.",
+      "İki mikroskobik parçacık çarpıştığında küçük bir elektrik kıvılcımı üretebilir. Bu tür kıvılcımlar, Dünya'da yaşamın başlaması için gereken enerjinin bir kısmını sağlamış olabilir. Ancak fizikçiler, aynı malzemeden yapılmış iki parçacık temas ettiğinde elektrik yükünün neden sürekli olarak belirli bir yönde hareket ettiğini açıklamakta uzun süredir zorlanıyordu. Şimdi, Avusturya Bilim ve Teknoloji Enstitüsü'ndeki (ISTA) araştırmacılar tarafından Nature dergisinde yayımlanan bir çalışma beklenmedik bir faktörü ortaya koydu: Malzeme yüzeylerinde biriken çevresel karbon bazlı moleküller.",
+      "Minik parçacıklar arasındaki elektrik yükü transferi, Sahra'daki toz fırtınalarından volkanik kül bulutlarına ve yıldızların etrafında dönen madde disklerine kadar olağanüstü genişlikte bir doğal ortam yelpazesinde meydana gelir.",
+      "Bilim insanları 1950'lerden bu yana, volkanik şimşeklerin ilkel molekülleri proteinlerin yapı taşları olan amino asitlere dönüştürmek için gereken enerjiyi sağlamış olabileceğini tahmin ediyordu. Daha yakın bir tarihte araştırmacılar, NASA'nın Perseverance gezgininin Mars'taki toz fırtınaları sırasında şimşek izleri tespit etmiş olabileceğini öne sürdü.",
+      "Bu elektriksel etkileşimlerin yaygın doğasına rağmen, elektriksel olarak yalıtkan katılar arasındaki yük transferinin yönünü yöneten faktörler bugüne kadar yeterince anlaşılamamıştı. Avusturya Bilim ve Teknoloji Enstitüsü'nde (ISTA) yardımcı doçent olan Scott Waitukaitis liderliğindeki bir ekip, bu davranışı çevresel karbon bazlı moleküllerin oluşturduğu son derece ince bir kaplamaya kadar takip etmeyi başardı.",
+      "## Elektriksel Bir Gizemi Çözmek İçin Ses Dalgalarını Kullanmak",
+      "ISTA'nın eski doktora sonrası araştırmacısı ve çalışmanın başyazarı Galien Grosjean, evrendeki en bol katı maddelerden biri olan silis kullanarak bu olguyu araştırmaya başladı. Ancak rutin laboratuvar prosedürleri bile büyük bir engel oluşturuyordu. Cımbız gibi laboratuvar aletleri de dahil olmak üzere başka bir yüzeyle yaşanacak en ufak bir temas, numunenin elektrik yükünü değiştirebiliyor ve ölçümleri bozabiliyordu.",
+      "Bu zorluğun üstesinden gelmek için Grosjean, tek bir parçacığa fiziksel olarak dokunmadan onu havada asılı tutan ve manipüle eden ses dalgaları tabanlı bir sistem geliştirdi. Akustik levitasyon olarak bilinen bu teknik, bir kuvars cam tanesini aynı malzemeden yapılmış bir plakaya tekrar tekrar çarptırmasına ve her çarpışmadan önce ve sonra elektrik yükünü hassas şekilde ölçmesine olanak tanıdı.",
+      "Tekrarlanan deneyler çarpıcı bir model ortaya çıkardı. Bazı numuneler tutarlı bir şekilde pozitif yük kazanırken, diğerleri defalarca negatif yüklü hale geldi."
+    ],
+    "category": "bilim",
+    "tags": [
+      "ScienceDaily",
+      "Bilim",
+      "Fizik",
+      "Yaşamın Kökeni",
+      "Doğa"
+    ],
+    "source": {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "image": "/img/scientists-discover-the-secret-behind-the-tiny-sparks-that-m-1101l2.webp"
+    },
+    "publishedAt": "2026-12-17T05:57:12.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:15ffs3x",
+    "rawTitle": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "n_7m4n9a_my2u4m3j",
     "slug": "brhd-56-yil-buyuk-sergisi-ankara-da-aciliyor-ataturk-un-sanat-anlayisi-b-1b0t9o",
     "title": "BRHD 56. yıl Büyük Sergisi Ankara’da açılıyor: ‘Atatürk’ün sanat anlayışı bizim sorumluluğumuz’",
@@ -21519,6 +22980,50 @@
     "rawTitle": "Bakan Ersoy ilk kez duyurdu: İstanbul'da uluslararası dizi ve film fuarı düzenlenecek",
     "status": "published",
     "lang": "tr"
+  },
+  {
+    "id": "f_hd2wui_my48r419",
+    "slug": "anne-serre-den-ruyasal-cagrisimlarla-dolu-heyecan-verici-bir-hd2wui",
+    "title": "Anne Serre'den Rüyasal Çağrışımlarla Dolu Heyecan Verici Bir Roman: Virtue and Rosalind",
+    "excerpt": "Fransız yazar, olağan kurgu kurallarını bir kenara bırakarak bizi sıra dışı bağlantılar kurmaya davet eden hafif ve eğlenceli mini hikayeler sunuyor. Birçok önemli Fransız edebiyat ödülünün sahibi olan yazar, geçen yıl Uluslararası Booker Ödülü'ne aday gösterilmişti.",
+    "body": [
+      "Düzenbaz… Anne Serre. Fotoğraf: Sophie Davidson",
+      "Anne Serre'den Virtue and Rosalind İncelemesi: Rüyasal Çağrışımlarla Dolu Heyecan Verici Bir Roman",
+      "Fransız yazar, olağan kurgu kuralları yerine bizi sol köşeden bağlantılar kurmaya davet eden hafif ve eğlenceli mini hikayeleri tercih ediyor.",
+      "18 kurgu eserinin yazarı olan ve bunların birçoğu büyük Fransız edebiyat ödüllerini kazanan Anne Serre, “Anlatıcı” olarak bilinen bir adam ile akıl hastası arkadaşı Fanny arasındaki derin ilişkiyi konu alan muhteşem romanı Leopar Derisi Şapka'nın (A Leopard-Skin Hat) geçen yıl Uluslararası Booker Ödülü'ne aday gösterilmesiyle daha geniş bir tanınırlık kazandı.",
+      "Virtue and Rosalind, Serre gibi orta yaşlı ve asla evlenmemeyi ya da çocuk sahibi olmamayı seçmiş Parisli bir yazar olan kahramanın sarmal bir merdivenden aşağı inmesiyle başlar. İniş “bitmek bilmez” gibi hissettirir, ancak dibe ulaştığında hâlâ sokağın manzarası görünmektedir. Bu “yazar + müzisyenler” etkinliğini organize eden adam hakkında hiçbir şey bilmemektedir. Bu bir göz aldanma (trompe-l'œil), uğursuz bir tuzak olabilir mi?",
+      "Endişe kıvılcımı, Meksika'daki bir piramitte, kibar bir yabancının tırmanmasına yardım ettiği ancak dehşet içinde ve yalnız bir şekilde inmek zorunda bıraktığı tehlikeli bir başka merdiveni hatırlatmasına neden olur – ve ardından dengesini bozan üçüncü bir yabancıyı, kendisini dairesine davet eden yakışıklı genç bir adamı hatırlar.",
+      "“Aniden kim olduğunu bilmediğimi, tehlikeli, korkunç, kötü biri olabileceğini ve büyük ihtimalle öyle olduğunu ve en kötüsünden kaçınmak için…” Bu aşamada korkuya hazırlanıyoruz, ancak elde ettiğimiz şey çok daha ilginç: “Onu öldürmem gerekecekti”.",
+      "Ve Serre'nin zevki de burada yatıyor; biraz kafası kırık, bir düzenbaz, muhtemelen tehlikeli. Bölüm adlı sonraki bölümde, bu sarmal yapı sayfada kendini gösteriyor. Anlatıcı artık bir arkadaşına oradaki katiller hakkında bir Flannery O’Connor hikayesi anlatmasını konu alan bir hikaye anlatıyor; ve bu iç içe geçmiş anlatıların içinde, kurgu ve gerçeklik birbirine karışmaya başlar ve nihayet chapter, anlatıcının arkadaşına değil, doğrudan bize, okuyucuya yönelttiği sorularla patlar. Yine doğrudan bize yönelttiği bir uyarıyla bitiriyor: “Hemen sonuca varmayın.”",
+      "Başka bir bölümde, yazar-anlatıcının “her zaman konu dışı cevaplar veren” arkadaşından bahsedilir. Arkadaşı “bir yanıt vermeme durumu değil, beklenmedik bir yanıt” sunar. Anlatıcı bunu “oldukça güzel ve yaratıcı” bulur. Her zaman “gerçek bir alışveriş” gerçekleşmiş gibi hisseder. Şöyle açıklıyor, “İlk başta hiçbir bağlantısı yokmuş gibi görünen, ancak daha yakından incelendiğinde öylesine zengin ve gizemli bir türde bağlantısı olabilecek, açık bir kitaptaki yan yana yerleştirilmiş iki metin gibi” çalışır.",
+      "Ve bu, esasen Serre’in buradaki projesidir: Bu romandaki her bölüm, olağan kurgu, mekan, karakter kurallarına değil; sol köşe çağrışımlarına, rüyalara, mini hikayelere, beklenmedik eşleşmelere dayanan bir deneyim sunar. Bu olasılıklara kendimizi açıp açmamak tamamen bize kalmış.",
+      "Bütün bunlar, Serre’in kendiyle de alay etmesi olmasaydı iddialı bir gösterişe dönüşebilirdi. Bir İlmek (A Noose) adlı bölümde, kıskanç yazar-anlatıcı, kitapları iyi olmayan ancak “benden kaçan bir başarı elde eden” meslektaşını ortadan kaldırmayı hayal eder. Çarpıcı bir ayrıntıyla pelerin giymeyi ve “nispeten dikkat çekmeyen Venedik maskesi” takmayı ve geceleyin arnavut kaldırımlı bir İsviçre kasabasında rakibini takip etmeyi hayal eder. Kıskanç bir şekilde boğma anına geldiğimizde ise, “ruhsal” hissettiren daha tuhaf bir şey deneyimler, benliğin bölünmesi. “Bir bataklık alevi (will-o’-the-wisp) gibi hissettim ve sonsuza dek hissetmeye devam edeceğim.” Bataklık alevi, elbette, ele avuca sığmama özelliğiyle tanımlanır.",
+      "Birkaç bölümde, anlatıcı – ki onun Rosalind olduğunu varsayıyoruz – yazar arkadaşı Virtue ile kalmaktadır. İki kadın cinsellik, annelik, erkekler ve yazarlık hakkında – ve özellikle yazarlığın içerdiği sonsuz düzeltmeler hakkında konuşurlar. Metindeki çakıl taşına benzeyen yapaylıktan kaçınma ihtiyacını tartışırlar ve gözü tırmalayan bir eş anlamlı kelimeye veya parafraza başvuran çaresiz yazara acırlar."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "The Guardian Books",
+      "edebiyat",
+      "kitap",
+      "inceleme",
+      "Fransız Edebiyatı"
+    ],
+    "source": {
+      "name": "The Guardian Books",
+      "url": "https://www.theguardian.com/books/2026/dec/16/virtue-and-rosalind-by-anne-serre-review-thrilling-novel-of-dream-like-associations",
+      "image": "https://i.guim.co.uk/img/media/0eefe6e167f2f26e9dfe0d84da5e85a216d95c8c/56_139_1341_1072/master/1341.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f76d97d9755c7f37a92fb8b5a9363e3e"
+    },
+    "publishedAt": "2026-12-16T07:00:32.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:hd2wui",
+    "rawTitle": "Virtue and Rosalind by Anne Serre review – thrilling novel of dream-like associations",
+    "status": "published",
+    "lang": "en"
   },
   {
     "id": "n_ounyh3_my0mcp99",
@@ -22485,6 +23990,50 @@
     "score": 5.5,
     "dedupeKey": "foreign:1dy3j2d",
     "rawTitle": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_gdsz8p_my48nkji",
+    "slug": "kucuk-bir-varlik-yonetim-sirketi-chatgpt-ve-codex-ile-isleri-gdsz8p",
+    "title": "Küçük Bir Varlık Yönetim Şirketi ChatGPT ve Codex ile İşlerini Nasıl Dönüştürdü?",
+    "excerpt": "Abundance Wealth Counselors, evrak işlerini otomatikleştirmek, özel araçlar geliştirmek ve aksaklıkları büyümeden yakalamak için yapay zekadan faydalanıyor. Şirket, ChatGPT ve Codex gibi teknolojileri iş akışının merkezine yerleştirerek operasyonel verimliliği artırıyor.",
+    "body": [
+      "Küçük Bir Varlık Yönetim Şirketi ChatGPT, Codex ve Yapay Zekayı Nasıl Çalıştırıyor?",
+      "Abundance Wealth Counselors, evrak işlerini otomatikleştirmek, özel araçlar geliştirmek ve sorunları henüz büyümeden yakalamak için yapay zekadan yararlanıyor.",
+      "Bir kişinin muhasebecisi, avukatı ve yatırım danışmanı olabilir ancak yine de kapsamlı bir finansal plandan yoksun kalabilir. Abundance Wealth Counselors, tüm bu tavsiyeleri bir araya getirmeyi ve müşterilerin değerleriyle uyumlu bir şekilde varlıklarını büyütüp korumalarına yönelik bir plan oluşturmalarına yardımcı olmayı hedefliyor.",
+      "Operasyon Direktörü ve Baş Uyum Yetkilisi Ryan Ohlson; bu hizmetin arkasındaki operasyonları, teknolojiyi, insan kaynaklarını ve finans süreçlerini yönetiyor. Küçük bir firmada çalıştığı için sürekli olarak günlük sorunlar ile uzun vadeli planlar arasında mekik dokuyor.",
+      "Ryan, bu iş yükünü yönetebilmek amacıyla şirketin yapay zekayı benimsemesine öncülük etti. Süreç, ChatGPT'deki idari görevlerle başladı ve ekip üyeleri daha fazla kullanım alanı keşfettikçe erişim genişletildi. Bugün ekibi aynı zamanda Codex ile araçlar geliştirirken, Cayde adını verdiği yapay zeka asistanı da her şeyin kontrol altında kalmasına yardımcı oluyor.",
+      "“Asistanımla yakaladığım ortak nokta süreklilik. Ona neyi beklediğimi, hangi konularda dikkatimi dağıtması gerektiğini, neyin taslak olarak kalacağını veya kararıma ihtiyaç duyacağını söyleyebiliyorum. Konuşmalar boyunca bağlamı koruyor ve bu küçük, devam eden taahhütleri yerine getirmeme yardımcı oluyor.”",
+      "—Ryan Ohlson, Abundance Wealth Counselors COO ve CCO'su",
+      "ChatGPT ile Günlük Görevleri Otomatikleştirmek",
+      "Ekibin ilk ChatGPT otomasyonlarından biri, K-1 vergi formlarını içeren PDF'leri ayrı dosyalara bölüp firmanın adlandırma kurallarına göre yeniden isimlendirmek oldu. Ekip ayrıca emeklilik planı yöneticilerinin e-postalarındaki bilgileri saklama kuruluşunun formlarına aktarmak için de ChatGPT'yi kullandı; bu sayede personeli e-postalar ve evraklar arasında sürekli kopyala-yapıştır yapma zahmetinden kurtardı.",
+      "Müşteri iletişimlerinin ve bu iletileri kimlerin aldığının kaydını tutmak, ekibin ChatGPT ile otomatikleştirdiği bir diğer görevdi. Şirket; Mailchimp'ten gönderilen kampanyaları ve alıcı bilgilerini toplayan, kayıtları Excel şablonlarıyla paketleyen ve Box'a kaydeden bir iş akışı geliştirdi. Ryan daha sonra ChatGPT'nin yardımıyla bu yapıyı, her çalıştırmada bir yapay zeka API çağrısına ihtiyaç duymayan bir Python betiğine dönüştürdü.",
+      "Ryan'ın firmadaki sorumlulukları arasında, portföy yöneticileriyle fonların performansı ve yatırımları hakkında röportaj yaptığı piyasa güncelleme videoları hazırlamak da bulunuyor. Her bir röportaja daha iyi hazırlanabilmek için ChatGPT içinde bir dizi beceri seti oluşturdu.",
+      "Ryan işe ChatGPT'ye kiminle röportaj yapacağını, videonun kime hitap ettiğini ve izleyicilerin buradan ne çıkarmasını istediğini anlatarak başlıyor. Yeni konuklar hakkında arka plan bilgisi sunuyor ve siyaset ya da son dönemde ele aldığı konular gibi uzak durmak istediği başlıkları belirtiyor."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "OpenAI News",
+      "Yapay Zeka",
+      "ChatGPT",
+      "Codex",
+      "Finans"
+    ],
+    "source": {
+      "name": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "image": "/img/how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work-191z8s.png"
+    },
+    "publishedAt": "2026-10-02T00:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:gdsz8p",
+    "rawTitle": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
     "status": "published",
     "lang": "en"
   },
