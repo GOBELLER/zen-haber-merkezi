@@ -1,5 +1,1033 @@
 [
   {
+    "id": "n_od46wi_my4pfkp1",
+    "slug": "tibbi-cihazlari-calistiracak-spagetti-seklinde-yutulabilir-batarya-gelis-svkqa1",
+    "title": "Tıbbi cihazları çalıştıracak spagetti şeklinde yutulabilir batarya geliştirildi",
+    "excerpt": "Bilim insanları, vücutta sindirim sistemi boyunca ilerleyerek tıbbi implantlara 24 saat boyunca enerji sağlayabilen 'B-noodle' adında spagetti biçiminde yutulabilir bir batarya üretti.",
+    "body": [
+      "Spagetti şeklinde yenebilir batarya üretildi: Tıbbi cihazları çalıştıracaklar",
+      "Araştırmacılar, tıbbi implantları çalıştırmak için yutulabilen, spagetti şeklinde B-noodle adlı bir batarya geliştirdi. Batarya, hayvan deneylerinde de başarılı sonuçlar verdi.",
+      "Bilim insanları, vücut tarafından güvenle tüketilebilecek, spagetti şeklinde esnek bir batarya geliştirdi. Yutulduktan sonra sindirim sistemindeki tıbbi implantlara tutunarak yaklaşık 24 saat boyunca enerji sağlayan “B-noodle” adlı batarya, hayvan deneylerinde altı farklı cihazı başarıyla çalıştırmayı başardı.",
+      "Vücuda yerleştirilen tıbbi cihazların karşılaştığı en büyük sorunlardan biri, küçük boyut ile uzun pil ömrü arasındaki dengeyi sağlamak. Kalp pili ve çeşitli sağlık sensörleri gibi implantların sürekli çalışması gerekiyor. Bu da cihazların içerisinde uzun süre yetecek bataryalara ihtiyaç duyulmasına neden oluyor. Eğer uzun ömürlü batarya kullanılacaksa da implantın boyutu büyüyor ve vücuda yerleştirmek zorlaşıyor.",
+      "Fudan Üniversitesi araştırmacıları ise bu soruna farklı bir yaklaşım getirdi. İmplantların içerisine yıllarca yetecek enerji depolamak yerine, hastaların düzenli olarak yutabildiği ve gerektiğinde yenisiyle değiştirebildiği küçük bataryalar geliştirdi. Science dergisinde yayımlanan araştırmada tanıtılan sistem, sindirim sisteminden geçerken mevcut bir tıbbi implanta yönelerek enerji aktarabiliyor.",
+      "Spagetti şeklindeki batarya nasıl çalışıyor?",
+      "Yaklaşık 1 x 5 milimetre boyutlarındaki B-noodle batarya, esnek yapısıyla pişmiş makarnayı andırıyor. Tasarımın içerisinde ince iki şerit halinde çinko ve altın bulunuyor. Bu iki metal, ince bir polimer katmanla birbirinden ayrılırken bütün yapı biyolojik olarak parçalanabilen bir jel kaplamayla çevreleniyor.",
+      "Bataryanın dış yüzeyinde bulunan küçük manyetik nanoparçacıklar, yutulan enerji kaynağının sindirim sistemi boyunca ilerlerken hedeflenen implanta yönelmesini sağlıyor. Böylece batarya, mide-bağırsak kanalındaki yolculuğu sırasında uygun konumdaki tıbbi cihaza tutunabiliyor.",
+      "İmplantla bağlantı kurulduğunda enerji aktarımı başlıyor. Batarya, yaklaşık 24 saat boyunca cihaza güç sağlayabiliyor. Enerjisi tükenmeye başladığında ise implanttan ayrılıyor.",
+      "Enerji üretimi, çinko metalinin çinko iyonlarına ve elektronlar dönüşmesine dayanıyor. Pozitif yüklü çinko iyonları çözünerek kana karışırken açığa çıkan elektronlar tıbbi cihaza enerji sağlıyor. Altın yüzeyinde gerçekleşen ayrı bir kimyasal reaksiyon ise elektrik devresinin tamamlanmasını sağlıyor.",
+      "Altı farklı tıbbi cihazı çalıştırmayı başardı",
+      "Araştırmacılar, geliştirdikleri bataryayı sıçanlar ve domuzlar üzerinde test etti. Deneylerde kalp ritmi bozuklukları, reflü ve inflamatuvar bağırsak hastalığı gibi farklı sağlık sorunlarının tedavisinde kullanılan implantlar, yutulabilen bataryalardan enerji aldı.",
+      "Test edilen cihazlar arasında yemek borusunun iç duvarına elektrotları yerleştirilen bir kalp pili ve reflü belirtilerini tespit eden bir pH sensörü de bulunuyor. pH sensörü, asit reflüsüne işaret eden değişimleri algıladığında elektriksel uyarım başlatabiliyor. Bu yöntemde yemek borusu ile mide arasındaki kapakçık hedeflenerek asidin yukarı çıkmasının azaltılması amaçlanıyor.",
+      "Araştırmacılar, hayvanlarda kullanılan implantların boyutlarını küçülterek bataryayla çalışabilecek hale getirdi. Deneylerde cihazlar, hayvanlarda ilgili belirtiler ortaya çıktığında uygun elektriksel uyarımı sağlayabildi.",
+      "Sonuçlara göre batarya, sindirim sistemi içerisindeki veya çevresindeki hedef cihazlara yüzde 96'ya varan doğrulukla ulaşabildi. Ayrıca her bir bataryanın sağlayabildiği enerji miktarı, klinik implantların büyük bölümünün günlük enerji ihtiyacının yaklaşık 18 katına ulaştı.",
+      "Bir ay boyunca her gün yutulması test edildi",
+      "Araştırmanın önemli aşamalarından biri de bataryanın düzenli kullanımda güvenli olup olmadığının incelenmesiydi. Bilim insanları, kablosuz veri aktarım cihazını çalıştırmak amacıyla sıçanlara bir ay boyunca her gün batarya verdi.",
+      "Bu süre içerisinde dokularda gözlemlenebilir bir hasar oluşmadı. Bataryayı oluşturan malzemelerin vücutta biriktiğine dair de herhangi bir bulguya rastlanmadı. Laboratuvar ortamında insan hücreleriyle yapılan ilk testler de bataryanın bileşenlerinin tüketim açısından güvenli olabileceğine işaret etti.",
+      "Bununla birlikte araştırmacılar, mevcut sonuçların uzun vadeli güvenliği kanıtlamak için yeterli olmadığını vurguluyor. Basit bir hesaba göre her gün bir batarya tüketen bir kişi 10 yılda yaklaşık 3 bin 650 batarya yutmuş olacak. Malzemelerin vücutta birikmesi kesin bir sonuç olmasa da uzun süreli maruziyet sonrasında nasıl işlendiğinin ve vücuttan nasıl atıldığının ayrıntılı biçimde incelenmesi gerekiyor.",
+      "Bir diğer önemli konu ise enerji aktarımının kesintisiz olması. Hastanın bataryayı yutmayı unutması veya bataryanın implanta doğru şekilde bağlanamaması, cihazın enerjisiz kalmasına neden olabilir. Özellikle kalp ritmini düzenleyen bir implantta böyle bir kesintinin yaşanmaması gerekiyor. Bu nedenle araştırmacılar, bataryanın bağlantı kuramaması veya günlük dozun atlanması durumunda tıbbi cihazın enerjisiz kalmasını önleyecek güvenlik mekanizmaları üzerinde de çalışmak istiyor."
+    ],
+    "category": "bilim",
+    "tags": [
+      "TIP TEKNOLOJISI",
+      "BATARYA",
+      "BILIM"
+    ],
+    "source": {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/yenebilir-batarya-uretildi-tibbi-cihazlari-calistiracaklar--214686",
+      "image": "/img/spagetti-eklinde-yenebilir-batarya-retildi-t-bbi-cihazlar-al-1sy1q7.jpg"
+    },
+    "publishedAt": "2026-12-26T17:30:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 8.3,
+    "dedupeKey": "svkqa1",
+    "rawTitle": "Spagetti şeklinde yenebilir batarya üretildi: Tıbbi cihazları çalıştıracaklar",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_aqo4i3_my4pfkol",
+    "slug": "uzun-pil-omru-ve-5g-deneyimi-sunan-redmi-17-5g-incelemesi-1c5gps",
+    "title": "Uzun pil ömrü ve 5G deneyimi sunan redmi 17 5G incelemesi",
+    "excerpt": "Giriş segmentinde konumlanan Redmi 17 5G; 120 Hz ekranı, 50 MP ana kamerası, IP64 sertifikası ve dinamik RGB aydınlatma detaylarıyla günlük kullanım odaklı dengeli bir paket vadediyor.",
+    "body": [
+      "Akıllı telefon pazarında uzun pil ömrü, geniş ekran ve erişilebilir fiyat arayan kullanıcıları hedefleyen Redmi 17 5G, özellikle günlük kullanım ihtiyaçlarına odaklanan bir model olarak karşımıza çıkıyor.",
+      ", 120 Hz yenileme hızına sahip büyük ekranı ve 50 megapiksel ana kamerasıyla dikkat çeken telefon, giriş segmentinde dengeli bir donanım paketi sunmayı amaçlıyor. Peki Redmi 17, sunduğu özelliklerle beklentileri ne ölçüde karşılıyor? Telefonun tasarımından ekranına, performansından kamera özelliklerine kadar öne çıkan detaylarına yakından bakalım.",
+      "Telefon, ilk bakışta geniş ekranı ve büyük gövdesiyle dikkat çekiyor. 170,12 x 78,42 x 8,8 mm boyutlarında olan telefon, 232 gram ağırlığa sahip. Bu değerler, cihazın özellikle tek elle kullanım konusunda herkes için aynı rahatlığı sunamayabileceğini gösteriyor. Büyük ekranlı telefonları tercih eden kullanıcılar içinse geniş gövde, içerik tüketimi ve günlük işlemler açısından avantaj sağlayabilir.",
+      "Arka tarafta kamera modülünün çevresinde metal görünümlü detaylara yer veren Xiaomi, tasarımı dinamik RGB aydınlatmayla hareketlendirmiş. Sekiz farklı renk seçeneğine sahip bu aydınlatma, bildirimler ve şarj durumu gibi bilgileri görsel olarak takip etmeye yardımcı oluyor. Belirli oyunlarda aydınlatma efektlerinin kullanılabilmesi de tasarımın eğlenceli tarafını destekliyor.",
+      "Telefonun dayanıklılık tarafında IP64 sertifikası bulunuyor. Bu sertifika, cihazın toza ve su sıçramalarına karşı dayanıklılık sunduğu anlamına geliyor. Ekran tarafında ise Corning Gorilla Glass 7i koruması tercih edilmiş. Dolayısıyla Redmi 17, günlük kullanımda karşılaşılabilecek bazı risklere karşı koruma sunmayı hedefliyor. Bununla birlikte IP64 sertifikasının telefonun suya daldırılabileceği anlamına gelmiyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "REDMI 17 5G",
+      "TELEFON INCELEMESI",
+      "XIAOMI"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/uygun-fiyata-uzun-pil-omru-ve-5g-deneyimi-bir-arada-redmi-17-5g-incelemesi/",
+      "image": "/img/uygun-fiyata-uzun-pil-mr-ve-5g-deneyimi-bir-arada-redmi-17-5-tvtpfl.jpg"
+    },
+    "publishedAt": "2026-12-26T17:10:17.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1c5gpse",
+    "rawTitle": "Uygun fiyata uzun pil ömrü ve 5G deneyimi bir arada; Redmi 17 5G incelemesi",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1yaxmxp_my4pfkp2",
+    "slug": "youtube-music-arayuzunu-guncelledi-tam-ekran-album-kapagi-ve-sabitleme-8ijl5l",
+    "title": "YouTube music arayüzünü güncelledi: tam ekran albüm kapağı ve sabitleme",
+    "excerpt": "YouTube Music, Android ve iOS kullanıcıları için tam ekran albüm kapağı görünümü ve Kitaplık sekmesine içerik sabitleme özelliklerini içeren yeni güncellemesini kullanıma sundu.",
+    "body": [
+      "YouTube Music yeni özellikleriyle arayüzünü iyileştiriyor",
+      "YouTube Music, tam ekran albüm kapağı ve kitaplık sabitleme özelliklerini kullanıma sunuyor. Android ve iOS için yayımlanan güncelleme, müzik dinleme ve içerik yönetimini yeniden şekillendiriyor.",
+      "YouTube Music, Android ve iOS uygulamalarında iki büyük yeniliği devreye alıyor.",
+      "Yeni güncellemeyle Şimdi Oynatılıyor ekranına tam ekran albüm kapağı desteği getirildi. Ayrıca kullanıcılar, Kitaplık sekmesindeki en sevdikleri albüm, podcast ve çalma listelerini listenin en üstüne sabitleyebilecek. İsteyenler albüm kapaklarında tek dokunuşla eski görünüme de dönebilecek.",
+      "Bu güncellemeler, kullanıcıların kişisel müzik deneyimini ve içerik erişimini kolaylaştırıyor.",
+      "YouTube Music, yeni ekran düzenini zorunlu bir arayüz değişikliği olarak sunmak yerine kullanıcıların iki farklı görünüm arasında geçiş yapmasına olanak tanıyor. Tam ekran albüm kapağı görünümünü tercih etmeyen kullanıcılar, tek bir dokunuşla önceki tasarıma dönebiliyor. Uygulama, yapılan seçimi hatırlayarak sonraki müzik dinleme oturumlarında da tercih edilen ekran düzenini koruyor. Bu yaklaşım, görsel açıdan daha kapsamlı bir oynatma ekranı isteyen kullanıcılarla geleneksel arayüzü kullanmayı sürdüren kullanıcıların farklı beklentilerine karşılık veriyor.",
+      "Geçtiğimiz hafta dağıtılmaya başlanan tam ekran albüm kapağı özelliğinin artık daha geniş bir kullanıcı kitlesine ulaştığı belirtiliyor. Bununla birlikte yeni görünümün YouTube Premium ve YouTube Music Premium abonelerine özel olabileceği değerlendiriliyor. Ücretsiz hesaplarda henüz tespit edilmeyen özelliğin, oynatma ekranında bulunan reklam banner'ları nedeniyle ücretli aboneliklerle sınırlandırılmış olabileceği düşünülüyor. Ancak özelliğin abonelik türlerine göre erişilebilirliğine ilişkin kesin bir bilgi bulunmuyor.",
+      "Güncellemenin içerik yönetimine yönelik en önemli değişikliği, Kitaplık sekmesine eklenen sabitleme özelliği olarak öne çıkıyor. Kullanıcılar artık albümleri, sanatçıları, çalma listelerini ve podcast'leri kitaplıklarının üst bölümüne sabitleyebiliyor. İlgili içeriğin üç noktalı seçenek menüsünün alt kısmında bulunan Kitaplığa Sabitle seçeneği, bu işlemin doğrudan gerçekleştirilmesini sağlıyor. Sabitlenen içerikler, kitaplık akışının en üstünde gösterilerek kullanıcıların sık eriştiği müzik ve podcast içeriklerine ulaşmasını kolaylaştırıyor.",
+      "YouTube Music, kitaplık düzenindeki değişikliklere ek olarak arama simgesinin konumunu da güncelliyor. Daha önce üst araç çubuğunda bulunan arama simgesi, yeni düzenle birlikte ızgara ve liste görünümleri arasında geçiş yapılmasını sağlayan düğmenin soluna taşınıyor. Bu değişiklik, kitaplık içerisinde içerik arama ve görüntüleme seçeneklerini aynı bölgede bir araya getiriyor. Küçük ölçekli bir arayüz düzenlemesi olsa da söz konusu değişiklik, uygulamanın gezinme araçlarının yeniden konumlandırılmasına yönelik çalışmaların bir parçasını oluşturuyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "YOUTUBE MUSIC",
+      "GUNCELLEME",
+      "MOBIL UYGULAMA"
+    ],
+    "source": {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/youtube-music-yeni-ozellikleriyle-arayuzunu-iyilestiriyor--214699",
+      "image": "/img/youtube-music-yeni-zellikleriyle-aray-z-n-iyile-tiriyor-1bsvbp.jpg"
+    },
+    "publishedAt": "2026-12-26T17:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 8.3,
+    "dedupeKey": "8ijl5l",
+    "rawTitle": "YouTube Music yeni özellikleriyle arayüzünü iyileştiriyor",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "f_xs6yeg_my4pg4mu",
+    "slug": "harry-potter-yildizi-bel-powley-teyze-petunia-nin-lily-ile-i-xs6yeg",
+    "title": "'Harry Potter' Yıldızı Bel Powley, Teyze Petunia'nın Lily ile İlişkisini, Emma Corrin'in Prenses Diana Peruğunu ve 1. Bölümdeki Küfürlü Sözü Anlatıyor",
+    "excerpt": "SPOİLER UYARISI: Bu haber, şu anda HBO Max'te yayınlanan \"Harry Potter ve Felsefe Taşı\"nın ilk iki bölümünden olay detayları içermektedir. HBO'nun yeni \"Harry Potter\" uyarlamasının merakla beklenen ilk iki bölümü nihayet yayınlandı.",
+    "body": [
+      "'Harry Potter' Yıldızı Bel Powley, Teyze Petunia'nın Lily ile İlişkisini, Emma Corrin'in Prenses Diana Peruğunu ve 1. Bölümdeki Küfürlü Sözü Anlatıyor",
+      "Bu hikaye, şu anda HBO Max'te yayınlanan \"Harry Potter ve Felsefe Taşı\"nın ilk iki bölümünden olay detayları içermektedir.",
+      "HBO'nun yeni \"Harry Potter\" uyarlamasının merakla beklenen ilk iki bölümü nihayet geldi ve hayranlar Dominic McLaughlin'i J.K. Rowling'in büyücü çocuğu olarak, sihirli yeni en yakın arkadaşları Ron (Alastair Stout) ve Hermione (Arabella Stanton) ile birlikte çalışırken izleme fırsatı buldu.",
+      "Kitapların (ve önceki Warner Bros. filmlerinin) hayranlarının hatırlayacağı üzere Harry, dünyadaki en ünlü büyücü olduğunu öğrenmeden önce sadece yetim ve yalnız 11 yaşında bir çocuktur. Yeni uyarlamada Bel Powley ve Daniel Rigby tarafından canlandırılan vasileri Teyze Petunia ve Enişte Vernon tarafından istismara uğrayan çocuğun bu sert muamelesi, kibirli çiftin kendi şımartılmış oğulları Dudley'yi (Amos Kitson) el üstünde tutmasıyla daha da belirginleşiyor.",
+      "Showrunner Francesca Gardiner ve yapımcı yönetmen Mark Mylod'un ilk sezonu \"Harry Potter ve Felsefe Taşı\" başlığını taşıyan yeni seride keşfetmek için biraz zaman ayırdığı dinamik tam da bu. En az yedi sezonluk (belki daha da fazla) potansiyeliyle, J.K. Rowling'in hit kitap serisinin daha sadık bir uyarlaması olarak tasarlanıyor ve yine de orijinal romanlarda açıkça yer almayan sahneler ekleyerek taze bir soluk sunuyor.",
+      "1. ve 2. bölümler HBO'da yayınlanmadan önce Powley, Variety ile Teyze Petunia'yı hayata geçirmek hakkında konuştu; Lily Potter (Petunia'nın kız kardeşi ve Hannah Chinn tarafından canlandırılacak olan Harry'nin annesi) ile olan ilişkisinden Harry'e karşı duygularına ve ayrıca 1. Bölümdeki o şaşırtıcı küfürlü söze kadar her şeyi anlattı!",
+      "Dizide çektiğiniz ilk sahne neydi?",
+      "Danny ve benim oynadığımız '80'ler sahnesiydi. [Vernon] dışarı çıkmış, baykuşları görmüş, Harry'nin adını duymuş ve sonra ikimiz yatak odasındayız ve o da şöyle diyor: \"Yeğeninin adı neydi yine?\" Ve ben de diyorum ki: \"Harry, iğrenç sıradan bir isim.\" Çektiğimiz ilk sahne buydu.",
+      "Aslında, orijinal olarak çektiğimiz sahne şimdi kesildi - çok daha uzundu. Tanrım, ikimiz de o kadar gergindik ki. Herkesin öyle olduğunu düşünüyorum. Hatta Mark'ın [Mylod] şöyle dediğini bile hatırlıyorum: \"Dinle, ben de senin kadar gerginim - Francesca da öyle - çünkü bunun tonunu bununla birlikte buluyoruz.\"",
+      "Dursley'lerin komik olmasını istedikleri, ancak bunun gerçeğe dayanmasını da istedikleri bize hep söylenmişti. Her şey bu dengeyi bulmakla ilgiliydi."
+    ],
+    "category": "yabanci-dizi",
+    "tags": [
+      "Variety TV",
+      "Harry Potter",
+      "HBO",
+      "Dizi"
+    ],
+    "source": {
+      "name": "Variety TV",
+      "url": "https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/",
+      "image": "/img/harry-potter-star-bel-powley-on-aunt-petunia-s-relationship--14mgh5.jpg"
+    },
+    "publishedAt": "2026-12-26T17:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:xs6yeg",
+    "rawTitle": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "n_sr3m3m_my4pfkp8",
+    "slug": "samsung-galaxy-a58-modelinin-6-000-mah-pil-gucuyle-gelecegi-iddia-edildi-exh21s",
+    "title": "Samsung galaxy a58 modelinin 6.000 mAh pil gücüyle geleceği iddia edildi",
+    "excerpt": "Samsung'un orta segmentteki yeni akıllı telefonu Galaxy A58 hakkında sızıntılar başladı. Cihazın 6.000 mAh batarya ve optik sabitlemeli 50 MP kamerayla geleceği öne sürülüyor.",
+    "body": [
+      "Sızıntılara göre telefonda optik sabitlemeli 50 MP Sony IMX906 kamera ve metal çerçeve bulunacak. Galaxy A38 ise 8 GB RAM seçeneği ve plastik çerçeveyle gelebilir.",
+      "Samsung'un popüler A serisini güçlendirmeye devam edeceği ve pil kapasitesini artırarak kullanıcı deneyimini iyileştirmeyi hedeflediği belirtiliyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "SAMSUNG",
+      "GALAXY A58",
+      "TELEFON"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/galaxy-a58-6000-mah-imx906-galaxy-a38-sizinti",
+      "image": "/img/galaxy-a58-6-000-mah-bataryayla-gelebilir-e59rbs.jpg"
+    },
+    "publishedAt": "2026-12-26T16:59:49.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 8.2,
+    "dedupeKey": "exh21s",
+    "rawTitle": "Galaxy A58 6.000 mAh bataryayla gelebilir",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1g7j9g8_my4pfkoj",
+    "slug": "redmi-note-17-aura-edition-modeli-5-ocak-tarihinde-tanitilacak-14fz2f",
+    "title": "Redmi note 17 aura edition Modeli 5 ocak tarihinde tanıtılacak",
+    "excerpt": "Xiaomi, dikkat çeken yeni akıllı telefonu Redmi Note 17 Aura Edition'ı 5 Ocak'ta kullanıcılarla buluşturmaya hazırlanıyor. Yeşil ve kırmızı renk seçeneklerine sahip cihaz, OIS destekli 4K video kaydı yapabilen bir kamerayla geliyor.",
+    "body": [
+      "Xiaomi telefonun tasarımını resmi olarak gösterdi. Yeşil ve kırmızı renkte gelecek model, 4K video kaydı yapabilen OIS destekli bir kamera sunuyor.",
+      "Cihazın 5 Ocak'ta yapılacak resmi lansmanıyla birlikte teknik detaylarının ve fiyat politikasının netleşmesi bekleniyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "XIAOMI",
+      "REDMI NOTE 17",
+      "AKILLI TELEFON"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/redmi-note-17-aura-edition-5-ocak-tanitim",
+      "image": "/img/redmi-note-17-aura-edition-5-ocak-ta-geliyor-1jbweu.jpg"
+    },
+    "publishedAt": "2026-12-26T16:22:26.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 9.3,
+    "dedupeKey": "14fz2f8",
+    "rawTitle": "Redmi Note 17 Aura Edition 5 Ocak'ta geliyor",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_revvdz_my4pfkoc",
+    "slug": "nobel-odullu-geoffrey-hinton-yapay-zekayi-anlamak-giderek-zorlasiyor-1qwvjv",
+    "title": "Nobel ödüllü geoffrey hinton: yapay zekayı anlamak giderek zorlaşıyor",
+    "excerpt": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zeka modellerinin karmaşık işlemleri yaparken izledikleri adımları açıkça ortaya koymamasının karar süreçlerini anlamayı zorlaştırdığını belirtti. Uzmanlar, yapay zekanın insani dillerden uzaklaşarak sayısal bir makine diline evrilebileceği konusunda uyarıyor.",
+    "body": [
+      "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zeka modellerinin karmaşık işlemleri gerçekleştirirken izledikleri adımları açıkça ortaya koymamasının, bu sistemlerin nasıl karar verdiğini anlamayı zorlaştırdığını belirtti.",
+      "CBC News Kanada'ya açıklamalarda bulunan Hinton, yapay zeka sistemlerinde insan beynindeki sinir hücreleri arasındaki bağlantıları taklit eden yapay sinir ağlarının kullanıldığını anlattı. Hinton, yapay zeka modellerinin sinir ağlarındaki bağlantıları değiştirerek öğrendiğini ancak bu süreçte edindikleri bilgiyi nasıl işlediklerinin tam olarak anlaşılamadığını söyledi.",
+      "Yeni nesil modellerin karmaşık problemleri çözerken izledikleri adımları artık tek tek açıklamaya ihtiyaç duymadığını vurgulayan Hinton, bu nedenle yapay zekanın nasıl akıl yürüttüğünü anlamanın giderek zorlaştığına dikkati çekti.",
+      "Massachusetts Teknoloji Enstitüsünden (MIT) Jacob Andreas da yapay zeka sistemlerinin akıl yürütme süreçlerinde sayısal verilerin yanı sıra İngilizce ve Çince gibi dilleri kullandığını belirtti. Andreas, yapay zeka modellerinin daha hızlı sonuç alabilmek için akıl yürütme süreçlerini kısalttığını ve zamanla insanların anlayabileceği ifadeler yerine 'neuralese' olarak adlandırılan sayısal bir makine diline daha fazla başvurabileceği uyarısında bulundu."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "GEOFFREY HINTON",
+      "YAPAY ZEKA",
+      "BILIM",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamanin-giderek-zorlastigini-soyledi/4171972",
+      "image": "/img/nobel-d-ll-bilim-insan-geoffrey-hinton-yapay-zekay-anlaman-n-f6j8am.jpg"
+    },
+    "publishedAt": "2026-12-26T16:09:42.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "1qwvjv7",
+    "rawTitle": "Nobel ödüllü bilim insanı Geoffrey Hinton, yapay zekayı anlamanın giderek zorlaştığını söyledi",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_vse5w9_my4pfkp8",
+    "slug": "eski-cihazlari-yedeklemek-icin-gecici-icloud-alani-nasil-kullanilir-bnqi7w",
+    "title": "Eski cihazları yedeklemek için geçici iCloud alanı nasıl kullanılır?",
+    "excerpt": "Mevcut iCloud depolama alanınız yeni bir telefona geçiş yaparken yetersiz kalıyorsa ek ücret ödemeden geçici iCloud yedekleme alanından faydalanabilirsiniz.",
+    "body": [
+      "iCloud alanınız eski telefonu yedeklemeye yetmiyorsa ek paket almadan tam yedek alabilirsiniz. Yedeği yeni iPhone'a yüklemek için 21 gününüz var.",
+      "Bu özellik sayesinde kullanıcılar verilerini kaybetmeden sorunsuz bir şekilde yeni nesil cihazlarına geçiş yapabiliyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "ICLOUD",
+      "APPLE",
+      "TEKNOLOJI IPUCU"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/gecici-icloud-alani-nasil-alinir-yeni-iphone",
+      "image": "/img/ge-ici-icloud-alan-nas-l-al-n-r-1g3c9j.jpg"
+    },
+    "publishedAt": "2026-12-26T16:04:25.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 8.2,
+    "dedupeKey": "bnqi7w",
+    "rawTitle": "Geçici iCloud alanı nasıl alınır?",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1kp4su8_my4pfkp3",
+    "slug": "radyoaktif-zehirlenme-tedavisinde-agizdan-alinabilen-yeni-ilac-ilk-testi-1wwym9",
+    "title": "Radyoaktif zehirlenme tedavisinde ağızdan alınabilen yeni ilaç ilk testi geçti",
+    "excerpt": "Plütonyum ve uranyum gibi radyoaktif metalleri vücuttan hızla uzaklaştırmayı amaçlayan ağız yoluyla alınabilen HOPO 14-1 adlı deneysel ilaç, ilk insan denemesini başarıyla tamamladı.",
+    "body": [
+      "Radyoaktif zehirlenme tedavisinde yeni bir dönemin kapısı açıldı",
+      "Radyoaktif metal zehirlenmesine karşı geliştirilen deneysel ilaç, ilk insan denemesini tamamladı. Ağızdan alınabilen ilaç, mevcut tedavilere alternatif oluşturabilir.",
+      "Radyoaktif zehirlenmeye karşı geliştirilen deneysel bir ilaç, ilk insan denemesini başarıyla tamamladı.",
+      "Ağız yoluyla alınan HOPO 14-1, plütonyum ve uranyum gibi maddeleri vücuttan hızla uzaklaştırmayı hedefliyor. Kırk iki gönüllüyle yapılan testlerde ciddi bir yan etkiye rastlanmazken, ilacın mevcut tedavilere kıyasla çok daha pratik bir alternatif sunabileceği vurgulanıyor.",
+      "Çalışmalar, nükleer acil durumlara müdahale kapasitesini artırmayı hedefliyor.",
+      "Michigan Üniversitesi ve kâr amacı gütmeyen araştırma enstitüsü SRI International bünyesindeki bilim insanları, radyoaktif metal zehirlenmesine karşı geliştirilen HOPO 14-1 adlı deneysel ilacın ilk insan denemesini tamamladı. Araştırma kapsamında 42 sağlıklı gönüllüye farklı miktarlarda tek doz ilaç verildi. Denemelerde bazı sindirim sistemi kaynaklı yan etkiler gözlemlenirken hiçbir katılımcıda ciddi yan etki tespit edilmedi. Ağız yoluyla alınabilen ilacın, radyoaktif maddelerin vücuttan uzaklaştırılmasında kullanılan mevcut tedavilere alternatif oluşturabileceği değerlendiriliyor.",
+      "HOPO 14-1 radyoaktif metalleri şelasyon yöntemiyle uzaklaştırmayı hedefliyor",
+      "Radyoaktif maddelerin insan vücuduna girmesi, uzun vadeli sağlık sorunlarına ve çeşitli kanser türlerine yol açabiliyor. Eylül 1987'de Brezilya'nın Goiânia kentinde terk edilmiş bir radyoterapi cihazının sökülmesi sonucunda 100 binden fazla kişi radyoaktif kontaminasyon açısından taranmıştı. Tıp dergisi JAMA'da yayımlanan bir başyazıya göre radyoaktif sezyumdan etkilenen yaklaşık 250 kişinin 100'ü, söz konusu maddeyi farkında olmadan yutmuş veya solumuştu. Bu olay, geniş çaplı radyoaktif kontaminasyon vakalarında kolay uygulanabilir tedavi yöntemlerinin önemini ortaya koyan tarihsel örneklerden biri olarak değerlendiriliyor.",
+      "HOPO 14-1 ise Goiânia'daki kazaya neden olan radyoaktif sezyumdan farklı olarak aktinitler adı verilen element grubunu hedefliyor. Uranyum, plütonyum ve küriyum gibi elementleri kapsayan bu grup, vücuda girdiğinde ciddi sağlık riskleri oluşturabiliyor. Özellikle plütonyum tarafından yayılan ve iki proton ile iki nötrondan oluşan alfa parçacıkları, solunum yoluyla vücuda alınmaları durumunda canlı hücrelere zarar verebiliyor. Vücuda giren plütonyumun önemli bir bölümünün 50 yıl sonra bile dokularda kalabilmesi, uzun süreli radyasyon maruziyeti riskini artırıyor.",
+      "Bu riskin boyutları geçmişte gerçekleştirilen epidemiyolojik araştırmalarda da görülüyor. 2008 yılında yayımlanan bir çalışmada, Rusya'daki Mayak nükleer tesisinde 1948 ile 1972 yılları arasında görev yapan yaklaşık 18 bin çalışanın sağlık verileri incelendi. Araştırmacılar, akciğer, karaciğer ve kemik kanserlerinden kaynaklanan 786 ölümün yaklaşık yüzde 30'unu plütonyum maruziyetiyle ilişkilendirdi. Radyoaktif elementlerin vücuttan uzaklaştırılmasına yönelik tedaviler, bu tür uzun vadeli sağlık risklerinin azaltılması açısından önem taşıyor.",
+      "hayvan deneylerinde incelenen HOPO 14-1, şelasyon adı verilen biyokimyasal bir mekanizmaya dayanıyor. Bu yöntemde belirli moleküller metal iyonlarına bağlanarak söz konusu elementlerin vücuttan atılmasını kolaylaştırıyor. İlacın geliştirilmesinde bakterilerin çevrelerindeki demir kaynaklarına erişmek için kullandıkları doğal moleküler mekanizmalardan yararlanıldı. Araştırmacılar, benzer bir mekanizmanın radyoaktif metallerin insan dokularında birikmesini sınırlandırmak amacıyla kullanılabileceğini değerlendiriyor.",
+      "İlk insan denemesinde araştırmacılar, 42 sağlıklı gönüllüyü altışar kişiden oluşan yedi gruba ayırarak 100 ila 7.500 miligram arasında değişen tek doz HOPO 14-1 uyguladı. Katılımcıların yaklaşık üçte birinde ishal, yüzde 14'ünde ise kusma gözlemlendi. Sindirim sistemi kaynaklı yan etkilerin yüksek dozlarda daha belirgin olduğu kaydedilirken iki haftalık takip süresince ciddi bir yan etki bildirilmedi. İlacın kandaki konsantrasyonunun genellikle iki saat içerisinde en yüksek seviyeye ulaştığı ve büyük bölümünün dışkı yoluyla vücuttan atıldığı belirlendi.",
+      "Araştırmanın sağlıklı gönüllüler üzerinde gerçekleştirilmesi nedeniyle ilacın radyoaktif metalleri insan vücudundan uzaklaştırmadaki etkinliği henüz doğrulanmış değil. Araştırmacılar, etkili olabilecek doz aralıklarını belirlemek için hayvan deneylerinden elde edilen verilerden yararlanırken tekrarlanan dozların güvenlilik profilini inceleyecek yeni klinik çalışmalar planlıyor. HOPO 14-1'in etkinliğinin ve güvenliliğinin ileri aşamalardaki araştırmalarla desteklenmesi, nükleer kazalara yönelik tıbbi müdahale protokollerinin yeniden şekillenmesini sağlayabilir. Ağızdan uygulanabilen tedavilerin geliştirilmesi, radyolojik acil durumlara hazırlık süreçlerinde sağlık hizmetlerinin daha geniş kitlelere ulaştırılmasına katkıda bulunabilir."
+    ],
+    "category": "bilim",
+    "tags": [
+      "SAGLIK",
+      "RADYASYON TEDAVISI",
+      "BILIM"
+    ],
+    "source": {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/radyoaktif-zehirlenme-tedavisinde-yeni-bir-donemin-kapisi-acildi--214696",
+      "image": "/img/radyoaktif-zehirlenme-tedavisinde-yeni-bir-d-nemin-kap-s-a-l-1h68ew.jpg"
+    },
+    "publishedAt": "2026-12-26T16:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 8.3,
+    "dedupeKey": "1wwym97",
+    "rawTitle": "Radyoaktif zehirlenme tedavisinde yeni bir dönemin kapısı açıldı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "f_1cke5ek_my4pg4mu",
+    "slug": "the-other-bennet-sister-yilbasi-kostumleri-bridgerton-ile-gu-1cke5e",
+    "title": "\"The Other Bennet Sister\" yılbaşı kostümleri Bridgerton ile gurur ve önyargıyı buluşturuyor",
+    "excerpt": "Kostüm Tasarımcısı Siân Jenkins, IndieWire'a Mary'nin Bayan Hayward olmasını ve 2026'nın Jane Austen rönesansını anlatıyor.",
+    "body": [
+      "Evlilik hayatı — eğer bunu \"Up\" filminin ilk on dakikasından başka bir yerden öğrenmiyorsak — tamamen güllük gülistanlık değildir. Ancak yanlış anlaşılmaların ve iletişim kopukluklarının (ve kayıp bir Caroline Bingley'nin) çalkantılı suları, Noel Günü'nde yayınlanmaya başlayan üç bölümlük \"The Other Bennet Sister\" özel yılbaşı özel bölümü \"The Other Bennet Sister: Becoming Mrs. Hayward\"ın eğlencesinin bir parçasıdır. Kostüm tasarımcısı Siân Jenkins, Mary Bennet'in (Ella Bruccoleri) Londra'da kendi için yarattığı dünyaya geri dönmekten ve Mary yeni bir hayat aşamasına girdiğinde onu çeken çelişkili dalgaları göstermeye yardımcı olmak için kostümleri kullanmaktan sonsuz mutluluk duydu.",
+      "HBO'nun 'Harry Potter' Dizisi Eleştirmenleri İkiye Böldü: J.K. Rowling'in Trans Karşıtı Görüşleriyle Boğuşan İncelemecilere Göre Dizi Ya 'Büyüleyici' Ya Da Bir 'Para Tuzağı'",
+      "'Harry Potter' İncelemesi: HBO'nun Hantal Uyarlaması, Bu Eskimiş Serinin Hak Ettiği İçerik Makyajıdır",
+      "Jenkins, IndieWire'a yaptığı açıklamada, \"Mary'nin hayatının büyük bir kısmı gardırop seçimleridir ve bu onun hikayesinin çok büyük bir parçasıdır\" dedi. Sarah Quintrell'in Janice Hadlow'un aynı adlı romanından uyarladığı hit BritBox dizisinin ilk sezonu, Mary'nin mutluluğunu bulmaya çalışmasına odaklanırken, bu üçlü bölüm Mary'nin ev sorumluluklarını, 'iyi eş' imajını ve çocukların bir sonraki adım olup olmadığını araştırıyor. Bu karmaşıklıklar Jenkins'in kostüm seçimlerine de yansıyor.",
+      "Jenkins'in tasarımı, Mary'nin iç durumunu takip etmemize yardımcı olan akılda kalıcı renk paleti referanslarına geri dönüyor. Örneğin kısa düğün sekansında Mary, çiçeklerle süslenmiş parlak sarı bir elbiseyle evleniyor. Jenkins pembe ve sarı arasında gidip geldi ancak ikincisinde karar kıldı. Jenkins, \"Bayan Hill ona nergis zambağı diyordu, bu yüzden Bayan Hill'i düğünde bulundurmanın bir yoluydı\" dedi. Hayward'ın (Donal Finn) mor damat yeleği de anlam taşıyor. Jenkins, \"Mary kumaşı seçer ve [yeleği] yaptırırdı. [İlk sezonda] bahsettiği duvar kağıdının Tyrian moru gibi\" diyor.",
+      "'The Other Bennet Sister' / BritBox",
+      "Mary'nin bahar renkleri ve açık yakalı elbiseleri, evlilik mutluluğundaki neşesine işaret ediyor. Ancak bir yıl sonra Mary'nin evsel zorlukları onun sunumunu değiştiriyor. Jenkins, \"Geri adım atmadığı ve daha içe dönük hissetmediği sürece onu asla koyu renklerde görmüyoruz\" dedi. Mary'nin Miss Bennet'ten Mrs. Hayward'a dönüşürken bir akşam yemeği partisine ev sahipliği yapmak için koyu lacivert, yüksek yakalı bir elbise giymesi bunu aklımızda tutmaya değer.",
+      "Jenkins, \"Topluma uyum sağlaması gerektiğini hissediyor; saygılı eş olarak görülmek istiyor ama tam olarak nasıl yapacağını bilmiyor\" dedi. \"Lacivert elbiseyi giymeyi seçtiğini görüyoruz; [onun] ağır kumaşı onu kapana kısılmış hissettiriyor. Ayrıca Bayan Proctor ile birlikte olduğu için yüksek yakası var, bu yüzden bir eş olarak giyinmek için örtmesi gerektiğini düşünüyor.\"",
+      "Noel özel bölümünde Jenkins ayrıca bazı elbiseleri yeniden kullanmak için Mary'nin gardırobunu yeniden ziyaret etti. Hayranların ilk sezondan en çok sevdiği görünümlerden biri, Hayward'ın göz yaşartan evlilik teklifi sırasında giyilen, uzun mavi kareli elbisesinin üzerindeki pembe akşam Spencer'ıydı. Jenkins, \"Bu kostümleri giydiklerini gördüğümüzde ilk sezonda hissettiğimiz şeyin bir aynası olmasını istedim\" dedi. \"Aynı mavi elbise ve ardından üzerine pembe ipek benzeri bir akşam Spencer'ı yeniden yaptık.\" Daha ağır kumaşı ipekle, sert kolları fırfırlarla ve merkez dışı düğmeleri açık bir yaka ile değiştiren uyarlanmış pembe akşam Spencer, hayranlara ikonik bir selam niteliğinde.",
+      "'The Other Bennet Sister' / BritBox",
+      "Kimlik sarsıntısı yaşayan tek kişi Mary değil; sivrilen karakter Caroline Bingley (Tanya Reynolds) geri döndü ve hamile. Regresyon döneminin korse yerine balenlerin geçtiği, bir karnı şekillendirmenin en kolay dönemlerinden biri olduğunu belirten Jenkins için hamile giyim tarzı yaratmak tatmin edici bir görevdi. Jenkins, \"Onu ilk olarak mor renkte, hamile olduğunu saklamaya çalışırken görüyoruz\" dedi. \"Kabanı arkadan bakıldığında hamile olduğunu hiç anlamayacak şekilde kestim. Döndüğünde bu devasa karnı görüyorsunuz. Tasarlamak eğlenceliydi ve harikaydı çünkü Tanya da bundan keyif aldı.\"",
+      "Geri dönen bir diğer figür de Mary'nin Hayward için reddettiği talipli William Ryder (Laurie Davidson). Jenkins, Mary'nin aşkının nereye düşeceğini ortaya çıkarmamak için Ryder ve Hayward'ı ilk sezonda benzer tuttu. Ancak Jenkins, Ryder'ın burada \"İtalya'da olduğunu ve kumaşlarının daha gösterişli olduğunu\" belirtiyor. Hayward da bir kostüm parıltısı yaşadı. Jenkins, \"Onu tonda biraz daha zengin yaptık ve daha profesyonel; bu sefer Hayward'ı lacivertleriyle görmek istedik\" dedi."
+    ],
+    "category": "sinema",
+    "tags": [
+      "IndieWire",
+      "Sinema",
+      "Dizi",
+      "Kostüm"
+    ],
+    "source": {
+      "name": "IndieWire",
+      "url": "https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/",
+      "image": "/img/the-other-bennet-sister-christmas-costumes-marry-bridgerton--bqu9a0.jpg"
+    },
+    "publishedAt": "2026-12-26T16:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1cke5ek",
+    "rawTitle": "‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "n_1n67i4o_my4pfkoo",
+    "slug": "kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerin-10wo47",
+    "title": "Kuzey koreli hackerlar siber saldırılarda amerikan yapay zeka modellerini kullandı",
+    "excerpt": "Wall Street Journal'ın haberine göre Kuzey Koreli siber saldırganlar, Google, Anthropic, OpenAI ve xAI modellerini hedef belirleme ve zararlı yazılım geliştirmede kullandı. Binance çalışanları da bu saldırılardan etkilendi.",
+    "body": [
+      "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı",
+      "Kuzey Koreli hackerların, düzenledikleri siber saldırılarda ABD merkezli şirketlerin yapay zeka modellerinden yararlandığı iddia edildi.",
+      "Wall Street Journal gazetesinin araştırmasına göre, bin dört yüzden fazla kişinin etkilendiği düşünülen siber saldırılarda Google'ın Gemini, Anthropic'in Claude, OpenAI'ın ChatGPT ve xAI'ın Grok yapay zeka modelleri kullanıldı.",
+      "Kuzey Koreli hackerlar, hedef belirleme, zararlı yazılım geliştirme ve ele geçirdikleri verileri inceleme dahil söz konusu siber saldırıların neredeyse her aşamasında yapay zekadan yararlandı.",
+      "Kripto para çalmak amacıyla düzenledikleri siber saldırılar kapsamında hackerlar, kripto para borsası Binance'in en az beş çalışanının bilgisayarına sızarken gizli kurumsal belgeleri, kişisel yazışmaları, finansal kayıtları ve şifreleri de ele geçirdi.",
+      "ABD Federal Soruşturma Bürosunun (FBI) \"FaceStealer\" adını verdiği yöntemde Kuzey Koreli hackerlar, ele geçirdikleri sosyal medya hesaplarından mağdurların çevresindeki kişilere ulaşıyor ve onları sahte görüntülü görüşmelere yönlendiriyor.",
+      "Görüşmeler sırasında teknik sorunları giderme bahanesiyle mağdurların cihazlarına zararlı yazılım yüklenmesini sağlayan hackerlar, bu kişilerin gizlice kaydedilen görüntülerini de yeni hedeflerini aldatmak için kullanıyor."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "KUZEY KORE",
+      "SIBER GUVENLIK",
+      "YAPAY ZEKA",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/wsj-kuzey-koreli-hackerlar-siber-saldirilarda-amerikan-yapay-zeka-modellerini-kullandi/4171950",
+      "image": "/img/wsj-kuzey-koreli-hackerlar-siber-sald-r-larda-amerikan-yapay-430m6f.jpg"
+    },
+    "publishedAt": "2026-12-26T15:20:31.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "10wo47g",
+    "rawTitle": "WSJ: Kuzey Koreli hackerlar siber saldırılarda Amerikan yapay zeka modellerini kullandı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1ntelh1_my4pfkp4",
+    "slug": "anker-soundcore-aeroclip-2-incelemesi-konforlu-ve-klipsli-tasarim-1ew80j",
+    "title": "Anker soundcore aeroclip 2 incelemesi: konforlu ve klipsli tasarım",
+    "excerpt": "Kulak kanalına girmeyen klipsli yapısıyla dikkat çeken Anker Soundcore AeroClip 2, yapay zeka destekli mikrofonu, Hi-Res ses kalitesi ve 32 saate varan pil ömrüyle inceleme konuğumuz oldu.",
+    "body": [
+      "Kulağımdan çıkarmıyorum, gerçekten iyi mi? ''Anker Soundcore Aeroclip 2 / Türkiye'de ilk inceleme''",
+      "Gerçekten satın almaya değer mi? Klipsli tasarımı sayesinde neredeyse 7/24 kulağımdaki bu kablosuz kulaklığın ses kalitesini, mikrofon performansını ve günlük kullanım deneyimimi sizlerle paylaştık.",
+      "Gerçekten satın almaya değer mi? Kulak kanalına girmeyen klipsli tasarımı sayesinde neredeyse 7/24 kulağımdaki bu kablosuz kulaklığın ses kalitesini, mikrofon performansını ve günlük kullanım deneyimimi sizlerle paylaştık.",
+      "Guinness Dünya Rekoru'nu elinde bulunduran görüşme kalitesi, Anker Thus yapay zekâ çipi, LDAC, Hi-Res Audio, IP57 dayanıklılık ve şarj kutusuyla 32 saate varan pil ömrüyle dikkat çeken Soundcore AeroClip 2, klasik kulak içi kulaklıklara iyi bir alternatif olabilir mi?",
+      "Özellikle kulak içi kulaklıklardan rahatsız oluyorsanız, telefon görüşmelerinde başarılı ve uzun süre kullanabileceğiniz konforlu bir TWS kulaklık arıyorsanız detaylar videomuzda."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "ANKER",
+      "KULAKLIK INCELEMESI",
+      "TEKNOLOJI"
+    ],
+    "source": {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/kulagimdan-cikarmadigim-tws-anker-soundcore-aeroclip-2--214659",
+      "image": "/img/kula-mdan-karm-yorum-ger-ekten-iyi-mi-anker-soundcore-aerocl-maqtib.jpg"
+    },
+    "publishedAt": "2026-12-26T15:00:43.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 8.3,
+    "dedupeKey": "1ew80je",
+    "rawTitle": "Kulağımdan çıkarmıyorum, gerçekten iyi mi? ''Anker Soundcore Aeroclip 2 / Türkiye'de ilk inceleme''",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_nm7fud_my4pfkok",
+    "slug": "beklenen-kingdom-hearts-4-oyununun-gelistirme-sureci-tamamlanmak-uzere-1x9ha7",
+    "title": "Beklenen kingdom hearts 4 oyununun geliştirme süreci tamamlanmak üzere",
+    "excerpt": "Square Enix cephesinden Kingdom Hearts 4 için sevindirici haber geldi. Yardımcı yönetmen Tai Yasue, oyunun çıkış takvimi için 'gold master' aşamasına yaklaşıldığını duyurdu.",
+    "body": [
+      "Yardımcı yönetmen Tai Yasue, 2027 için 'gold master' kelimesini seçti. Oyun yılın sonunda PS5, Xbox, Switch 2 ve PC için çıkacak.",
+      "Serinin hayranları tarafından uzun süredir beklenen yapımın, yeni nesil platformların grafik ve performans güçlerini sonuna kadar kullanması öngörülüyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "KINGDOM HEARTS 4",
+      "OYUN",
+      "PLAYSTATION"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/kingdom-hearts-4-gelistirme-bitiyor-2027",
+      "image": "/img/kingdom-hearts-4-n-geli-tirmesi-bitmek-zere-1fhju9.jpg"
+    },
+    "publishedAt": "2026-12-26T14:49:14.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 9.3,
+    "dedupeKey": "1x9ha7v",
+    "rawTitle": "Kingdom Hearts 4'ün geliştirmesi bitmek üzere",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_rqlu1d_my4pfkoq",
+    "slug": "cin-in-ay-in-guney-kutbunu-arastiracak-cang-i-7-misyonu-2027-yilinda-bas-1obi4j",
+    "title": "Çin'in ay'ın güney kutbunu araştıracak çang'ı 7 misyonu 2027 yılında başlıyor",
+    "excerpt": "Çin Ulusal Uzay İdaresi, Ay'ın güney kutbunu inceleyecek Çang'ı 7 keşif aracını 2027'de fırlatacağını açıkladı. Yeni insanlı mekik 'Mıngcou' ve iniş aracı 'Lanyüe' için de testler yapılacak.",
+    "body": [
+      "Çin, Ay'ın güney kutbunu inceleyecek Çang'ı 7 keşif aracını 2027'de uzaya gönderecek",
+      "Çin, Ay'ın güney kutbunda çevre ve kaynak incelemeleri yapacak Çang'ı 7 keşif aracını, 2027 yılında uzaya göndermeyi planlıyor.",
+      "Çin Ulusal Uzay İdaresinden (CNSA) yapılan açıklamaya göre, Çang'ı 7 ile diğer Ay görevlerinde kullanılacak yeni personel taşıyıcı mekik ile iniş aracının testleri gelecek yıl içinde gerçekleştirilecek.",
+      "Ay'ın güney kutbunda su kristalleri başta olmak üzere gelecek görevlerde kullanılabilecek kritik kaynakları araştırmayı amaçlayan Çang'ı 7 keşif aracının bu yılın ikinci yarısında planlanan fırlatışı, \"bu yılın zaman penceresi içinde uygun koşulların oluşmadığı\" gerekçesiyle ertelenmişti.",
+      "Çang'ı 7 görevinde, Ay yüzeyinde yüksek hassasiyette yumuşak iniş, bacaklı hareketler, sıçrama ve daimi gölge altındaki kraterlerin incelenmesi gibi kilit teknolojilerde önemli atılımlar gerçekleştirilmesi hedefleniyor.",
+      "\"Mıngcou\" mekiği ve \"Lanyüe\" iniş aracı test edilecek",
+      "Öte yandan Ay görevlerinde kullanılması planlanan yeni personel taşıyıcı \"Mıngcou\" mekiği ile \"Lanyüe\" iniş aracının testleri de 2027'de gerçekleştirilecek.",
+      "Adı Çincede \"düş gemisi\" anlamına gelen Mıngcou, Çin'in uzay programının yeni personel taşıyıcı mekiği olarak taykonotların Ay'a ve diğer uzay görevlerine nakledilmesinde kullanılacak.",
+      "9 metre uzunluğunda, 4,5 metre genişliğinde ve 22 ton ağırlığında olması öngörülen personel mekiği, üç taykonotu taşıyabilecek kapasitede olacak.",
+      "İki model olarak tasarlanacak olan Mıngcou'nun, Çin'in kendi uzay istasyonuna personel taşıdığı Şıncou (kutsal gemi) mekiklerinin yerini alması planlanıyor.",
+      "Adı Çincede \"Ay'ı kucaklamak\" anlamına gelen iniş aracı Lanyüe'nin ise biri Ay modülü, diğeri ateşleme modülü olmak üzere iki parçadan oluşması tasarlanıyor.",
+      "Yaklaşık 26 ton ağırlığında olacağı öngörülen iniş aracının, tek seferde iki taykonot ve 200 kilograma kadar ağırlıktaki keşif araçlarını Ay yüzeyine indirmesi hedefleniyor.",
+      "Çin'in Ay keşif görevleri ve üs kurma planı",
+      "Çin, 2030 yılına dek Ay'a insanlı sefer düzenleyerek ayak basmayı hedefliyor. CMSA, Ay'da 2050'ye kadar tümüyle işlevsel bir araştırma üssü kurmaya yönelik üç aşamalı planını açıklamıştı.",
+      "\"Uluslararası Ay Araştırma Üssü\" (ILRS) adı verilen proje kapsamında istasyonun temel halinin oluşturulması için ilk aşamada 2028'e kadar 3 keşif görevi planlanıyor.",
+      "Bu kapsamda 2024'te Ay'ın Dünya'dan görünmeyen yüzünden kaya ve toprak örnekleri toplamak üzere \"Çang'ı 6\" görevi gerçekleştirildi. Ay'ın güney kutbunda keşif yapacak \"Çang'ı 7\" görevinin ardından ise 2027'de doğal kaynak kapasitesini ve kullanılabilirliğini doğrulamak ve Ay yüzeyindeki uzay üssü inşası için testler yapmak üzere \"Çang'ı 8\" görevi düşünülüyor.",
+      "İkinci aşamada, Ay'da araştırma üssünün inşası için 2030-2040 döneminde 5 insanlı sefer yapılması hedefleniyor.",
+      "2040-2050 dönemini kapsayan üçüncü aşamada ise ILRS'yi uygulama odaklı bir üsse dönüştürmek üzere daha ileri altyapı çalışmaları yürütülmesi amaçlanıyor.",
+      "İstasyonun, 2050'de Mars, Venüs ve ötesindeki uzay görevlerini destekleyecek çok işlevli bir araştırma üssü haline getirilmesi hedefleniyor."
+    ],
+    "category": "bilim",
+    "tags": [
+      "UZAY",
+      "CIN",
+      "AY ARASTIRMASI"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/cin-ayin-guney-kutbunu-inceleyecek-cangi-7-kesif-aracini-2027de-uzaya-gonderecek/4171904",
+      "image": "/img/in-ay-n-g-ney-kutbunu-inceleyecek-ang-7-ke-if-arac-n-2027-de-1rbsji.jpg"
+    },
+    "publishedAt": "2026-12-26T14:49:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1obi4jq",
+    "rawTitle": "Çin, Ay'ın güney kutbunu inceleyecek Çang'ı 7 keşif aracını 2027'de uzaya gönderecek",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1v6sc2e_my4pfkow",
+    "slug": "toyota-nin-efsanevi-yumurta-tasarimli-minivani-previa-elektrikli-olarak--jsaziz",
+    "title": "Toyota'nın efsanevi yumurta tasarımlı minivanı previa elektrikli olarak dönüyor",
+    "excerpt": "1990'lı yılların ikonik minivanı Toyota Previa, tamamen elektrikli ve hibrit motor seçenekleriyle yeniden yollara çıkmaya hazırlanıyor. Modelin konseptinin 2027'de tanıtılması bekleniyor.",
+    "body": [
+      "Toyota'nın ikonik minivanı Previa elektrikli olarak dönebilir",
+      "Toyota'nın 1990 yılında tanıttığı ve yumurta şeklindeki sıra dışı tasarımıyla hafızalara kazınan Previa modeli geri dönebilir.",
+      "Toyota'nın 90'lı yıllara damga vuran efsanevi minivan modeli Previa, elektrikli motoruyla geri dönmeye hazırlanıyor.",
+      "Çin'deki GAC Toyota tarafından paylaşılan ipuçları, ikonik tasarımın günümüz teknolojisiyle yeniden hayat bulacağını gösteriyor. Tamamen elektrikli ve hibrit motor seçenekleriyle geliştirilen modelin, özgün yumurta formunu koruyarak yollara çıkması hedefleniyor.",
+      "Konsept modelin 2027'de sergilenip 2028 yılında üretilmesi bekleniyor.",
+      "Toyota'nın 1990'lı yıllarda kendine özgü yumurta şeklindeki tasarımıyla dikkat çeken Previa modeli yeniden yollara çıkabilir. GAC Toyota tarafından paylaşılan gizemli bir tanıtım görseli, ikonik minivanın bu kez tamamen elektrikli veya şarj edilebilir hibrit motor seçenekleriyle geri dönebileceğine işaret ediyor.",
+      "İlk kez 1990 yılında tanıtılan Toyota Previa, Japonya'da Estima adıyla satışa sunulmuştu. Alışılmış minivan tasarımlarından ayrılan kutu şeklinde ve yumurta biçimindeki gövdesi nedeniyle zamanla \"Eggvan\" lakabıyla anılan model, kendine özgü tasarımıyla otomobil tutkunlarının beğenisini kazanmıştı. Ön koltukların altına yerleştirilen 2,4 litrelik motoru sayesinde iç mekan kullanımını optimize eden Previa, geniş ve esnek yaşam alanıyla da öne çıkıyordu.",
+      "Yıllar içerisinde karavan ve macera araçlarına dönüştürülerek farklı projelerde kullanılan model, kendine özgü tasarımı sayesinde bir hayran kitlesi oluşturmayı başardı. Şimdi ise Toyota'nın bu ikonik modeli yeniden canlandırabileceğine yönelik ilk işaretler ortaya çıktı.",
+      "Toyota'nın Çin'deki ortak girişimi GAC Toyota'nın tasarım ekibi GTMC Design tarafından paylaşılan tanıtım görseli, Previa'nın geri dönüş ihtimalini gündeme getirdi. Görselde iki farklı minivanın silüetine yer verilirken, \"Hey, Bullet Head – Uzun zamandır görüşmedik!\" ifadesi kullanıldı.",
+      "Bu mesajda geçen \"Bullet Head\" ifadesinin Previa'nın geçmişte kullanılan lakaplarından biri olması ve görseldeki silüetlerin orijinal modelin tasarımını hatırlatması, yeni bir Previa üzerinde çalışıldığı iddialarını güçlendirdi. Yerel kaynaklara göre Toyota, yeni nesil modelde tamamen elektrikli ve şarj edilebilir hibrit motor seçeneklerini değerlendirebilir.",
+      "Yeni modelin orijinal Previa'nın alçak ve yumurta biçimindeki gövde tasarımını koruması, ancak günümüzün teknolojileriyle donatılması bekleniyor. Dijital otomobil tasarımcısı Sugar Design da GAC Toyota'nın paylaştığı görselden yola çıkarak elektrikli Previa'nın nasıl görünebileceğine ilişkin bir tasarım hazırladı.",
+      "2027'de tanıtılıp 2028'de seri üretime girebilir",
+      "Ortaya çıkan iddialara göre yeni Previa'nın konsept versiyonu 2027 Japonya Mobilite Fuarı'nda tanıtılabilir. Seri üretim modelinin ise 2028 yılında yollara çıkması bekleniyor. Mevcut işaretler, projenin öncelikle Çin pazarına yönelik olabileceğini gösteriyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "TOYOTA",
+      "PREVIA",
+      "ELEKTRIKLI ARAC"
+    ],
+    "source": {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/toyota-nin-ikonik-minivani-previa-elektrikli-olarak-donebilir--214680",
+      "image": "/img/toyota-n-n-ikonik-minivan-previa-elektrikli-olarak-d-nebilir-14cvor.jpg"
+    },
+    "publishedAt": "2026-12-26T14:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.1,
+    "dedupeKey": "jsaziz",
+    "rawTitle": "Toyota'nın ikonik minivanı Previa elektrikli olarak dönebilir",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_9moau8_my4pfkou",
+    "slug": "i-stanbul-daki-oto-tamir-atolyesinde-calisanlar-klasik-muzikle-mola-verd-f4lvts",
+    "title": "İstanbul'daki oto tamir atölyesinde çalışanlar klasik müzikle mola verdi",
+    "excerpt": "Sanayide Sanat Var projesi kapsamında bir oto tamir atölyesinde konser veren Ars Classic Oda Orkestrası, motor sesleri arasında çalışanlara klasik müzik ziyafeti sundu.",
+    "body": [
+      "Sanayi çalışanları motor seslerine klasik müzik molası verdi",
+      "Müzik öğretmenleri ve öğrencilerinden oluşan Ars Classic Oda Orkestrası, klasik müziği farklı mekanlarda dinleyiciyle buluşturmak amacıyla İstanbul'daki bir oto tamir atölyesinde konser verdi.",
+      "Sanayide Sanat Var projesi kapsamında Can Otomotiv'de düzenlenen konserde orkestra, motor seslerinin arasında klasik müzik eserlerini seslendirdi.",
+      "Orkestra koordinatörü ve solisti Alican Akkaya, AA muhabirine yaptığı açıklamada, klasik müziği emekçilerle buluşturmayı hedeflediklerini belirterek, sanatın yalnızca konser salonlarıyla sınırlı olmadığını göstermek istediklerini söyledi.",
+      "Projenin farklı toplumsal kesimleri sanatla buluşturma amacı taşıdığını aktaran Akkaya, Sanatın, sınıfın ve sınırının olmadığını anlatmak için bugün buradayız. Devamında daha farklı projelerle dezavantajlı grupların yanına sanatı götürmek için çaba sarf edeceğiz. dedi.",
+      "Akkaya, orkestranın keman, çello, kontrbas ve yan flüt sanatçılarından oluştuğunu, ekipte müzik öğretmenlerinin yanı sıra öğrencilerin de bulunduğunu dile getirdi.",
+      "Sanayi çalışanlarının günlük yaşamında motor seslerinin önemli yer tuttuğuna işaret eden Akkaya, Her gün motor sesiyle güne uyanıyorlardı. Bugün keman sesi, çello sesi duyuyorlar. Bu da bizi mutlu ediyor. Onlar için farklı bir pencere açıldığına inanıyoruz. diye konuştu.",
+      "Konserde Mozart'ın bir eserinin yanı sıra sanat müziği, tango ve popüler müzik parçalarının da seslendirildiğini belirten Alican Akkaya, programın finalinde Yarim İstanbul adlı eserin icra edildiğini kaydetti.",
+      "Sanayide insanlar sadece arabesk değil, klasik müzik de dinleyebilir",
+      "Orkestra şefi Gürkan Er de İstanbul Başakşehir Güzel Sanatlar Lisesi'nde çello öğretmeni olduğunu ve müzik öğretmenleri ile öğrencilerinden oluşan Ars İstanbul Orkestrası'nı yönettiğini dile getirdi.",
+      "Sanayi ortamında konser vermenin kendileri için farklı bir deneyim olduğunu söyleyen Er, Güzel bir proje oldu bizim için. Müzik öğretmenliğinin sorumluluğunu taşıyarak kaliteli müziği her yerde sunalım diye bu sefer ustalarımızın ayağına geldik. Umarım devamını da gerçekleştiririz. ifadelerini kullandı.",
+      "Konserde dört farklı tarzda eser sunduklarını aktaran Er, orkestranın daha geniş kadrosuyla popüler şarkıların senfonik düzenlemelerini de icra ettiğini söyledi.",
+      "Er, müzik öğretmenlerinin farklı çalgılarda eğitim aldığını ve farklı bölümlerden mezun olduğu bilgisini vererek, bu birikimi orkestra çatısı altında bir araya getirmek istediklerini anlattı.",
+      "Etkinliğe ev sahipliği yapan işletme sahibi Ersin Güngör ise projeyi hayata geçirmekten memnuniyet duyduklarını dile getirdi.",
+      "Sanayide klasik müzik konseri düzenlemenin kendileri için farklı bir deneyim olduğunu vurgulayan Güngör, Biz de neden olmasın dedik. Sanayide olmamış bir şeyi yapmaya çalışıyoruz. Araçların, motor seslerinin olduğu bir mekanda klasik müzik dinledik. Müzik evrenseldir. Herkes her şeyi dinleyebilir. Sanayide insanlar sadece arabesk dinlemeyebilir, klasik müzik de dinleyebilir. diye konuştu.",
+      "Güngör, konser sırasında orkestrayla birlikte şeflik deneyimi de yaşadığını belirterek, bu deneyimin kendisi için keyifli olduğunu sözlerine ekledi."
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "KLASIK MUZIK",
+      "SANAYI",
+      "KULTUR SANAT"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/kultur/sanayi-calisanlari-motor-seslerine-klasik-muzik-molasi-verdi/4171816",
+      "image": "/img/sanayi-al-anlar-motor-seslerine-klasik-m-zik-molas-verdi-3jylp3.jpg"
+    },
+    "publishedAt": "2026-12-26T13:27:52.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "f4lvts",
+    "rawTitle": "Sanayi çalışanları motor seslerine klasik müzik molası verdi",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1ggng6w_my4pfkod",
+    "slug": "seta-tarafindan-hazirlanan-2026-turk-dis-politikasi-belgeseli-yayimlandi-zt1v6b",
+    "title": "SETA tarafından hazırlanan '2026 türk dış politikası' belgeseli yayımlandı",
+    "excerpt": "SETA, bölgesel krizleri, diplomasi trafiğini ve 'bölgesel sahiplenme' kavramını ele alan '2026 Türk Dış Politikası' belgeselini yayımladı. Yıl boyunca gerçekleştirilen 131 yurt dışı ziyaret ve imzalanan kritik anlaşmalar raporda yer aldı.",
+    "body": [
+      "SETA'nın \"2026 Türk Dış Politikası\" belgeseli yayımlandı",
+      "Siyaset, Ekonomi ve Toplum Araştırmaları Vakfı (SETA), 2026'da yaşanan bölgesel krizleri ve diplomasi trafiğini merkeze alan \"2026 Türk Dış Politikası\" başlıklı belgeseli yayımladı.",
+      "16 uzmanın görüşlerine yer verilen yapımda İran'dan Gazze'ye, Ukrayna'dan Suriye'ye uzanan gerilim hatlarında Ankara'nın izlediği çizgi, \"bölgesel sahiplenme\" kavramı üzerinden değerlendirildi.",
+      "Belgeselde konuşan SETA Dış Politika Araştırmaları Direktörü Murat Yeşiltaş, \"Bölgesel sahiplenme, adeta 2026 Türk dış politikasının ana kavramlarından bir tanesi haline geldi.\" değerlendirmesinde bulundu.",
+      "Diplomasi trafiği ve zirve takvimi",
+      "Belgeselde yer alan verilere göre üst düzey yetkililer, 2026'da 131 yurt dışı ziyareti gerçekleştirdi.",
+      "Ziyaretlerin yüzde 37'si Orta Doğu ve Kuzey Afrika'ya yönelirken haziran, 17 ziyaretle en yoğun ay oldu. Türkiye, aynı dönemde 63 üst düzey konuğu ağırladı ve 18'i savunma alanında olmak üzere 40 anlaşmaya imza attı.",
+      "Nisan ayındaki Antalya Diplomasi Forumu, mayıstaki SAHA EXPO, 7-8 Temmuz'da Ankara'daki NATO Zirvesi, 29-30 Ekim'de yine Ankara'daki Türk Devletleri Teşkilatı (TDT) 13. Zirvesi ve kasım ayında Antalya'da düzenlenen COP31 İklim Değişikliği Konferansı, yılın öne çıkan ev sahiplikleri arasında sıralandı.",
+      "Uzman değerlendirmelerinde şubat sonunda başlayan İran merkezli savaş ve Hürmüz Boğazı'ndaki durumun enerji piyasalarını etkilediği belirtildi.",
+      "Ankara'nın ise gerilimin yayılmasını önlemeye çalıştığı ve 7 Ağustos'ta Türkiye, Suudi Arabistan ve Pakistan arasında imzalanan Mekke Ortak Savunma Anlaşması gibi mekanizmalarla bölgesel güvenlik arayışına katkı sunduğu ifade edildi.",
+      "Belgesele \"https://www.youtube.com/watch?v=ciEFuRJUB68\" adresinden, verilerin ayrıntılarına da SETA'nın \"Verilerle Türk Dış Politikası 2026\" platformundan (setav.org/verilerle-turk-dis-politikasi-2026) ulaşılabiliyor."
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "SETA",
+      "TURK DIS POLITIKASI",
+      "BELGESEL"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/kultur/setanin-2026-turk-dis-politikasi-belgeseli-yayimlandi/4171809",
+      "image": "/img/seta-n-n-2026-t-rk-d-politikas-belgeseli-yay-mland-1euygx.jpg"
+    },
+    "publishedAt": "2026-12-26T13:19:20.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "zt1v6b",
+    "rawTitle": "SETA'nın \"2026 Türk Dış Politikası\" belgeseli yayımlandı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_yfyksa_my4pfkor",
+    "slug": "ulasim-aglarini-sekillendiren-fiziki-ve-beseri-faktorler-nelerdir-i4hhoc",
+    "title": "Ulaşım ağlarını şekillendiren fiziki ve beşeri faktörler nelerdir?",
+    "excerpt": "Yolcuların, yükün ve bilginin bir konumdan diğerine taşınmasını sağlayan ulaşım ağları; yeryüzü şekilleri, topoğrafya ve iklim gibi fiziki koşullar ile beşeri faktörlerin etkisiyle belirlenir.",
+    "body": [
+      "Ulaşımı etkileyen faktörler, yolcuların, yükün ve bilginin bir konumdan başka bir konuma taşınmasını biçimlendiren fiziki ve beşeri koşulların bütünüdür.",
+      "Yeryüzü şekilleri, topoğrafya, eğim, kütle hareketleri ve iklim gibi fiziki faktörler, bir ulaştırma hattının hangi güzergahtan geçeceğini ve projenin maliyetini doğrudan etkiler."
+    ],
+    "category": "bilim",
+    "tags": [
+      "ULASIM",
+      "COGRAFYA",
+      "BILIM"
+    ],
+    "source": {
+      "name": "Evrim Ağacı",
+      "url": "https://evrimagaci.org/ulasimi-etkileyen-faktorler-nelerdir-dogal-ve-beseri-kosullar-yollari-nasil-belirler-24483",
+      "image": "/img/ula-m-etkileyen-fakt-rler-nelerdir-do-al-ve-be-eri-ko-ullar--ufvl24.jpg"
+    },
+    "publishedAt": "2026-12-26T13:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 9.3,
+    "dedupeKey": "i4hhoc",
+    "rawTitle": "Ulaşımı Etkileyen Faktörler Nelerdir? Doğal ve Beşeri Koşullar Yolları Nasıl Belirler?",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_a0ypk3_my4pfkor",
+    "slug": "bakan-kacir-cahit-arf-i-yapay-zeka-vizyonu-ve-eserleriyle-andi-1isroe",
+    "title": "Bakan kacır, cahit arf'ı yapay zeka vizyonu ve eserleriyle andı",
+    "excerpt": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Cahit Arf'ı vefat yıl dönümünde anarak merhum matematikçinin 1959'daki yapay zeka öngörülerine ve 2030 Yapay Zeka Eylem Planı'na dikkat çekti.",
+    "body": [
+      "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2030 Yapay Zeka Eylem Planı kapsamında Türkiye'nin yapay zeka alanında kendi teknolojilerini geliştirmesi için çalışmaya devam ettiklerini bildirdi.",
+      "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Ordinaryüs Profesör Cahit Arf'ın vefat yıl dönümü nedeniyle sosyal medya hesabından anma mesajı paylaştı.",
+      "Cahit Arf'ın soyut matematiğe ve dünya bilim literatürüne kazandırdığı temel kavramlara işaret eden Kacır, \"Merhum Ordinaryüs Profesör Cahit Arf'ı vefat yıl dönümünde rahmetle anıyorum. Cahit Arf, dünya bilim literatürüne adını yazdıran Arf değişmezi (sabiti), Arf halkaları, Arf kapanışları ve Hasse-Arf teoremi gibi temel kavramlarla soyut matematiğin sınırlarını genişletti, matematiği bir ezber yığını değil, bir düşünce ve kavrayış biçimi olarak gören yaklaşımıyla nesillere ilham verdi.\" ifadesini kullandı.",
+      "Bakan Kacır, Arf'ın bilgisayarların henüz emekleme aşamasında olduğu bir dönemde yapay zeka ve algoritmik düşünce üzerine ortaya koyduğu vizyona dikkati çekerek, \"Bugün yapay zeka teknolojilerinin hayatımızın her alanını dönüştürdüğü bir çağda, Arf'ın 1959 yılında Erzurum'da verdiği 'Makine Düşünebilir mi ve Nasıl Düşünebilir?' başlıklı tarihi konferansın değeri çok daha derinden anlaşılıyor.\" değerlendirmesinde bulundu.",
+      "Arf'ın hem Türkiye'de hem de dünyada yapay zeka felsefesinin öncü isimlerinden biri olduğunu vurgulayan Kacır, \"Şimdi, Sayın Cumhurbaşkanı'mızın vizyonuyla hayata geçirdiğimiz 2030 Yapay Zeka Eylem Planı'mız kapsamında Türkiye'nin yapay zeka alanında kendi teknolojilerini geliştirmesi için çalışmaya devam ediyoruz.\" ifadesini kullandı.",
+      "Bakan Kacır'ın paylaşımında yer alan videoda ise Cahit Arf, yapay zeka teknolojisiyle yeniden konuşturuldu ve 1959 yılında Erzurum Atatürk Üniversitesinin ilk ders yılında verdiği tarihi konferansa atıfta bulunuldu."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "CAHIT ARF",
+      "MEHMET FATIH KACIR",
+      "YAPAY ZEKA",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/sanayi-ve-teknoloji-bakani-kacir-vefat-yil-donumunde-cahit-arfi-yapay-zeka-vurgusuyla-andi/4171784",
+      "image": "/img/sanayi-ve-teknoloji-bakan-kac-r-vefat-y-l-d-n-m-nde-cahit-ar-u11quz.jpg"
+    },
+    "publishedAt": "2026-12-26T12:53:37.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1isroe7",
+    "rawTitle": "Sanayi ve Teknoloji Bakanı Kacır, vefat yıl dönümünde Cahit Arf'ı \"yapay zeka\" vurgusuyla andı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "f_14o035z_my4pg4mv",
+    "slug": "lit-hub-haftalik-bulteni-21-25-aralik-2026-14o035",
+    "title": "Lit Hub haftalık bülteni: 21 – 25 Aralık 2026",
+    "excerpt": "Megan Marshall, kadın biyografi yazarlarının (kadınların biyografisini yazanların) tarihini araştırıyor. | Lit Hub Criticism Ed Simon, yemek ve açlık hakkında yazmayı övüyor. | Lit Hub Food",
+    "body": [
+      "Megan Marshall, kadın biyografi yazarlarının (kadınların biyografisini yazanların) tarihini araştırıyor. | Lit Hub Criticism",
+      "Ed Simon, yemek ve açlık hakkında yazmayı övüyor. | Lit Hub Food",
+      "\"Notların çoğu, Hawthorne'un kendini uyumsuz ve başarısız biri olarak gördüğü hayatının bir döneminden kalmadır.\" Nathaniel Hawthorne'un defterleri yaratıcı süreci hakkında ne ortaya koyuyor? | Lit Hub Biography",
+      "\"The Lowdown\" dizisindeki tüm Eve Babitz referanslarının sebebi ne? Tobias Carroll araştırıyor. | Lit Hub TV",
+      "\"Bütün hayatım boyunca ya da hikayeleri anlayabildiğim sürece, sonlar beni büyüledi: Geldiklerini nereden biliyoruz? Sonralarından ne olur? Son yıllarda bu saplantıdan vazgeçmeye çalıştım.\" Sarah Chihaya'nın ölmekten öğrendikleri. | The New Yorker",
+      "Tüm okumalar gerçekten yakından okuma mıdır? | London Review of Books",
+      "\"Sürekli stres ve şiddetli yerinden edilmelerin, ama aynı zamanda rahat suç öykülerinin çağımızda Christie'nin romanları hızla moda haline geldi.\" Agatha Christie'nin aldatıcı konforu. | Times Literary Supplement",
+      "Lorrie Moore, Uğultulu Tepeler'in şiddet dolu ihtişamını inceliyor. | New York Review of Books",
+      "Adam Messinger, queer edebiyatının değişen manzarasına bakıyor ve 2026'nın harika kitaplarını öne çıkarıyor. | Los Angeles Times",
+      "\"Evlilikte saygının da servet kadar önemli olduğunu öğrendi.\" Austen'in Mrs. Bennet'i ise anlatının sonuna kadar hiçbir şey öğrenmiyor.\" Rafaela Bassili, Mrs. Bennet'in amacını ele alıyor. | Defector",
+      "\"Gay, dergiyi yapay zeka yazarlığı yayınlamakla suçlayan çevrimiçi dedektifleri şiddetle kınadıktan sonra [Chakrabarty], Substack'te The Rumpus tarafından Ocak 2024'ten bu yana yayınlanan 827 makale ve hikayenin Pangram analizinin yüzde 25'ten fazlasının yapay zeka tarafından yazılmış olduğunu gösterdiğini iddia eden makalesini yayınladı; bunlardan yedisinin yüzde 100 yapay zeka tarafından yazıldığı kabul edildi.\" Edebiyat dünyasındaki yapay zeka suçlamalarının en son bölümü Roxane Gay'in dergisine odaklanıyor. | New York Times",
+      "\"Tarihin en başarılı düşmanca devralımı olabilir: Noel eşyalarının tamamını çalmak planlandığı gibi gitmediğinde Grinch basitçe Noel eşyalarının kendisi haline geldi.\" Belki de Grinch gerçekten de Noel'i çalmıştır. | The New Yorker"
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "Literary Hub",
+      "Edebiyat",
+      "Kitap",
+      "Kültür-Sanat"
+    ],
+    "source": {
+      "name": "Literary Hub",
+      "url": "https://lithub.com/lit-hub-weekly-december-21-25-2026/",
+      "image": "/img/lit-hub-weekly-december-21-25-2026-u7ruvw.jpg"
+    },
+    "publishedAt": "2026-12-26T11:30:54.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:14o035z",
+    "rawTitle": "Lit Hub Weekly: December 21 – 25, 2026",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "n_1m7p1o4_my4pfkox",
+    "slug": "hanvon-m10-max-tanitildi-cevrim-disi-yapay-zekali-e-ink-tablet-azn329",
+    "title": "Hanvon m10 max tanıtıldı: çevrim dışı yapay zekalı e-ınk tablet",
+    "excerpt": "13.3 inçlik yüksek çözünürlüklü ekrana sahip Hanvon M10 Max, yerel yapay zeka desteği, güçlü işlemcisi ve hassas kalemiyle e-ink tablet pazarında çıtayı yükseltiyor.",
+    "body": [
+      "E-ink tabletler çağ atlıyor: Yüksek hassasiyetli kalem, çevrim dışı yapay zekâ",
+      "Hanvon M10 Max adlı tablet e-ink ekranlı olmasına rağmen yerel olarak yapay zekâ modellerini çalıştırabiliyor, yüksek hassasiyetli ekran kalemi sunuyor.",
+      "Elektronik mürekkep ekranlı tabletler yapay zekâ dönemiyle birlikte kabuk değiştiriyor.",
+      "Yeni tanıtılan Hanvon M10 Max, güçlü işlemcisi ve yerel yapay zekâ desteğiyle öne çıkıyor. Cihaz, internet bağlantısı olmadan ses transkripti ve toplantı özeti çıkarabiliyor. A4 boyutundaki yüksek çözünürlüklü ekranı ve hassas kalemiyle dikkat çeken model, Android 15 işletim sistemiyle geliyor.",
+      "Gelişmiş özellikleriyle dikkat çeken bu tablet, 1044 dolarlık fiyat etiketiyle satılıyor.",
+      "Seslendirme ve özetler yapay zeka ile oluşturulmuştur.",
+      "Bir dönem sadece gözleri yormayan ve kâğıt hissiyatı vermeyi amaçlayan e-ink ekranlı yani elektronik mürekkep ekranlı tabletler resmen çağ atladı. Yüksek performans yanında artık yapay zekâ modelleri de çalıştırıyor.",
+      "Hanvon M10 Max özellikleri ve fiyatı",
+      "## Hanvon M10 Max",
+      "adıyla tanıtılan e-ink tablet modeli 13.3 inçlik Oxide E Ink ekrana sahip. 3200x2400 piksel çözünürlük sunan ekran 300PPI yoğunluk sunuyor. A4 boyutlarına olan ekranda T2000 tazeleme motoru ve ±24V sürücü motoru sayfa tazeleme hızlarını yüzde 35 geliştirmiş.",
+      "Mijia Side-Flip Suitcase 2 tanıtıldı 1 gün önce eklendi",
+      "4nm Qualcomm QCS8550 sekiz çekirdekli işlemciden güç alan tablet 8GB RAM ve 128GB depolama sunuyor. Yonga seti 48 TOPS yapay zekâ performansı sayesinde cihaz üzerinde AI modellerini destekliyor. 8 mikrofon ile tablet konuşmacıyı tanırken DeepSeek veya Qwen entegrasyonu da mümkün. Tableti çevrim dışı moda alarak tüm bağlantıları kapattığınızda ses transkripti, filigran kaldırma, toplantı özetleri gibi fonksiyonları yerine getirebiliyor.",
+      "Cihazda 8192 baskı hassasiyet seviyesine sahip bir ekran kalemi mevcut ve bataryasız çalışıyor. Android 15 işletim sistemi sayesinde pek çok uygulama da destekleniyor. 6500mAh batarya 630 saat bekleme süresi ve 21 saat sayfa çevirme süresi sunuyor. Wi-Fi 7, Bluetooth 5.3, USB-C bağlantılarına sahip Hanvon M10 Max modeli 1044$ gibi oldukça yüksek bir fiyat etiketi ile satılıyor.",
+      "dilekçede imza ismin altına mı üstüne mi atılır",
+      "en iyi otomatik av tüfeği markası hangisidir",
+      "{{Title}} {{Description}} {{Price}} {{PriceUnit}} {{DiscountInformation}}",
+      "MacBook Pro M6 Fiyatı ve Özellikleri - Vatan Bilgisayar https://www.vatanbilgisayar.com/macbook-pro-m6.html",
+      "Kristal Anadolu Mirası Natürel Sızma Zeytinyağı Teneke 5 L - Migros https://www.migros.com.tr/kristal-anadolu-mirasi-naturel-sizma-zeytinyagi-teneke-5-l-p-3f05fe"
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "TABLET",
+      "E-INK",
+      "YAPAY ZEKA",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/hanvon-m10-max-tanitildi-iste-ozellikleri-ve-fiyati--214690",
+      "image": "/img/e-ink-tabletler-a-atl-yor-y-ksek-hassasiyetli-kalem-evrim-d--1skffi.jpg"
+    },
+    "publishedAt": "2026-12-26T11:30:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.1,
+    "dedupeKey": "azn329",
+    "rawTitle": "E-ink tabletler çağ atlıyor: Yüksek hassasiyetli kalem, çevrim dışı yapay zekâ",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_u2jhdg_my4pfkoy",
+    "slug": "yapay-zeka-tehdidi-nedeniyle-sirketler-fiziksel-arsivlemeye-geri-donuyor-2oa92f",
+    "title": "Yapay zeka tehdidi nedeniyle şirketler fiziksel arşivlemeye geri dönüyor",
+    "excerpt": "Gelişmiş yapay zeka destekli siber saldırıların artması, iş dünyasını dijital belgelerden yeniden kağıt arşivlemeye yöneltti. Xerox ve Kodak gibi baskı devi şirketlerin hisselerinde büyük artış yaşandı.",
+    "body": [
+      "Dünya kağıt belgelere geri dönüyor: Xerox hisseleri fırladı",
+      "Yapay zeka destekli siber saldırıların artmasıyla birlikte şirketler yeniden kağıt belgelere ve fiziksel arşivlemeye dönmeye başladı. Xerox ve HP gibi baskı devlerinin hisseleri hızla yükseliyor.",
+      "Yapay zeka kaynaklı siber risklerin artması, şirketleri yeniden fiziksel arşivlere yönlendiriyor.",
+      "Gelişmiş sistemlerin dijital verileri tehdit etmesiyle çevrim dışı depolamaya talep patladı. Kağıt belgelerin güvenli görülmesi sonucu Xerox hisseleri %110 değer kazanırken Kodak ve HP de büyük yükseliş kaydetti. Bu yöntem siber saldırılara karşı güçlü bir koruma sağlıyor.",
+      "Uzmanlar kağıdın dijitalin yerini tamamen almayacağını, kritik veriler için ek bir kalkan olduğunu vurguluyor.",
+      "Siber korsanların yapay zekayı casusluk ve veri hırsızlığı amacıyla kullanmaya başlaması, iş dünyasını dijital belgelerden yeniden kağıt dokümanlara yöneltiyor. Çevrimdışı fiziksel arşivlerin yapay zeka sistemlerinin erişimine kapalı olması, şirketlerin belge saklama ve arşivleme alışkanlıklarını yeniden şekillendiriyor. Yazıcı ve fotokopi makineleriyle tanınan 120 yıllık teknoloji devi Xerox'un hisseleri yalnızca beş işlem gününde %110 değer kazandı.",
+      "Baskı sektörünün bir diğer köklü ismi Eastman Kodak (Kodak) da son beş işlem gününde hisse fiyatında %20 artış kaydetti. Şirket, 8 Aralık'ta mikrofilm üretimini yeniden başlatacağını duyurmuştu. Kodak, bu kararın arkasında dijital arşivlerini siber saldırılara ve veri kaybına karşı korumak isteyen, fiziksel ve dijital depolama yöntemlerini birlikte kullanmayı tercih eden kurumların artan talebinin bulunduğunu açıkladı. Bir diğer büyük yazıcı üreticisi HP'nin hisseleri de aynı beş günlük dönemde yaklaşık %13 değer kazandı.",
+      "Yapay zeka destekli siber saldırılar yaygınlaştı",
+      "Aralık 2026'da kullanıma sunulan OpenAI GPT-6.3 Astra modeli güvenlik kaygılarını zirveye çıkardı. Söz konusu yapay zekanın, ekran görünmese dahi yalnızca web kamerasından el hareketlerini izleyerek akıllı telefon şifrelerini tahmin edebildiği ve kağıt üzerindeki kalem seslerinden el yazılarını çözebildiği ortaya kondu. Gelişmiş yapay zeka modellerinin özellikle eski yazılımlardaki güvenlik açıklarını da hızla tespit edebilmesi, şirketleri fiziksel arşivleme yöntemlerine yöneltiyor. Nitekim Cloudflare, salı günü yaptığı açıklamada 1 Aralık'tan bu yana siber güvenlik müdahale taleplerinin %3.000 arttığını bildirdi.",
+      "Bu noktada, kağıt belgelerin yapay zeka destekli saldırılara karşı dijital verilere kıyasla çok daha kolay korunabildiği vurgulanıyor. Kağıt arşivlerin güncel tutulmasının ek zaman ve kaynak gerektirmesi, ayrıca devasa veri hacimlerini tek başına depolamak için yetersiz kalması gibi sınırlılıklarına rağmen bu yöntem, bilgilerin kaybolmasına veya siber saldırılar sonucu ele geçirilmesine karşı ek bir koruma katmanı sunuyor.",
+      "Uzmanlar, bu gelişmelerin dijital süreçlerin tamamen terk edileceği anlamına gelmediğini vurguluyor. Günümüzde üretilen veri miktarı ve fiziksel arşivlemenin maliyeti, tüm belgelerin basılı kopyalarının saklanmasını pratik olmaktan çıkarıyor. Bunun yerine kağıt baskı, özellikle kritik belgelerin siber saldırılara karşı korunmasında dijital sistemleri tamamlayan ek bir güvenlik katmanı olarak öne çıkıyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "SİBER GÜVENLİK",
+      "XEROX",
+      "YAPAY ZEKA",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681",
+      "image": "/img/d-nya-ka-t-belgelere-geri-d-n-yor-xerox-hisseleri-f-rlad-51genu.jpg"
+    },
+    "publishedAt": "2026-12-26T11:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.1,
+    "dedupeKey": "2oa92f",
+    "rawTitle": "Dünya kağıt belgelere geri dönüyor: Xerox hisseleri fırladı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_d4juhk_my4pfkob",
+    "slug": "paribu-dan-13-6-milyon-dolarlik-kripto-hirsizligi-icin-yapay-zeka-vurgul-6tumtg",
+    "title": "Paribu'dan 13,6 milyon dolarlık kripto hırsızlığı için yapay zeka vurgulu ön rapor",
+    "excerpt": "Paribu, 22 Aralık gecesi yaşanan 13,6 milyon dolarlık sıcak cüzdan hırsızlığına dair ön bulgu raporunu paylaştı. CEO Yasin Oral, saldırının ileri seviye yapay zeka araçlarıyla çok aşamalı ve planlı bir şekilde gerçekleştirildiğini belirtti.",
+    "body": [
+      "Kripto para borsası Paribu, 22 Aralık akşamı uğradığı saldırının ardından sözünü verdiği ön bulgu raporunu paylaştı. Kapsamlı raporun özet kısmında, 22 Aralık 2026 gecesi bir saldırgan şirket sistemlerine yetkisiz erişim sağladı ve platformun sıcak cüzdanından 39 yetkisiz çekim işlemi gönderdi. Saldırı çok aşamalı bir erişim zinciriyle gerçekleşti.",
+      "Üçüncü taraf bir güvenlik ürünündeki açıkla başlayan saldırı, kod depoları ve canlı ortam üzerinden çekim altyapısına kadar ilerledi. Saldırganın her aşamada bir önceki aşamada elde ettiği erişimden yararlanması, saldırının sistematik ve planlı bir şekilde yürütüldüğünü gösteriyor. Eldeki bulgular, saldırının ileri seviye yapay zeka kullanımıyla gerçekleştirildiğini ortaya koyuyor.",
+      "Saldırgan keşif, ilk erişim, kod tabanının çözümlenmesi ve yetkisiz çekim kayıtlarının oluşturulması adımlarını, insan eliyle ulaşılması güç bir hız ve isabetle tamamladı. ifadelerine yer verildi. Tüm detaylarına buradaki sayfadan ulaşabileceğiniz rapor için bir paylaşım yapan şirket CEO’su Yasin Oral ise, 22 Aralık akşamı yaşadığımız olayın ön bulgu raporunu paylaşıyorum. Bulgularımız, saldırının ileri seviye yapay zeka kullanımıyla yapıldığını ortaya koyuyor.",
+      "Eskiden aylarca sürecek denemeler ve analizler artık dakikalara inmiş durumda. Esasen konu kripto ya da kripto varlık platformu değil. Ülke adına makro seviyede ele alınması gereken bir sürecin içindeyiz. Saldırıyı fark ettiren de sınırlayan da Paribu Custody oldu. Alım satım hiç durmadı, yatırmaları birkaç saat içinde, çekimleri de 24 saat dolmadan yeniden açtık. Raporda yazan tüm önlemleri aldık, güvenlik politikalarımızı sıkılaştırdık.",
+      "Bu tecrübeden yola çıkarak, ileride doğabilecek risklere karşı yeni geliştirmelere de başladık. Sorumluluğu tespit edilen üçüncü taraflarla ilgili hukuki süreçleri de başlatacağız. Biliyoruz ki önde yürüyenin sorumluluğu da büyük olur. Biz bu sorumluluğu 2017’de üstlendik, şimdi de öğrendiklerimiz ve geliştirdiklerimizle tüm kurum ve kuruluşlara ışık tutmaya gayret edeceğiz.",
+      "Bu tecrübenin, ülkemizde yapay zeka ve siber güvenliğe dair güçlü bir farkındalığa vesile olmasını arzu ediyorum. dedi.",
+      "Maserati GranTurismo ve GranCabrio, Türkiye’ye geliyor",
+      "Paribu, yaşanan olayla alakalı olarak hacker’lara ilginç bir teklifte de bulunmuştu.",
+      "Sıcak cüzdanlarından 12 dakikada 39 işlemle yaklaşık 13,6 milyon dolarlık varlık çalınan şirket, bunların aktarıldığı cüzdanlara 24 Aralık’ta Ethereum ağı üzerinden 17 mesaj göndererek kalan varlıkların yüzde 80’inin 48 saat içinde iade edilmesini talep etti. Şirketin mesajlarında, iade koşulunun yerine getirilmesi halinde geriye kalan yüzde 20’lik tutar üzerindeki hak talebinden vazgeçileceği ve zararın giderildiğine ilişkin yetkili makamlara bilgi verileceği belirtildi.",
+      "Ticaret Bakanlığı’ndan ikinci el motorlu kara taşıtı ticaretine yönelik değişiklikler hakkında açıklama"
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "PARIBU",
+      "KRIPTO GUVENLIK",
+      "SIBER SALDIRI",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/paribu-136-milyon-dolarlik-kripto-varlik-hirsizligina-iliskin-on-bulgu-raporunu-paylasti/",
+      "image": "/img/paribu-13-6-milyon-dolarl-k-kripto-varl-k-h-rs-zl-na-ili-kin-17p9vk.jpg"
+    },
+    "publishedAt": "2026-12-26T10:33:56.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "6tumtg",
+    "rawTitle": "Paribu, 13,6 milyon dolarlık kripto varlık hırsızlığına ilişkin ön bulgu raporunu paylaştı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1aj7pcx_my4pfkp5",
+    "slug": "chuwi-den-yerel-dil-modellerine-destek-sunan-yapay-zeka-is-istasyonu-1ff18r",
+    "title": "Chuwi'den yerel dil modellerine destek sunan yapay zeka iş istasyonu",
+    "excerpt": "Chuwi, 131 TOPS yapay zeka performansı ve 192 GB birleşik belleğe sahip UniBox AI495 Pro iş istasyonunu duyurdu. Cihaz bulut sunuculara gerek duymadan yerel dil modellerini çalıştırmaya imkan tanıyor.",
+    "body": [
+      "Chuwi yapay zekâ bilgisayarları satmaya başlıyor",
+      "Chuwi UniBox AI495 Pro iş istasyonu 131 TOPS yapay zekâ performansı, 192GB birleşik bellek ve 2TB kapasite ile yerel dil modellerini çalıştırmanıza imkân tanıyor.",
+      "Chuwi, yerel yapay zekâ modellerini çalıştırmak için tasarladığı UniBox AI495 Pro iş istasyonunu duyurdu.",
+      "Gücünü 16 çekirdekli AMD Ryzen işlemciden alan cihaz, 131 TOPS yapay zekâ performansı ve 192 gigabayt birleşik bellek sunuyor. Bu donanım sayesinde bulut sunuculara ihtiyaç kalmadan 300 milyar parametreli modeller yerel olarak işlenebiliyor.",
+      "Gelişmiş soğutma sistemine sahip model, 6999 dolar fiyat etiketiyle pazardaki yerini alıyor.",
+      "Bugün pek çok insan yapay zekâ platformlarını kullanırken arka planda bulut sunucuların ortaya çıkardığı güç ve ortamdan yararlanıyor. Biraz daha profesyonel olanlar ise yapay zekâ modellerini kendi bilgisayarında çalıştırmayı tercih ediyor. Bu sayede klasik iş istasyonları artık yapay zeka bilgisayarlarına dönüşmeye başladı.",
+      "Chuwi UniBox AI495 Pro özellikleri ve fiyatı",
+      "209.6 x 209.6 x 67 mm kasada çift 10Gb Ethernet portu, 2 adet 40Gbps USB4 portu, 3 adet USB Tip-A 3.2 Gen 2 portu, bir adet USB Tip-A 2.0 portu, SD yuvası, HDMI 2.1, DP 1.4, Wi-Fi 7, Bluetooth 5.4, harici GPU kutuları için OCuLink (PCIe 4.0 x4) bağlantısı ve iki adet M.2 2280 PCIe 4.0 slot üzerinde 2TB kapasite yer alıyor.",
+      "Windows 11 Pro ile gelen kasada üçlü fan soğutma sistemi bulunuyor. Bu kasa 6999$ olarak satılıyor. Ryzen AI Max+ 395 işlemci, Radeon 8060S grafik birimi, 128GB LPDDR5X-8000 RAM, 126 TOPS AI performansı olan UniBox AI395 modeli ise 3799$ seviyesinde olacak."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "CHUWI",
+      "YAPAY ZEKA BILGISAYARI",
+      "DONANIM",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/chuwi-unibox-ai495-pro-tanitildi-iste-ozellikleri-ve-fiyati--214689",
+      "image": "/img/chuwi-yapay-zek-bilgisayarlar-satmaya-ba-l-yor-1ae8lk.jpg"
+    },
+    "publishedAt": "2026-12-26T10:30:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 8.3,
+    "dedupeKey": "1ff18rz",
+    "rawTitle": "Chuwi yapay zekâ bilgisayarları satmaya başlıyor",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_zipsgr_my4pfkoi",
+    "slug": "kalemini-milletinin-bagimsizlik-mucadelesine-adayan-sair-mehmet-akif-ers-tj9ebh",
+    "title": "Kalemini milletinin bağımsızlık mücadelesine adayan şair mehmet akif ersoy",
+    "excerpt": "İstiklal Marşı'nın yazarı, fikir ve sanat adamı Mehmet Akif Ersoy, vefatının 90. yılında anılıyor. Şairin veteriner hekimlikten edebiyata uzanan hayatı ve toplumsal gerçekçiliği merkeze alan eserleri dönemin hafızasını yansıtıyor.",
+    "body": [
+      "Kalemini milletinin mücadelesine adayan şair: Mehmet Akif Ersoy",
+      "\"İstiklal Marşı\"nın yazarı, Türk edebiyatının önemli şairlerinden Mehmet Akif Ersoy, vefatının 90. yılında çeşitli etkinliklerle anılıyor.",
+      "Ersoy, şiirlerinde toplumun meselelerini, milletinin yaşadığı tarihsel kırılmaları, inanç dünyasını ve bağımsızlık mücadelesini işleyerek edebiyatı hayatın dışında değil, doğrudan hayatın içinde konumlandırdı.",
+      "İstiklal Marşı'nı kaleme almasının yanı sıra veteriner hekim, öğretmen, gazeteci, mütercim ve milletvekili kimlikleriyle öne çıkan Ersoy, yaşadığı dönemin toplumsal ve siyasi gelişmelerine duyarsız kalmayan aydınlardan biri oldu.",
+      "Fatih'te başlayan hayatı ve eğitim yılları",
+      "Mehmet Akif Ersoy, 20 Aralık 1873'te İstanbul'un Fatih ilçesi Sarıgüzel semtinde dünyaya geldi. Babası, Fatih Medresesi müderrislerinden Mehmet Tahir Efendi, annesi ise aslen Buharalı bir aileden gelen Emine Şerife Hanım idi.",
+      "Ersoy'un babasının ailesi Balkanlar'dan, annesinin ailesi ise Orta Asya'dan Anadolu'ya uzanan bir geçmişe sahipti. Bu farklı kültürel ve coğrafi birikim, Ersoy'un ilerleyen yıllarda Türk ve İslam dünyasının meselelerine duyduğu ilgide etkili oldu.",
+      "İlk eğitimine Emir Buhari Mahalle Mektebinde başlayan Ersoy, daha sonra Fatih'teki İbtidai Mektebine devam etti. Babası, küçük yaşlardan itibaren onun eğitiminde önemli rol üstlendi. Arapça öğrenmeye başlayan Ersoy, aynı zamanda Kur'an-ı Kerim eğitimi aldı. Ersoy, babasının kendisine hem hocalık hem rehberlik ettiğini daha sonra \"Safahat\"ta da dile getirdi.",
+      "Fatih Merkez Rüştiyesini bitirdikten sonra Mülkiye Mektebinin idadi bölümüne kaydolan Ersoy, burada edebiyat öğretmeni Muallim Naci'nin derslerini takip etti. Ancak babasının 1888'de vefat etmesi ve aynı dönemde Fatih'te çıkan büyük yangında aile evlerinin yanması Ersoy'un hayatında önemli bir kırılma yarattı. Ersoy, ailesinin geçimine katkıda bulunabilmek ve daha kısa sürede meslek sahibi olmak amacıyla Mülkiye'deki eğitimini bırakarak yeni açılan Mülkiye Baytar Mektebine geçti.",
+      "Okul yıllarında özellikle güreşle ilgilenen, sporun farklı dallarıyla uğraşan Ersoy, şiire ilgisini de bu dönemde geliştirdi. Ersoy, 1893'te okulunu birincilikle bitirdi. Arapça ve Farsçanın yanı sıra Fransızca öğrenen, Doğu ve Batı edebiyatını yakından takip eden Ersoy, gençlik yıllarında başladığı hafızlığını da ilerleyen dönemde tamamladı.",
+      "Veteriner hekimlikten edebiyata uzanan yol",
+      "Mezuniyetinin ardından Ziraat Nezaretinde baytar müfettiş yardımcısı olarak göreve başlayan Ersoy, mesleği dolayısıyla Anadolu ve Rumeli'nin farklı bölgelerinde bulundu. Edirne'den Şam'a uzanan görev seyahatlerinde köyleri, kasabaları ve farklı toplumsal kesimleri yakından tanıma fırsatı bulan Ersoy, hayvan hastalıklarıyla mücadele ve hayvancılığın geliştirilmesine yönelik çalışmalar yürütürken, halkın geçim sıkıntılarını, yoksulluğunu ve gündelik yaşamını da gözlemledi.",
+      "Bu deneyimler, onun şiir dünyasının şekillenmesinde önemli yer tuttu. Ersoy, toplumun farklı kesimlerinden insanları, yaşadıkları çevreyi ve karşılaştıkları sorunları şiirlerine taşıdı. Bu yönüyle onun eserleri, yalnızca bireysel duygu ve düşüncelerin değil, yaşadığı dönemin toplumsal yapısının da edebi bir kaydı niteliği kazandı.",
+      "Memuriyetinin yanı sıra öğretmenlik yapan Ersoy, 1906'da Halkalı Ziraat Mektebinde, 1907'de Çiftlik Makinist Mektebinde kitabet-i resmiye dersleri verdi. Ersoy, 1908'de İstanbul Darülfünunu Edebiyat Şubesinde Osmanlı edebiyatı müderrisliğine getirildi. Arap edebiyatı ve tercüme yöntemleri üzerine dersler veren Ersoy, klasik eserlerin okunması ve anlaşılması konusunda çalışmalar yürüttü.",
+      "Ersoy'un bilinen ilk şiirleri öğrencilik yıllarına uzanıyor. 1890'lı yıllarda çeşitli dergilerde şiirleri yayımlanmaya başlayan şair, 1908'e kadar farklı edebi tarzları denedi. Ancak Ersoy sonraki yıllarda şiir anlayışında belirgin bir değişime gitti. Hayalden uzak, toplumsal gerçekliği merkeze alan bir edebiyat anlayışını benimseyen şair, şiirlerinde toplumun sorunlarını doğrudan ele almayı, gözlemlediği hayatı bütün yönleriyle anlatmayı tercih etti.",
+      "Usta şair, II. Meşrutiyet'in ilanının ardından Eşref Edip ve Ebül'ula Mardin ile birlikte Sırat-ı Müstakim dergisinin yayımlanmasında görev aldı. Ersoy, 27 Ağustos 1908'de yayımlanmaya başlayan derginin başyazarlığını üstlendi. Dergi, 1912'den itibaren \"Sebilürreşad\" adıyla yayın hayatını sürdürdü. Ersoy'un şiirlerinin ve fikir yazılarının önemli bölümü bu yayınlarda okurla buluştu.",
+      "Eserlerinde özellikle cehalet, tembellik, yoksulluk, yanlış Batılılaşma, ahlaki çözülme ve toplumsal dayanışma eksikliği üzerinde duran Ersoy, toplumun içinde bulunduğu sorunların yalnızca dış koşullardan değil, bireylerin sorumluluklarını yerine getirmemesinden de kaynaklandığını savundu. Ersoy, eğitim, çalışma, birlik ve dayanışmayı toplumsal ilerlemenin temel unsurları arasında gördü.",
+      "Ersoy'un şiir anlayışını özetleyen yaklaşımını Süleymaniye Kürsüsünde eserindeki \"Budur cihanda benim en beğendiğim meslek/Sözüm odun gibi olsun, hakikat olsun tek\" dizeleri yansıttı. Şair, edebiyatın gerçeklerden kopmaması gerektiğini savunurken, şiirlerinde manzum hikaye tekniğinden de yararlandı. Ersoy, sıradan insanların yaşamlarını, konuşmalarını ve karşılaştıkları güçlükleri canlı tasvirlerle anlattı.",
+      "\"Safahat\" ile dönemin toplumsal hafızasını kayda geçirdi",
+      "Mehmet Akif Ersoy'un şiirlerini bir araya getirdiği \"Safahat\", Türk edebiyatının önemli eserleri arasında yer aldı. Yedi kitaptan oluşan külliyat, farklı tarihlerde ve dönemin gelişmeleriyle bağlantılı olarak kaleme alınan şiirleri bir araya getirdi.",
+      "Eserin ilk kitabı \"Safahat\" 1911'de yayımlandı. Bunu 1912'de \"Süleymaniye Kürsüsünde\", 1913'te \"Hakkın Sesleri\", 1914'te \"Fatih Kürsüsünde\", 1917'de \"Hatıralar\", 1924'te \"Asım\" ve 1933'te \"Gölgeler\" izledi.",
+      "Ersoy, \"Süleymaniye Kürsüsünde\" eserinde Osmanlı toplumunun ve aydınlarının içinde bulunduğu durumu ele alırken, \"Hakkın Sesleri\"nde Balkan Savaşları'nın ardından yaşanan acıları, toplumsal dağınıklığı ve birlik ihtiyacını işledi. \"Fatih Kürsüsünde\"de toplumun sorunlarını ve çözüm arayışlarını tartışan şair, \"Hatıralar\"da savaş yıllarının izlenimlerine yer verdi. Ersoy, \"Asım\"da ise ideal gençlik anlayışını, eğitim ve ahlak meselelerini gündeme taşıdı.",
+      "Özellikle \"Asım\" eserinde ortaya koyduğu \"Asım'ın nesli\" düşüncesi, çalışkan, bilgili, ahlaklı ve sorumluluk sahibi bir gençlik idealini ifade etti. Şairin genç kuşaklara yönelik beklentilerini yansıtan bu yaklaşım, ilerleyen yıllarda da eğitim ve kültür tartışmalarında sıkça anıldı.",
+      "Ersoy'un en bilinen şiirlerinden \"Çanakkale Şehitlerine\", Birinci Dünya Savaşı sırasında yaşanan büyük mücadeleyi ve cephedeki fedakarlığı güçlü bir anlatımla ele aldı. \"Bülbül\" ise işgal altındaki vatanın acısını ve yaşanan yıkımı şiir diliyle ifade etti. Şairin eserlerinde toplumsal gerçekçilikle lirizm, inanç ve vatan sevgisi iç içe geçti.",
+      "Savaş yıllarında farklı coğrafyalarda görev aldı",
+      "Balkan Savaşları ve Birinci Dünya Savaşı, Ersoy'un düşünce dünyasında ve şiirlerinde önemli izler bıraktı. Savaşların yol açtığı yıkım, toprak kayıpları ve toplumsal çözülme karşısında halkı birlik ve dayanışmaya çağırdı. Fatih, Beyazıt ve Süleymaniye camilerinde verdiği vaazlarla dönemin gelişmelerine ilişkin değerlendirmelerini geniş kitlelere ulaştırdı.",
+      "Ersoy, 1914'te Mısır ve Medine'ye, aynı yılın sonlarında Teşkilat-ı Mahsusa tarafından verilen görev kapsamında Berlin'e gitti. Yaklaşık 3 ay süren bu seyahatte Ersoy, Almanya'ya karşı savaşırken esir düşen İngiliz, Fransız ve Rus tebaasından Müslüman askerlerin kaldığı kampları ziyaret etti. Şairin burada yaptığı gözlemler ve görüşmeler, \"Safahat\"ın Hatıralar bölümünde yer alan \"Berlin Hatıraları\" şiirine kaynaklık etti.",
+      "Arabistan'ın Necid bölgesine 1915'te gönderilen bir heyetle birlikte görev yapan Mehmet Akif Ersoy, bu seyahat sırasında Medine'yi yeniden ziyaret etti. Şair, kutsal mekanların kendisinde uyandırdığı duyguları \"Necid Çöllerinden Medine'ye\" şiirine taşıdı. Savaş yıllarında farklı coğrafyalarda edindiği izlenimler, onun yalnızca Osmanlı toplumunun değil, daha geniş bir İslam coğrafyasının sorunlarına da yönelmesini sağladı.",
+      "Usta kalem, 1918'de \"Darü'l-Hikmeti'l-İslamiye\" adlı kurumun başkatipliğine getirildi ve kurumun yayın faaliyetlerinde de görev aldı. Ersoy, bu dönemde Sebilürreşad dergisini yayımlamayı sürdürdü.",
+      "Milli Mücadele'ye vaazları ve konuşmalarıyla destek verdi",
+      "Birinci Dünya Savaşı'nın ardından Osmanlı topraklarının işgale uğramasıyla başlayan Milli Mücadele, Ersoy'un hayatında yeni bir dönemin başlangıcı oldu. İstanbul'da bulunduğu sırada Anadolu'daki direniş hareketini destekleyen şair, 1920 Şubatında Balıkesir'e giderek Kuvayımilliye temsilcileriyle görüştü.",
+      "Ersoy, Balıkesir'deki Zağnos Paşa Camisi'nde verdiği vaazda halkı birlik olmaya ve işgallere karşı mücadeleye çağırdı. İstanbul'a döndükten sonra Ankara'dan gelen davet üzerine oğlu Emin'i de yanına alarak 10 Nisan 1920'de yola çıkan Ersoy, 24 Nisan'da Ankara'ya ulaştı. Ersoy, Türkiye Büyük Millet Meclisinin açılmasının ardından Burdur milletvekili seçildi.",
+      "Ersoy, Milli Mücadele boyunca yalnızca milletvekili olarak değil, bir fikir ve kalem insanı olarak da çalışmalarını sürdürdü. Eskişehir, Burdur, Sandıklı, Dinar, Afyon, Antalya, Konya ve Kastamonu gibi şehirlerde halkla buluşan, vaazlar veren Ersoy'un Kastamonu Nasrullah Camisi'nde yaptığı konuşma, Milli Mücadele döneminin önemli metinlerinden biri olarak öne çıktı.",
+      "Sevr Antlaşması'nın doğuracağı sonuçlara dikkati çeken Ersoy, halkı bağımsızlık mücadelesine destek vermeye çağırdı. Ersoy'un konuşmaları Sebilürreşad aracılığıyla yayımlanarak Anadolu'nun farklı bölgelerine ulaştırıldı.",
+      "İstiklal Marşı'nı milletine armağan etti",
+      "Milli Mücadele yıllarında ülkenin bağımsızlık mücadelesini temsil edecek bir marşın hazırlanması amacıyla Maarif Vekaleti tarafından yarışma açıldı. Yarışmaya 700'den fazla şiir gönderilmesine rağmen aranan nitelikte bir eser bulunamayınca Mehmet Akif Ersoy'un da yarışmaya katılması istendi.",
+      "Başlangıçta para ödülü bulunduğu için yarışmaya katılmak istemeyen Ersoy, ödül şartının kaldırılması üzerine şiirini yazmayı kabul etti. Ankara'da Taceddin Dergahı'nda kaleme aldığı \"İstiklal Marşı\", 12 Mart 1921'de Türkiye Büyük Millet Meclisinde kabul edildi.",
+      "İstiklal Marşı'nda bağımsızlık, özgürlük, vatan sevgisi, inanç ve milletin geleceğine duyulan güveni işleyen Ersoy, şiirini yalnızca dönemin savaş koşullarına seslenen bir metin olarak değil, milletin ortak değerlerini yansıtan bir eser olarak kaleme aldı.",
+      "Şair, marşın kabul edilmesinin ardından kendisine verilmesi kararlaştırılan 500 liralık ödülü, kadın ve çocuklara meslek edindirmek amacıyla faaliyet gösteren \"Darülmesai\" adlı hayır kurumuna bağışladı. İstiklal Marşı'nı \"Safahat\"a dahil etmeyen Ersoy'un bu kararının arkasında şiiri kişisel eserinden ziyade milletin ortak malı olarak görmesi bulunuyordu.",
+      "Mısır yılları, gurbet ve son eserleri",
+      "Milli Mücadele'nin zaferle sonuçlanmasının ardından Ersoy, 1923'te Abbas Halim Paşa'nın davetiyle Mısır'a gitti. Bir süre kış aylarını Mısır'da, yaz aylarını Türkiye'de geçirse de 1925'in sonlarından itibaren Kahire'de yaşamaya başladı.",
+      "Mısır yılları, şairin hayatında gurbet, geçim sıkıntısı, ailevi sorunlar ve sağlık problemleriyle geçen bir dönem oldu. Türkiye'den uzakta yaşamak, vatan hasreti ve İslam dünyasının içinde bulunduğu durum, şairin bu dönemdeki şiirlerine daha içe dönük ve hüzünlü bir ton kazandırdı.",
+      "Kahire'deki Mısır Üniversitesi Edebiyat Fakültesinde 1929-1936 arasında Türk dili ve edebiyatı dersleri veren Ersoy, bu dönemde Kur'an-ı Kerim'in Türkçe meali üzerinde de çalıştı. Diyanet İşleri Reisliğinin tefsir ve meal çalışması için yaptığı teklif üzerine görevi kabul eden şair, çalışmanın dini ve ilmi sorumluluğunu dikkate alarak uzun süre üzerinde çalıştı. Ancak Ersoy, mealin nasıl kullanılacağına ilişkin kaygıları nedeniyle çalışmasını teslim etmedi ve aldığı avansı geri verdi.",
+      "Mısır'da bulunduğu yıllarda şiir yazmayı sürdüren Ersoy, \"Safahat\"ın yedinci ve son kitabı \"Gölgeler\"i 1933'te yayımladı. Bu eserdeki şiirlerinde yalnızlık, hastalık, vatan hasreti ve iç dünyasındaki kırılmalar daha belirgin biçimde hissedildi.",
+      "27 Aralık 1936'da hayatını kaybetti",
+      "Sağlık durumunun ağırlaşması üzerine 1936'da Türkiye'ye dönen Mehmet Akif Ersoy, tedavi gördüğü İstanbul'da 27 Aralık 1936'da Beyoğlu'ndaki Mısır Apartmanı'nda hayatını kaybetti. Beyazıt Camisi'nden kaldırılan Ersoy'un cenazesi, üniversite öğrencilerinin ve halkın katıldığı törenin ardından Edirnekapı Mezarlığı'na defnedildi.",
+      "Mehmet Akif Ersoy, geride yalnızca İstiklal Marşı'nı değil, 7 kitaplık Safahat külliyatını, makalelerini, vaazlarını, tercümelerini ve düşünce yazılarını bıraktı. Şiirlerinde milletinin yaşadığı tarihsel dönemi, toplumsal sorunları ve bağımsızlık arayışını işleyen Ersoy, edebiyatı bir sorumluluk alanı olarak gören yaklaşımıyla Türk düşünce ve edebiyat tarihinde kendine özgü bir yer edindi.",
+      "Şiirlerinde yoksulluğu, cehaleti, adaletsizliği, ahlaki çözülmeyi, dayanışmayı ve umut arayışını ele alan Ersoy, eserlerinde halkın gündelik yaşamından kesitlere yer verdi. Şairin Anadolu'yu ve farklı coğrafyaları görevleri dolayısıyla yakından tanıması, şiirlerinde gerçekçi gözlemlerin ve güçlü toplumsal tasvirlerin ortaya çıkmasını sağladı. Onun edebiyat anlayışında, şair yalnızca duygularını dile getiren bir sanatçı değil, toplumun sorunlarını gören ve bu sorunlara karşı söz söyleme sorumluluğu taşıyan bir aydındı."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "MEHMET AKIF ERSOY",
+      "SIIR",
+      "EDEBIYAT"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/kultur/kalemini-milletinin-mucadelesine-adayan-sair-mehmet-akif-ersoy/4171622",
+      "image": "/img/kalemini-milletinin-m-cadelesine-adayan-air-mehmet-akif-erso-330fdr.jpg"
+    },
+    "publishedAt": "2026-12-26T09:40:12.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "tj9ebh",
+    "rawTitle": "Kalemini milletinin mücadelesine adayan şair: Mehmet Akif Ersoy",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
     "id": "n_9hkfzq_my48lcg9",
     "slug": "gss-prim-borcu-olan-vatandaslar-hastanelerden-hangi-sartlarda-yararlanab-fxeknm",
     "title": "GSS prim borcu olan vatandaşlar hastanelerden hangi şartlarda yararlanabilir?",
@@ -452,6 +1480,44 @@
     "lang": "tr"
   },
   {
+    "id": "n_1xz9rw3_my4pfkof",
+    "slug": "unesco-listesindeki-mahmutbey-camisi-nin-bahcesinde-jeoradar-incelemesi--1nly3y",
+    "title": "UNESCO listesindeki mahmutbey camisi'nin bahçesinde jeoradar incelemesi yapıldı",
+    "excerpt": "Kastamonu'daki UNESCO listesindeki Mahmutbey Camisi'nin hazire ve bahçesinde toprak altındaki kalıntıları tespit etmek amacıyla jeoradar çalışması gerçekleştirildi. Uzmanlar, bölgenin Candaroğulları döneminde önemli bir idari merkez olduğunu vurguluyor.",
+    "body": [
+      "Kültür ve Turizm Bakanlığı Kültür Varlıkları ve Müzeler Genel Müdürlüğünün izniyle Kastamonu Müzesi Müdürü Erol Kale başkanlığındaki ekip, Karabük Üniversitesi İnsan ve Toplum Bilimleri Fakültesi Sanat Tarihi Bölüm Başkanı Prof. Dr. Anar Azizsoy'un danışmanlığında, bölgede toprak altındaki mimari veya arkeolojik kalıntıları tespit etmek amacıyla jeoradar çalışması gerçekleştirdi.",
+      "Azizsoy, gazetecilere, Mahmutbey Camisi'nin 2023 yılında UNESCO Dünya Mirası Listesi'ne girdiğini hatırlattı.",
+      "Kasaba köyünün Candaroğulları Beyliği açısından oldukça önemli olduğunu belirten Azizsoy, \"Osmanlı dönemi 1487 tarihli tahrir defterlerinde Kasaba köyü, Kastamonu sancağına bağlı 10 kazadan birisi olan Göl kazasının merkezi olarak geçmekte. Defter kayıtlarında ismi, Ilısu kasabası olarak anılmaktadır. Aynı kayıtlarda bir esnaf loncasının kümeleştiği, belli bir ticari yoğunluğun da bulunduğu bir yer olduğundan bahsedilmektedir.\" dedi.",
+      "O dönem bölgede dokuma ve keçecilik olmak üzere yoğun bir ticari faaliyet olduğunu anlatan Azizsoy, \"Buradaki cami 1366 yılında Candaroğulları'ndan Mahmut Bey tarafından yapıldı. Benzer örneklere baktığımızda sultanlar ya da beylerin otoritelerini ölümsüzleştirmek amacıyla yaptırmış oldukları nitelikli camileri her zaman bileşenleriyle külliye niteliğinde yaptırdığı bilinmektedir. Buradan yola çıkarak 2024 yılında Kastamonu Müzesi Müdürü Sayın Erol Kale başkanlığında 52 metre güneyinde bulunan hamamda kazı çalışmaları başlandı. Kazılarda, hamamın caminin çağdaşı olduğu ortaya çıktı.\" diye konuştu.",
+      "Azizsoy, bölgede daha farklı yapıların bulunabileceği düşüncesiyle çalışmayı genişlettiklerini dile getirerek, şöyle devam etti:",
+      "\"Kastamonu Müzesi bahçesinde 1370 tarihli Mahmut Bey'in oğlu Mehmet Bey'e ait olan bir mezar taşının bulunuyor olması, burada daha farklı çalışmalar yapmamızı gerektiriyordu. Mahmutbey Camisi'nin hazire ve bahçesinde yaklaşık 3 bin metrekare alanda 9 ünitede jeoradar çalışması yaptık. Elektromanyetik yansımaların belli alanlarda oldukça yoğun olduğu, gerek arkeolojik gerek mimari gerekse de duvar kalıntıları olduğunu gözlemledik. Sadece mezar anıtı ve türbe değil, aynı zamanda tarihi mezar taşlarının da bugün toprak altında olduğunu biliyoruz.\"",
+      "Bölgenin Candaroğulları döneminde önemli bir askeri ve idari merkez olduğuna işaret eden Azizsoy, \"Yaklaşık 2 yıldır yürüttüğümüz çalışmaların somut meyvesini alabilmek için, jeoradar çalışmasının raporundan da hareketle etraf parsellerde kurtarma kazısı gerçekleştirmek elzemdir. Bu durum şimdiye kadar hiçbir tarihi kaynakta yazmayan arkeolojik araştırmayla köyün yerleşim tarihine ışık tutacağı gibi Candaroğulları döneminin özellikle Mahmut Bey'in şehzadelik döneminde böyle bir cuma camisi yaptıracak otoriteye sahip olduğunu gösterecektir. Kazı sonuçları ayrıca Candaroğulları Beyliği ile ilgili tarihi ipuçları verecektir.\" ifadelerini kullandı.",
+      "Azizsoy, sürecin hızlı şekilde ilerlemesine katkı sağlayan eski Kültür ve Turizm Müdürü Mehmet Kerem Seven, Kastamonu Müze Müdürü Kale ve Kuzey Anadolu Kalkınma Ajansı yetkililerine teşekkür etti."
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "MAHMUTBEY CAMISI",
+      "ARKEOLOJI",
+      "KASTAMONU"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/kultur/unesco-listesindeki-mahmutbey-camisinin-bahcesinde-jeoradar-calismasi-yapildi/4171550",
+      "image": "/img/unesco-listesindeki-mahmutbey-camisi-nin-bah-esinde-jeoradar-1nvhhg.jpg"
+    },
+    "publishedAt": "2026-12-26T08:13:18.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "1nly3yp",
+    "rawTitle": "UNESCO listesindeki Mahmutbey Camisi'nin bahçesinde jeoradar çalışması yapıldı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
     "id": "n_1cy6334_my48lcgb",
     "slug": "take-two-interactive-den-surpriz-marka-basvurusu-sixm-nedir-qj604p",
     "title": "Take-Two ınteractive'den sürpriz marka başvurusu: SixM nedir?",
@@ -803,6 +1869,40 @@
     "lang": "tr"
   },
   {
+    "id": "n_ptxui3_my4pfkon",
+    "slug": "epic-games-store-yilbasi-kampanyasinda-deathloop-oyununu-ucretsiz-verdi-d0spqh",
+    "title": "Epic games store yılbaşı kampanyasında deathloop oyununu ücretsiz verdi",
+    "excerpt": "Epic Games Store, gelenekselleşen yılbaşı hediyelerine devam ediyor. Arkane Lyon imzalı ödüllü nişancı oyunu DEATHLOOP, platformda kısa süreliğine ücretsiz oldu.",
+    "body": [
+      "Epic Games Store, oyun hediyelerine hız kesmeden devam ediyor. Şirketin ücretsiz olarak verdiği son oyun “DEATHLOOP” oldu. Yapım için resmi olarak şu açıklama yapıldı: “DEATHLOOP, Dishonored serisinin arkasındaki ödüllü stüdyo Arkane Lyon imzalı yeni nesil bir birinci şahıs nişancı oyunu. DEATHLOOP’ta, Blackreef Adası’nda aynı günü sonsuza dek tekrar etmeye mahkum olan iki rakip suikastçı var.",
+      "Colt olarak kaçmak için tek şansınız gün sıfırlanmadan önce sekiz ana hedefi ortadan kaldırarak döngüyü sona erdirmek. Her döngüden yeni şeyler öğrenin; farklı yollar deneyin, bilgi toplayın, yeni silahlar ve yetenekler bulun. Döngüyü kırmak için ne gerekiyorsa yapın. Her yeni döngü, işleri değiştirmek için yeni bir fırsat anlamına geliyor. Her denemede öğrendiğiniz bilgileri kullanarak oyun stilinizi değiştirin.",
+      "İsterseniz dikkat çekmeden birer birer hedeflerinizi öldürün, isterseniz kavgaya bodoslama dalın ve mermiler havada uçuşsun. Her döngüde yeni sırlar öğrenecek, hem hedefleriniz hem de Blackreef Adası hakkında bilgi toplayacak ve cephaneliğinizi genişleteceksiniz. Bir dizi dünya dışı yeteneğe ve silah seçeneğine sahip olacak ve bu araçları çarpıcı oldukları kadar yıkıcı da olan çatışmalarda kullanacaksınız.",
+      "Avcıyla avının karşı karşıya geldiği bu ölümcül oyunda hayatta kalmak için sahip olduklarınızı akıllıca kullanın.”"
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "EPIC GAMES",
+      "DEATHLOOP",
+      "BILGISAYAR OYUNU"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/epic-games-store-yeni-oyun-hediyesini-duyurdu-25-aralik/",
+      "image": "/img/epic-games-store-yeni-oyun-hediyesini-duyurdu-25-aral-k-f5a5tb.jpg"
+    },
+    "publishedAt": "2026-12-26T06:38:30.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "d0spqh",
+    "rawTitle": "Epic Games Store, yeni oyun hediyesini duyurdu [25 Aralık]",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
     "id": "n_1y1pkvy_my48lcg3",
     "slug": "esmahan-devran-inci-den-mek-n-ve-hafiza-odakli-dokuz-oyku-yer-i-zi-1u38ma",
     "title": "Esmahan Devran inci'den mekân ve hafıza odaklı dokuz öykü: yer İzi",
@@ -970,6 +2070,60 @@
     "lang": "tr"
   },
   {
+    "id": "n_m4s541_my4pfkot",
+    "slug": "i-ngiltere-de-12-yasindaki-kiz-sahilde-700-bin-yillik-mamut-disi-buldu-21om7j",
+    "title": "İngiltere'de 12 yaşındaki kız sahilde 700 bin yıllık mamut dişi buldu",
+    "excerpt": "Suffolk sahilinde yürüyüş yaparken fosil bulan 12 yaşındaki Jess Davey'in keşfettiği dişin yaklaşık 700.000 yıllık bir bozkır mamutuna ait olduğu bilimsel analizlerle kanıtlandı.",
+    "body": [
+      "12 yaşındaki kız öğrenci, İngiltere sahilinde 700.000 yıllık mamut fosili buldu",
+      "İngiltere’de 12 yaşındaki bir kızın sahilde bulduğu fosil dişin, yaklaşık 700.000 yıllık bir bozkır mamutuna ait olabileceği anlaşıldı.",
+      "East Anglia Üniversitesi’nde yapılan analize göre, Suffolk’ta bir öğrencinin sahilde bulduğu fosilleşmiş diş büyük olasılıkla tarihöncesi bir bozkır mamutuna ait çıktı. Fosil, Suffolk’un Halesworth kasabasında yaşayan 12 yaşındaki Jess Davey tarafından Southwold yakınlarındaki Covehithe’de bulundu.",
+      "Kemik uzmanı, evrimsel biyoloji ve bilim iletişimi profesörü Ben Garrod, ilk başta dişin bir mamuta ait olduğundan şüphelendi ve daha yakından incelemek için Jess ile ailesini dişi üniversiteye getirmeye davet etti.",
+      "Laboratuvar analizinden sonra örneğin büyük olasılıkla eski dünyanın devlerinden birine, bir bozkır mamutuna ait olduğu belirlendi.",
+      "Jess o sırada tam olarak ne bulduğundan emin değildi ama ilk fosilini 7 yaşında bulduğu için bunun özel bir şey olduğunu sezmişti. Jess, “Sahile gittiğimde hep fosil ararım. Bunu gördüğümde ilginç bir şey olduğunu düşündüm. Sonra ön yüzündeki havalı desenleri gördüm ve tam olarak ne olduğunu bilmeden onu sakladım” diyor.",
+      "Jess biraz araştırma yaptıktan sonra, buluntunun sıradan olmayabileceğinden şüphelenmeye başladı. Bunun üzerine babası, dişin ne olduğunu belirlemeye yardımcı olabilecek uzmanlar aramaya başladı ve Garrod ile iletişime geçti.",
+      "Garrod, dişteki sırtların onun bir mamuta, büyük olasılıkla ünlü yünlü mamutun atası olan bir bozkır mamutuna ait olduğuna işaret ettiğini doğruladı. Garrod, daha kesin bir yanıt alabilmek için bilimsel uzmanlığa başvurdu.",
+      "Diş, kıdemli araştırma görevlisi Jean-Charles (Johnny) de Coriolis tarafından analiz edildi. De Coriolis genetik malzemeyi özenle çıkardı ve gelişmiş DNA yöntemleriyle inceledi.",
+      "De Coriolis, “Jess’in mamut dişi gibi bir fosilden antik DNA analiz ettiğimizde, yüz binlerce yıldır yavaş yavaş parçalanan genetik malzemeyi geri kazanmaya çalışıyoruz. Dişler, bakılacak en iyi yerlerden biri, çünkü yoğun yapıları küçük DNA parçalarını korumaya yardımcı oluyor. Son derece hassas dizileme teknolojisini kullanarak bu küçük parçaları okuyabiliyor ve soyu tükenmiş türlerin bilinen genetik profilleriyle karşılaştırabiliyoruz” diyor.",
+      "Antik DNA son derece hassas ve zamanla bozulur. Deniz suyu da dahil olmak üzere suya maruz kalmak bu süreci hızlandırabilir. Buna rağmen de Coriolis fosilden bir miktar malzeme çıkarmayı başardı.",
+      "De Coriolis, “Kaya gibi görünen bir fosilden herhangi bir genetik malzeme çıkarabilmek harika bir başarıydı ve kendimi Jurassic Park’taki çılgın bir bilim insanı gibi hissettim! Mamut ve fil DNA’sını çoğaltmaya çalıştım. Bu, örneklerin dışarıdan gelen DNA ile kirlenmediğini gösterecekti ama ne yazık ki kullanabildiğimiz yöntemlerle elde edilen sonuçlar biraz belirsiz çıktı” diyor.",
+      "De Coriolis, “Bunların hepsi aslında beklenen şeyler. Antik DNA’yı bulmak çok zor ve ucuz yöntemlerle miktarını belirlemek de zor. Zamanın ve çevrenin etkisiyle o kadar parçalanmış ve değişmiş ki yaygın tekniklerin çoğu bu konuda zorlanıyor” diye ekliyor.",
+      "Neyse ki dişi tanımlamanın tek yolu DNA analizi değil. Garrod’un uzmanlığı, bağlamı ortaya koymakta belirleyici oldu.",
+      "Garrod, “Biraz lastik bir çizmenin tabanının bıraktığı ize benzeyen sırtlar, bunun fillerden ya da onların akrabalarından birine ait bir diş olduğuna dair açık bir ipucu. Elbette kıyılarımızda pek fazla filin dolaştığını görmüyoruz ama burada mamutlar vardı ve fosilleri sıklıkla kuzey Norfolk civarında bulunuyor” diyor.",
+      "Garrod, “En çok yünlü mamut ve bozkır mamutu fosilleri görüyoruz ve bu fosil bir bozkır mamutuna ait gibi görünüyor. Yaşı konusunda ise bölgemizdeki bozkır mamutu fosilleri genellikle daha eski olanlar ve çoğunlukla yaklaşık 700.000 yıllık” diye ekliyor.",
+      "Jess, uzman Ben Garrod ile birlikte fosil hakkında konuşuyor. Bozkır mamutu (Mammuthus trogontherii), şimdiye kadar yaşamış en büyük mamut türleri arasındaydı.",
+      "BBC’nin “Secrets of Bones” belgeseli de dahil televizyon çalışmalarıyla tanınan Garrod, Jess’in buluntusunu yıllarca güvenle saklayabilmesi için önerilerde de bulundu. Garrod, “Kum ya da toz parçalarını temizlemek için dişi ılık suyla nazikçe fırçalayın. Ardından dişi giderek daha seyreltik hale getirilmiş PVA tutkalı ve su karışımlarına tekrar tekrar daldırın ve her katmandan sonra kurumasını bekleyin. Bu işlem, ince tutkalın fosilin derinlerine işlemesine yardımcı olur ve fosili güçlendirerek daha uzun dayanmasını ve parçalanmamasını sağlar” diyor.",
+      "## Eski East Anglia’nın bir devi",
+      "Bozkır mamutu (Mammuthus trogontherii), bilinen en büyük mamut türlerinden biriydi. Omuz yüksekliği genellikle yaklaşık 4 metreydi. Bu da onu bugünkü Afrika filinden bile daha büyük yapıyordu.",
+      "Bu türün şimdiye kadar bulunmuş en eksiksiz iskeleti de East Anglia’da, 1990’da West Runton’da bulunmuştu.",
+      "Bu devasa hayvanlar 1,7 milyon ile 200.000 yıl önce arasında yaşadı. Mamutların yaşadığı dönemde East Anglia tekrarlanan ısınma ve soğuma döngüleri yaşadı. Bu da açık otlaklardan, seyrek ormanlardan ve nehir ovalarından oluşan, sürekli değişen bir çevre yarattı.",
+      "Bozkır mamutları bu ortamı sırtlanlar, ayılar, kılıç dişli kediler, dev geyikler ve diğer Buzul Çağı hayvanlarıyla paylaşıyordu.",
+      "Jess’in bulduğu gibi azı dişlerinde genellikle 18-22 mine plakası bulunuyordu. Bu da onları, besin olarak güvendikleri sert otları öğütmeye son derece uygun hale getiriyordu."
+    ],
+    "category": "bilim",
+    "tags": [
+      "MAMUT FOSILI",
+      "ARKEOLOJI",
+      "BILIM"
+    ],
+    "source": {
+      "name": "Arkeofili",
+      "url": "https://arkeofili.com/12-yasindaki-kiz-sahilde-bozkir-mamutu-disi-buldu/",
+      "image": "https://arkeofili.com/wp-content/uploads/2026/12/stepmamu2-300x200.jpg"
+    },
+    "publishedAt": "2026-12-26T05:58:10.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "21om7j",
+    "rawTitle": "12 Yaşındaki Kız Sahilde Bozkır Mamutu Dişi Buldu",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
     "id": "f_nkbgye_my48nkjj",
     "slug": "hbo-nun-yeni-harry-potter-dizisi-elestirmenleri-ikiye-boldu--nkbgye",
     "title": "HBO'nun Yeni Harry Potter Dizisi Eleştirmenleri İkiye Böldü: 'Büyüleyici' mi Yoksa 'Para Tuzağı' mı?",
@@ -1012,6 +2166,48 @@
     "rawTitle": "HBO’s ‘Harry Potter’ Series Splits Critics: It’s Either ‘Spellbinding’ or a ‘Cash Grab,’ as Reviewers Grapple with J.K. Rowling’s Anti-Trans Views",
     "status": "published",
     "lang": "en"
+  },
+  {
+    "id": "n_tgjnal_my4pfkoz",
+    "slug": "tgc-nin-duzenledigi-ey-ozgurluk-sergisi-basin-muzesi-nde-ziyaretcilerini-195l5p",
+    "title": "TGC'nin düzenlediği 'Ey özgürlük!' sergisi basın müzesi'nde ziyaretçilerini bekliyor",
+    "excerpt": "Türkiye Gazeteciler Cemiyeti'nin ev sahipliğinde gerçekleştirilen 'Ey Özgürlük' sergisi, 40 sanatçının eserleri ve gazetecilere adanan Hafıza Duvarı ile 22 Ocak'a kadar Basın Müzesi'nde görülebilecek.",
+    "body": [
+      "TGC'nin düzenlediği sergi 22 Ocak'a kadar Basın Müzesi'nde: Ey özgürlük!",
+      "Türkiye Gazeteciler Cemiyeti’nin düzenlediği “Ey Özgürlük” sergisi beşinci kez sanatseverlerle buluştu. 40 sanatçının eserlerinin yer aldığı sergide, öldürülen ve direnen gazetecilere adanan “Hafıza Duvarı” da ziyaretçilerin ilgisine sunuldu.",
+      "Türkiye Gazeteciler Cemiyeti’nin (TGC) düzenlediği “Türkiye’de Basın ve Düşünceyi İfade Özgürlüğü Görsel Sanatlar-#Eyözgürlük” sergisinin beşincisi önceki gün sanatseverlerle buluştu.",
+      "Koordinatörlüğünü TGC Genel Sekreteri Sibel Güneş’in yaptığı, küratörlüğünü Fatma Batukan Belge’nin üstlendiği, gazetemizin kültür sanat editörü Öznur Oğraş Çolak’ın Aybeniz Ece Uçan, Cihan Oğuz ve Esin Yolçınar ve Fatma Batukan Belge ile birlikte yer aldığı TGC Kültür Sanat Komisyonu tarafından hazırlanan sergide 40 sanatçının, gazetecinin resim, seramik, heykel, fotoğraf, karikatür ve kolajdan oluşan eserleri sergileniyor.",
+      "Gazetemizin foto muhabiri Vedat Arık’ın fotoğrafları, çizerlerimiz Zafer Temoçin ve Kamil Masaracı’nın karikatürleri ile birlikte, proje tasarımını Öznur Oğraş Çolak, tasarımını ise Müge Kaygusuz’un yaptığı, öldürülen ve direnen gazetecilere atıfta bulunulan “Hafıza Duvarı” yapıtı da sergide yer alıyor.",
+      "22 Ocak 2027’ye kadar görülebilecek sergide ayrıca Ali Öz, Fatma Batukan Belge, İsmet Arslan, Kaan Sağanak, Mehmet Aksoy, Nurdan Yılmaz Arslan, Turhan Selçuk gibi isimlerin de yapıtları ziyaretçilerini bekliyor.",
+      "Serginin açılışında konuşan TGC Başkanı Vahap Munyar, gazetecilerin haberlerini özgürce yapabildiği, düşüncelerini herhangi bir baskı altında kalmadan açıklayabildiği, toplumun doğru bilgiye ulaşabildiği bir ülkenin önemine inandıklarını belirterek “Basın özgürlüğü yalnızca gazetecileri ilgilendiren bir konu değil. Gazetecinin özgür olmadığı bir yerde toplumun haber alma hakkı da eksik kalır. Farklı düşüncelerin duyulamadığı, soruların sorulamadığı bir ortamda sağlıklı bir toplumsal yaşamdan söz etmek de mümkün olmaz” dedi.",
+      "Munyar, “Ey Özgürlük sergisini bu nedenle önemsiyoruz. Sanatın diliyle özgürlüğü konuşmak, yaşananlara dikkat çekmek ve unutmamamız gerekenleri yeniden hatırlatmak istiyoruz. Gazetecilerin yaşadıklarını unutmamak, onların mücadelesini gelecek kuşaklara aktarmak hepimizin sorumluluğu” diye ekledi.",
+      "TGC Genel Sekreteri Güneş, halkın haber alma, gerçekleri öğrenme, doğru haber alma hakkı olan basın özgürlüğünün önündeki engellerin ülkede yaşayan her yurttaşı olumsuz etkilediğini belirterek “Sergiyi açtığımız bugün de tutuklu tüm gazetecilerin özgür bırakılması talebimizi tekrarlıyoruz” ifadelerini kullandı.",
+      "Serginin küratörlüğünü de üstlenen TGC Kültür Sanat Komisyonu Belge de serginin erişim engeli, yayın durdurma, gözaltı ve tutuklulukla eli kolu bağlanan, bu ağır koşullarda hâlâ mesleğini yapmaya çalışan gazetecilerin emeğini görünür kılmaya odaklandığını söyleyerek “Bu bir toplumsal dayanışma sergisi. Gazetecilerin sesleri boğulduğu zaman gerçekleri kim dile getirecek? O sesi boğulan gazeteciler adına ses vermek üzere biz bu sergiyi yapıyoruz” dedi.",
+      "Sergiye katılan sanatçılardan heykeltıraş Mehmet Aksoy ile seramik sanatçısı Nurdan Yılmaz Arslan, Basın Müzesi’ne eser bağışladı. Arslan’ın plaketini TGC Başkanı Munyar verdi.",
+      "Serginin açılışında İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuvarı Müzik Teorisi Bölümü’nden Yağmur Sarıhan ve İstanbul Üniversitesi Devlet Konservatuvarı’ndan Ece Naz Durmuş, tam flüt ve çello ile müzik dinletisi sundu."
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "TGC",
+      "SERGI",
+      "BASIN OZGURLUGU"
+    ],
+    "source": {
+      "name": "Cumhuriyet Kültür",
+      "url": "https://www.cumhuriyet.com.tr/kultur-sanat/tgc-nin-duzenledigi-sergi-22-ocak-a-kadar-basin-muzesi-nde-ey-ozgurluk-2568162",
+      "image": "/img/tgc-nin-d-zenledi-i-sergi-22-ocak-a-kadar-bas-n-m-zesi-nde-e-17blzk.jpg"
+    },
+    "publishedAt": "2026-12-26T01:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 8.7,
+    "dedupeKey": "195l5pt",
+    "rawTitle": "TGC'nin düzenlediği sergi 22 Ocak'a kadar Basın Müzesi'nde: Ey özgürlük!",
+    "status": "published",
+    "lang": "tr"
   },
   {
     "id": "f_ndxbzz_my3pxqmt",
@@ -2337,6 +3533,49 @@
     "lang": "tr"
   },
   {
+    "id": "f_84zh5m_my4pggix",
+    "slug": "hbo-nun-harry-potter-dizisi-kadrosu-hogwarts-ta-kim-kimdir-84zh5m",
+    "title": "HBO'nun Harry Potter Dizisi Kadrosu: Hogwarts'ta Kim Kimdir?",
+    "excerpt": "HBO'nun merakla beklenen Harry Potter uyarlaması ile Hogwarts'a geri dönme zamanı geldi. J.K. Rowling'in fantastik kitap serisini yeniden hayata geçiren yapım, Noel'de izleyiciyle buluşuyor.",
+    "body": [
+      "‘Harry Potter’ TV Show Cast Guide: Who’s Who in Hogwarts?",
+      "HBO'nun büyük bir merakla beklenen 'Harry Potter' televizyon uyarlamasıyla nihayet Hogwarts'a geri dönme zamanı geldi.",
+      "Noel'de iki bölümle prömiyer yapacak ve ardından her Pazar yeni bölümleri yayınlanacak olan HBO dizisi, J.K. Rowling'in hit fantastik kitap serisini küçük ekran için yeniden hayata geçiriyor. Dizi, ilk film olan 'Harry Potter ve Felsefe Taşı'nın sinemalarda vizyona girmesinden ve dünyaya Daniel Radcliffe, Emma Watson ve Rupert Grint'i Harry, Hermione ve Ron olarak tanıtmasından 25 yıl sonra geliyor. Şimdi bu roller genç oyuncular Dominic McLaughlin, Arabella Stanton ve Alastair Stout tarafından canlandırılacak.",
+      "Dizinin ilk sezonu 'Felsefe Taşı'nı takip ederken, sonraki her sezon bir kitabı konu alacak. HBO, Harry'yi oynamak için 32.000'den fazla çocuk oyuncu için seçmeler düzenledi ve baş yapımcı Mark Mylod ile casting ekibi, uzun süreç boyunca günde 500-1000 seçme kaseti inceledi.",
+      "Dizide ayrıca Albus Dumbledore rolünde John Lithgow; Profesör Severus Snape rolünde Paapa Essiedu; Profesör Minerva McGonagall rolünde Janet McTeer; Rubeus Hagrid rolünde Nick Frost; Harry'nin Teyzesi Petunia ve Eniştesi Vernon Dursley rolünde Bel Powley ile Daniel Rigby; Hogwarts kapıcısı Argus Filch rolünde Paul Whitehouse; Karanlık Sanatlara Karşı Savunma öğretmeni Quirinus Quirrell rolünde Luke Thallon; Molly Weasley rolünde Katherine Parkinson; Draco Malfoy rolünde Lox Pratt ve Lucius Malfoy rolünde Johnny Flynn yer alıyor.",
+      "Dizinin senaryosunu kaleme alan ve aynı zamanda yürütücü yapımcılığını üstlenen isim Francesca Gardiner. Mylod ise yürütücü yapımcı olarak görev yapmanın yanı sıra birden fazla bölümü yönetti. Projenin yürütücü yapımcıları arasında ayrıca yazar J.K. Rowling, Neil Blair, Brontë Film and TV'den Ruth Kenley-Letts ve Heyday Films'ten David Heyman yer alıyor.",
+      "Büyücülük Dünyası'nda görünen daha pek çok büyücü, cadı ve sihirli yaratık bulunuyor. 1. sezonun tam oyuncu kadrosunu aşağıda görebilirsiniz.",
+      "Quentin Tarantino ve Sacha Baron Cohen, 'The Popinjay Cavalier' Prova Görüntülerinde Şirket Portresi İçin Poz Veriyor (ÖZEL)",
+      "'Cliff Booth' İlk Tepkileri: Brad Pitt'in Devam Filmi Hollywood'a Bir 'Aşk Mektubu'",
+      "Tarantino, 'Soysuzlar Çetesi'nden Mélanie Laurent'ı Masadakini 'Kötü' Okuması Nedeniyle Kovdu ve Isabelle Huppert'ı Gelmediği İçin Kadrodan Çıkardı: 'Size Borcum Yok'",
+      "Quentin Tarantino'nun Sacha Baron Cohen'in Başrolünü Paylaştığı 'The Popinjay Cavalier' Oyunu, West End Gösterimi Uzatılırken Tam Kadrosunu Açıkladı",
+      "Quentin Tarantino 10. Filmini Yönettikten Sonra Emekliliği Yeniden Düşünüyor: 'Yaşlı Adam Filmleri' Yapmak Artık O Kadar Kötü Bir Fikir Gibi Görünmüyor"
+    ],
+    "category": "yabanci-dizi",
+    "tags": [
+      "Variety TV",
+      "Harry Potter",
+      "Yabancı Dizi",
+      "HBO"
+    ],
+    "source": {
+      "name": "Variety TV",
+      "url": "https://variety.com/lists/harry-potter-tv-show-cast-characters/",
+      "image": "/img/harry-potter-tv-show-cast-guide-who-s-who-in-hogwarts-nz90na.jpg"
+    },
+    "publishedAt": "2026-12-25T15:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:84zh5m",
+    "rawTitle": "‘Harry Potter’ TV Show Cast Guide: Who’s Who in Hogwarts?",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "n_1k3sr3f_my3pxaco",
     "slug": "otomatik-vites-araclarda-sanzimani-korumak-icin-el-freni-nasil-kullanilm-a400yj",
     "title": "Otomatik vites araçlarda şanzımanı korumak için el freni nasıl kullanılmalıdır?",
@@ -2468,6 +3707,49 @@
     "rawTitle": "Nvidia’nın yapay zeka çipleri \"hurda\" olarak gösterilip Çin'e sokuldu",
     "status": "published",
     "lang": "tr"
+  },
+  {
+    "id": "f_ht6pvs_my4pggix",
+    "slug": "lukas-dhont-un-birinci-dunya-savasi-askerleri-arasindaki-ask-ht6pvs",
+    "title": "Lukas Dhont'un Birinci Dünya Savaşı Askerleri Arasındaki Aşkı Konu Alan Filmi",
+    "excerpt": "Girl ve Close yönetmeninin kuçar baskı ve acı temalı bu yeni filmi, savaş alanından yatak odasına kadar büyüleyici anlar sunuyor. Yapım, her ne kadar biraz mesafeli olsa da görsel diliyle dikkat çekiyor.",
+    "body": [
+      "Editörün Notu: Bu inceleme ilk olarak 2026 Cannes Film Festivali sırasında yayınlanmıştır. 'Coward', 25 Aralık'tan itibaren MUBI'de gösterime giriyor.",
+      "Belçikalı film yapımcısı, tematik olarak kitaba dayalı ancak görsel açıdan çarpıcı üçüncü uzun metrajlı filmi 'Coward'da, savaş alanının vahşeti ile askerler arasındaki şefkat ve yumuşaklığı ustalıkla harmanlıyor. Birinci Dünya Savaşı Belçika cephesinde birbirine aşık olan ve savaş şiddetinin aslında onların birbirine olan çekimini sağlayan ve koruyan unsur olduğunu keşfeden yakışıklı askerleri canlandıran yeni isimler Valentin Campagne ve Emmanuel Macchia başrolleri paylaşıyor.",
+      "'King' İncelemesi: Siddharth Anand'dan Yine Durmaksızın Aksiyon",
+      "'Avengers: Doomsday' Noel Gişesinde Ne Kadar Düşecek?",
+      "Dhont'un ilk filmi trans hikayesi 'Girl', cinsiyet disforisini delmenin bir yöntemi olarak kendinden yaralanmayı cesurca tasviri nedeniyle birçok kişiyi rahatsız etmişti; Cannes ödüllü devam filmi 'Close' ise homofobinin tetiklediği ergen intiharını konu alan kutlanan ancak yapışkan bir şekilde manipülatif bir dramaydı. 'Coward', gizli queer arzusu hakkındaki o önceki filmin inceliği olmaksızın 'Carol'u yeniden yapmaya çalışan 'mutlu' bir sonla son düzlüğünde duygusal bir hile yapsa da, Dhont ilk kez oyunculuk yapan isimleri hevesli (ancak muhtemelen daha genç) bir LGBTQ kitlesine ulaştıracak etkileyici performanslara yönlendiriyor.",
+      "'Coward', yetişkin bir duyarlılık ve hassasiyetle yapılmış bir genç yetişkin (YA) savaş zamanı romantizmi, aynı zamanda Dhont'un bundan böyle queer acı ve baskı hikayelerinden uzaklaşması gerektiğinin bir göstergesidir. Bize bilmediğimiz bir şey söyleyin.",
+      "1916'da, Birinci Dünya Savaşı'nın batı cephesinde, gösterişli Francis (Valentin Campagne), piyadeleri arasında çok da neşeli olmayan bir dışlanmışlar grubuna, yoldaşlarını eğlendirmek ve moralini yükseltmekle görevli askerlere liderlik eder. Bu durumda, savaş alanından savaş alanına geçtikçe kılık değiştiren askerlerden oluşan bir tiyatro topluluğu oluşturmak söz konusudur; bu rol, moralleri yüksek tutmada neredeyse gerçek çatışma kadar etkili hale gelmiştir. İçine kapanık, eterik güzellikteki Pierre (Emmanuel Macchia), topluluğun dünyasına çekilir ve Francis'in gösterişli tiyatrosundan, elbiseler ve makyaj içinde kendini ne kadar rahat hissettiğinden etkilenir. (Aslında Francis o kadar gösterişli ki, 2026 Amerika'sı değil de 1900'lerin başı Avrupa'sı olmasa ordunun içine nasıl girdiği şaşırtıcıdır.)",
+      "Francis'in performanslarındaki yakınlıkları sayesinde çiçek açmasına izin verilen bir çekimle, o ve Pierre gizli aşıklar haline gelirler. Başka bir sarsıcı çatışma sekansı sırasında dehşete kapılan Pierre, savaş alanından uzaklaşmak ve hastaneye kaldırılmak üzere olan yaralı Francis'in yanında olmak için o kadar çaresizdir ki elini bir süngüyle bıçaklar. Bu onlara gizlice birlikte geçirecekleri birkaç gece kazandırır; ikisi de gerjindir ama Pierre bunu daha önce yapmış görünmektedir.",
+      "Görüntü yönetmeni Frank van den Eeden, ilk aşkın gölgelerde geçen dağınık, beceriksiz başlangıcını, bazı sevgiler beslemeye başladığınız diğer askerlerin törensizce havaya uçurulduğu savaş alanına uyguladığı liriklik ve yoğunlukla yakalıyor. Savaşın katliamı ve patlamaların ardından gelen yıkım, filmin samimi sahnelerinin duyusallığıyla sarsıcı bir tezat oluşturuyor, ancak savaş sahnelerinde tanıdık gelmeyen hiçbir şey yok, bu da 'Coward'ın siperlerin içinde uzatılmış hissettirmesine neden olabiliyor.",
+      "Francis ve Pierre geceleri kapalı kapılar ardında birbirlerine fısıldamaya, tarafsız bir ülkeye kaçıp kaçmamayı planlamaya başlarlar. Ama bu nasıl işleyecek? Savaş dışında birbirlerini özgürce sevebilecekleri hiçbir yer yokmuş gibi görünüyor. Ancak Francis ve grubunun eğlendirmekle görevlendirildiği üst rütbeli adamların, erkeklerin kadın kılığında giyinip kadınsı davranmalarından rahatsız olmasıyla burada da bolca homofobi var. Siyasi revü şovlarının kendileri çok etkileyici değil, ancak Dhont onlara öyleymiş gibi davranıyor, böylece gördüğünüz şeylere inanıyorsunuz.",
+      "Bir savaş filmi olarak 'Coward' özellikle benzersiz değil. Bir queer romantizm olarak da öyle değil. Ancak düzcinsel (heteroseksüel) kaç tane savaş zamanı aşk hikayesi gördük? Bu, Dhont'un son iki filmi kadar gürültü koparması muhtemel olmayan yasak bir ilişkinin oldukça mesafeli ve saygılı bir masalı. Ancak bu durumda, bu aslında onun lehine çalışmalıdır.",
+      "'Coward' prömiyerini 2026 Cannes Film Festivali'nde yaptı. MUBI, filmi 25 Aralık'tan itibaren sinemalarda vizyona sokuyor."
+    ],
+    "category": "sinema",
+    "tags": [
+      "IndieWire",
+      "Sinema",
+      "Kültür Sanat",
+      "Film İncelemesi"
+    ],
+    "source": {
+      "name": "IndieWire",
+      "url": "https://www.indiewire.com/criticism/movies/coward-review-lukas-dhont-1235195618/",
+      "image": "/img/coward-review-lukas-dhont-s-study-of-the-gay-yearning-betwee-8y41pq.png"
+    },
+    "publishedAt": "2026-12-25T14:02:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:ht6pvs",
+    "rawTitle": "‘Coward’ Review: Lukas Dhont’s Study of the Gay Yearning Between Beautiful WWI Soldiers Is His Best Film Yet",
+    "status": "published",
+    "lang": "en"
   },
   {
     "id": "f_zjdib_my3py8mg",
@@ -18597,6 +19879,43 @@
     "lang": "tr"
   },
   {
+    "id": "f_c2gg78_my4pg4mt",
+    "slug": "nasa-uzay-istasyonundaki-termal-sorun-nedeniyle-acil-uzay-yu-c2gg78",
+    "title": "NASA uzay istasyonundaki termal sorun nedeniyle acil uzay yürüyüşleri planlıyor",
+    "excerpt": "Tarihsel olarak NASA, soğutma sistemiyle ilgili sorunları çözmek için hızla harekete geçmiştir.",
+    "body": [
+      "Uluslararası Uzay İstasyonu'ndaki astronotlar, tesisin sıcaklığını düzenleyen iki temel soğutma döngüsünden birini eski haline getirmek için önümüzdeki hafta yörüngede iki -muhtemelen üç- acil uzay yürüyüşü gerçekleştirecek.",
+      "B Döngüsü beklenmedik bir şekilde Pazartesi günü çalışmayı durdurdu. Salı öğleden sonra yayınlanan bir güncellemede NASA, istasyondaki astronotların güvende olduğunu ve tesisin çalışır durumda kaldığını vurguladı çünkü diğer harici amonyak soğutma döngüsü A Döngüsü düzgün bir şekilde çalışıyor. Teorik olarak Uluslararası Uzay İstasyonu, geri kalan soğutma döngüsü ve desteklediği kritik sistemler çalışmaya devam ettiği sürece haftalarca hatta aylarca bu azaltılmış konfigürasyonda çalışmaya devam edebilir.",
+      "Ancak tarihsel olarak NASA, soğutma sistemi sorunlarını çözmek için hızlı bir şekilde hareket etmiştir. Bir NASA belgesine göre, istasyondan ısıyı uzaklaştırma yeteneği olmadan, en acil sorunlardan biri elektrik dağıtım ekipmanının aşırı ısınmaya başlaması ve bunun da kademeli güç kesintilerine yol açması olacaktır.",
+      "2018 tarihli bir kitapta, \"Eğer diğer döngü arızalansın ya da soğuttuğu yedek ekipmanlardan herhangi biri bozulursa, istasyon mürettebatı desteklemek için artık uygun olmaz\" denmektedir.",
+      "İstasyon tarihatında daha önce iki kez NASA, iki ana harici soğutma döngüsünden birindeki arızalı bir pompalama modülünü değiştirmek zorunda kalmıştı. 2010 yılında A Döngüsü'ndeki amonyak pompası arızalanarak elektriksel aşırı akım olayını tetikledi. 2013 yılında pompa A Döngüsü için amonyağı dolaştırmaya devam edebilse de dahili bir valf arızası amonyağın sıcaklığının kontrol edilemediği anlamına geliyordu. Her iki durumda da NASA, pompa modülünü değiştirmek için 16 gün içinde bir dizi uzay yürüyüşü gerçekleştirdi.",
+      "Bunlar, 780 pound (354 kg) ağırlığındaki büyük buzdolapları ebadında, oldukça büyük ekipman parçalarıdır. Pompa modülü pompayı, akış kontrol vanasını, bir akümülatörü ve diğer ekipmanları içerir. Uzay Mekiği emekliye ayrılmadan önce NASA, istasyonun dışında bir avuç yedek modülü önceden konumlandırmak için uzay aracının büyük yük bölmesini kullanmıştı. Ars, şu anda iki veya üç yedek pompa modülünün mevcut olduğuna inanıyor ancak NASA bunu henüz doğrulamadı."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "Ars Technica",
+      "NASA",
+      "Uzay",
+      "Teknoloji"
+    ],
+    "source": {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "image": "/img/nasa-schedules-emergency-spacewalks-for-space-station-due-to-8kkkic.jpg"
+    },
+    "publishedAt": "2026-12-22T23:14:44.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:c2gg78",
+    "rawTitle": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "n_1p3g6sr_my0mc02b",
     "slug": "81-ulkede-zirveye-yerlesen-iskandinav-polisiye-fenomeninin-gelecegi-hakk-1bserm",
     "title": "81 ülkede zirveye yerleşen iskandinav polisiye fenomeninin geleceği hakkında karar verildi",
@@ -18657,6 +19976,84 @@
     "rawTitle": "İngiltere’de Cadılık Suçlamasıyla İdam Edilen Son Kişinin Bir Erkek Olduğu Ortaya Çıktı",
     "status": "published",
     "lang": "tr"
+  },
+  {
+    "id": "f_1b7gjrg_my4pggiv",
+    "slug": "spacex-teksas-batakliklarinda-roketciligin-kutsal-kasesini-e-1b7gjr",
+    "title": "SpaceX, Teksas Bataklıklarında Roketçiliğin Kutsal Kasesini Ele Geçirdi",
+    "excerpt": "Roketçiliğin kutsal kasesinin mücevherli ve altın kaplama olmadığı, aksine gümüş ve siyah renkte olduğu bir kez daha kanıtlandı. SpaceX, tamamen yeniden kullanılabilir roket inşa etme yönündeki onlarca yıllık arayışını başarıyla tamamladı.",
+    "body": [
+      "SpaceX'in parıl parıl parlayan paslanmaz çelik Starship'i, kuzey Meksika çöpleri üzerinde kavurucu hipersonik bir yeniden giriş yaptı, güney Teksas'ın kırsal çiftlik arazileri üzerinden kavis çizdi, ardından Meksika Körfezi üzerinden süzülerek salı günü ana üssüne döndü ve tamamen yeniden kullanılabilir bir roket inşa etme yönündeki onlarca yıllık arayışı tamamladı.",
+      "Salı günü saat 14:45'te (CDT) SpaceX fırlatma kulesindeki mekanik kollar veya 'yemek çubukları', ticari yolcu uçağı büyüklüğündeki Starship'i yakaladı. Geminin Teksas'taki Starbase'e dönüşü, 22.5 saatlik uçuşu tamamlayarak Dünya'nın 14 turunu attı ve 24 Starlink internet uydusu konuşlandırdı. Görev, pazartesi öğleden sonra aynı kule fırlatılan kusursuz bir fırlatışla başladı.",
+      "SpaceX daha önce de Starship'i yakalama başarısına imza atmıştı. 14 Kasım'da SpaceX'in önceki Starship uçuşu, bulut örtüsü arasından Starbase'e hayaletimsi bir dönüşle sona ermiş ve kule yakalamasıyla sonuçlanmıştı. Bu, bir uzay aracını alçak Dünya yörüngesinden doğrudan fırlatma pistine kurtaran ilk olaydı.",
+      "Starship'in 16. tam ölçekli uçuşu olan bu görev, bu deneyimin üzerine inşa edildi. Pazartesi günkü fırlatmadan birkaç dakika sonra, devasa Super Heavy itici gücü, Starship'i yörüngeye gönderdikten sonra uzayın sınırından fırlatma kulesine geri döndü. 23 katlı devasa itici güç, fırlatma pistinin yemek çubuğu kollarının kavrayışına indi; bu, neredeyse iki yıldaki ilk başarılı Super Heavy yakalamasıydı. Kasım ayındaki son uçuşunda Super Heavy itici gücü, iniş yanmasını kısaltabilecek düşük yakıt okuması nedeniyle pistten okyanusa iniş yapmaya yönlendirilmişti."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "Ars Technica",
+      "SpaceX",
+      "Uzay",
+      "Teknoloji"
+    ],
+    "source": {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "image": "/img/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflat-brg1fs.jpg"
+    },
+    "publishedAt": "2026-12-22T22:30:19.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1b7gjrg",
+    "rawTitle": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_1b7gjrg_my4pggiw",
+    "slug": "gokbilimciler-simdiye-kadar-gorulen-en-saf-galaksiyi-tesaduf-1b7gjr",
+    "title": "Gökbilimciler Şimdiye Kadar Görülen En Saf Galaksiyi Tesadüfen Keşfetti",
+    "excerpt": "Bilim insanları, Büyük Patlama'dan kalma neredeyse sadece hidrojen ve helyum içeren olağanüstü ilkel bir galaksiye rastladı. Bu beklenmedik keşif, ilk yıldızların nasıl oluştuğunun sırlarını açığa çıkarabilir.",
+    "body": [
+      "Gökbilimciler şimdiye kadar görülen en kimyasal olarak saf galaksiyi tesadüfen keşfetti",
+      "Astronom Araştırma Üniversiteleri Birliği (AURA)",
+      "Gökbilimciler, Büyük Patlama'dan kalma neredeyse yalnızca hidrojen ve helyum içeren olağanüstü ilkel bir galaksiye rastladılar. Bu beklenmedik keşif, ilk yıldızların nasıl oluştuğunun sırlarını açığa çıkarabilir ve genç Evren hakkındaki anlayışımızı yeniden şekillendirebilir.",
+      "Bu sanatçı çizimi, yeni keşfedilen ve uzak bir kuasarın (galaksinin merkezinde yer alan ve çevreleyen gazı aktif olarak besleyerek devasa miktarda enerji salan süper kütleli kara delik) önünde konumlanan UMP-DLA-1 galaksisini göstermektedir. Telif: Uluslararası Gemini Gözlemevi/NOIRLab/NSF/AURA/M. Garlick",
+      "Şili'deki Gemini South teleskopunu kullanan uluslararası bir gökbilimci ekibi, şimdiye kadar gözlemlenen en kimyasal olarak saf galaksiyi keşfetti. UMP-DLA-1 olarak bilinen bu küçük galaksi, neredeyse tamamen Büyük Patlama sırasında üretilen hidrojen ve helyumdan oluşuyor. Bu durum, bilim insanlarına son derece az miktarda daha ağır elementler içeren ortamlarda yıldızların nasıl oluştuğunu araştırmak için benzeri görülmemiş bir fırsat sunan, daha önce gözlemlenmemiş bir galaksi sınıfını temsil ediyor.",
+      "'Hepimiz yıldız tozuyuz' şeklindeki yaygın deyişin bilimde sağlam bir temeli vardır. Vücudumuzu oluşturan atomların çoğu, yıldızların içindeki nükleer reaksiyonlar yoluyla dövülmüştür. Ancak erken Evren çok farklıydı. Yıldızlar karbon, oksijen ve demir gibi yaşam için gerekli elementleri üretmeye başlamadan önce sıradan madde neredeyse tamamen hidrojen ve helyumdan ibaretti. Gökbilimciler toplu olarak helyumdan daha ağır elementleri 'metal' olarak adlandırırlar. Araştırmacılar, kozmik geçmişe yeterince derinlemesine bakarak bu ağır elementlerin neredeyse hiç bulunmadığı galaksilerle karşılaşmayı bekliyorlar.",
+      "Heidelberg Üniversitesi ve Max Planck Astronomi Enstitüsü'nden Sarah Bosman ile Max Planck Astronomi Enstitüsü'nden Frederick Davies'in ortaklaşa liderlik ettiği uluslararası bir araştırma ekibi, Şili'deki Gemini South teleskopunu kullanarak böyle bir galaksi buldu. Evrenin henüz 1,1 milyar yaşında olduğu dönemdeki haliyle gözlemlenen UMP-DLA-1, bir galakside şimdiye kadar ölçülen en düşük ağır element konsantrasyonuna sahip. Bu keşif, yıldız oluşumunu bu kadar kimyasal olarak ilkel koşullar altında doğrudan incelemek için ilk fırsatı sunuyor.",
+      "Gemini South, Uluslararası Gemini Gözlemevi'ni oluşturan iki teleskoptan biridir. NSF NOIRLab tarafından işletilen gözlemevi, Kanada, Şili, Brezilya, Arjantin ve Kore Cumhuriyeti ortaklığıyla ABD Ulusal Bilim Vakfı liderliğindeki uluslararası bir iş birliğidir. Araştırmacılar bulgularını Nature dergisinde yayınlanan bir makalede anlatıyor.",
+      "Kuasar Işığında Gizlenmiş Tesadüfi Bir Keşif",
+      "Gökbilimciler onunla karşılaştıklarında özellikle UMP-DLA-1'i aramıyorlardı. Keşif, Gemini South'a kurulmuş Gemini Yüksek Çözünürlüklü Optik Spektrograf'ı (GHOST) kullanan GHOSTLy adlı bir araştırma programı için yapılan gözlemler sırasında gerçekleşti. Program, Evrenin altta yatan yapısını oluşturan devasa kozmik ağı haritalandırmayı ve anlamayı amaçlıyor. Aktif kara delikler dahil olmak üzere son derece parlak, uzak nesnelerden gelen ışığı analiz ederek araştırmacılar, galaksiler ve galaksi kümeleriyle ilişkili malzemenin kozmik ağın iplikçikleri boyunca ışığı nerede emdiğini belirleyebilirler.",
+      "Bosman, 'Yalnızca kozmik ağdan geçmek yerine, belirli bir görüş hattı UMP-DLA-1 ile kesişti' diyor.",
+      "Arka plan ışığı bir kuasardan kaynaklanıyordu. Kuasarlar, çevreleyen gaz kara deliğe doğru düşerken devasa miktarda enerjinin salındığı galaksilerin merkezlerindeki süper kütleli kara delikler tarafından desteklenir. Güneş ışığını kısmen bloke eden bir bulut gibi, UMP-DLA-1 de uzak kuasardan gelen parlak ışığın bir kısmını emerek galaksinin varlığını ortaya çıkaran belirgin bir imza bıraktı."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "Ars Technica",
+      "NASA",
+      "Astronomi",
+      "Bilim"
+    ],
+    "source": {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "image": "/img/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflat-brg1fs.jpg"
+    },
+    "publishedAt": "2026-12-22T22:30:19.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1b7gjrg",
+    "rawTitle": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+    "status": "published",
+    "lang": "en"
   },
   {
     "id": "f_1u5w3qi_my0m9b9e",
@@ -21531,6 +22928,50 @@
     "lang": "en"
   },
   {
+    "id": "f_1ah37o1_my4pglup",
+    "slug": "sarki-soyleyen-cowboy-ramblin-jack-elliott-nihayet-hak-ettig-1ah37o",
+    "title": "Şarkı söyleyen cowboy Ramblin' Jack Elliott nihayet hak ettiği değere kavuşuyor mu?",
+    "excerpt": "Şimdilerde 95 yaşında olan efsanevi müzisyen Ramblin' Jack Elliott, Woody Guthrie ile aynı evde yaşamanın kendisini nasıl bir cowboy gençten 40'tan fazla albümü olan bir sanatçıya dönüştürdüğünü anlatıyor. Elliott, Martin Scorsese gibi yönetmenlerin geçmişteki katkılarını göz ardı etmemesi gerektiğini belirtiyor.",
+    "body": [
+      "Ramblin' Jack Elliott, 1956 yılının Ocak ayı civarında Doğu Londra'da.",
+      "Bob Dylan'a rehberlik eden, Jack Kerouac'a ilham veren ve Johnny Cash ile bir kar fırtınasında mücadele eden şarkı söyleyen cowboy Ramblin’ Jack Elliott nihayet hak ettiği değere kavuşuyor mu?",
+      "Şimdi 95 yaşında olan şarkıcı, Woody Guthrie ile aynı eve taşınmasının onu genç bir cowboyden 40'tan fazla albüme sahip bir müzisyene nasıl dönüştürdüğünü hatırlıyor ve Martin Scorsese'nin bunu dikkate alması gerektiğini söylüyor.",
+      "Sanatçı, San Francisco'nun kuzeyinde, Birinci Otoyol'un Pasifik Okyanusu ile yarıştığı ve at kestanelerinin devasa ve güçlü bir şekilde büyüdüğü kiralık bir bungalovda yaşıyor. Adı Ramblin’ Jack Elliott ve kendisi, devasa diskografisi 40'tan fazla albüm içeren, Grammy ödüllü bir troubadour ile şarkı söyleyen cowboylerin sonuncusu. Woody Guthrie ile yakın arkadaş olan Elliott, solmuş denimlerin, çayır rüzgarlarının ve yıldızlar altında kamp ateşi etrafında söylenen şarkıların harmanlandığı 20. yüzyıl Amerikası'nın yaşayan timsali olarak çok daha meşhur. Ve bunu kanıtlayacak pek çok hikayesi var.",
+      "95 yaşına gelen Elliott eskisine göre daha yavaş hareket ediyor. Hasır cowboy şapkası, mavi şal desenli boyun atkısı ve uzun boynuz bıyığıyla tam bir cowboy gibi göründüğü görüntülü aramada, \"Bana çok ilginç bir hayat yaşadığımı söylüyorlar\" diyor ve ekliyor: \"Ve ben bunu neredeyse hiç hatırlayamıyorum!\" Guthrie'nin varisi ve Bob Dylan'ın akıl hocası olan Elliott, halk müziği sahnesinin bir efsanesi olmasına rağmen yakın zamana kadar kült bir figür olarak kaldı.",
+      "İlgi odağından kaçan efsane… (soldan sağa) Richie Havens, Joan Baez, Jack Elliott ve Bob Dylan 1975 yılında bir Madison Square Garden yardım konserinde sahne alıyor.",
+      "Gerçek şu ki Elliott, anlatının dışına itilmiş ve yalnızca arka planda kalan bir karakter olarak resmedilmiştir. \"New York'tan beni hiç tanımayan bir film yapımcısı var\" diyor ve devam ediyor: \"Ve Bob Dylan hakkında filmler yapıyor.\" Bu duruma tepki gösteriyor: 2005 yapımı Dylan belgeseli No Direction Home'da Elliott'a yer vermeyen Martin Scorsese'den bahsediyor. Bu ihmal, Timothée Chalamet'in başrolünü paylaştığı son Bob biyografisi A Complete Unknown filminde de tekrarlanıyor. Elliott, filmdeki bir sahneden bahsediyor: \"Bob ve Pete Seeger hastanede Woody'yi ziyaret ediyorlardı. Oysa o hastanede Woody'yi ziyaret eden bendim. Ve adeta hiç anılmamışım bile.\"",
+      "Elliott'ın 1950'ler ve 60'larda sahip olduğu mütevazı ün, hikayelerinin pırlanta değerinde olmasını sağlıyor. Bu hikayeler arasında Kris Kristofferson ile gün doğumuna kadar ve sonrasında partilemek; Jack Nicholson ile gitar çalmak; Jack Kerouac'ın o sırada henüz yayınlanmamış olan On the Road el yazmasını sesli okurken dinlemek yer alıyor; Kerouac ayrıca onu deneysel nesir koleksiyonu Book of Dreams'de de anıyor. Elliott, New York'un Greenwich Village semtindeki Gaslight adlı folk barında Johnny Cash ile tanıştı. Siyahlı Adam, \"öğleden sonra ortasında yaklaşık üç kişilik bir izleyici kitlemesine\" birkaç şarkı söyledi ve ikisi Elliott'ın Land Rover'ı ile bir kar fırtınasında gezintiye çıktı.",
+      "Cowboy rüyasını yaşamak… Ramblin' Jack Elliott, 1952'de Kaliforniya'nın Topanga bölgesinde akustik gitar çalıyor.",
+      "Elliott'ın The Johnny Cash Show'da yer almasını sağlayan da bu dostluktu. 1969 yılına ait klipte, yuvarlak gözlüklü, cowboy şapkalı Elliott, Cash tarafından \"arkasında bıraktığı her mil için bir şarkısı ve dostu olan\" biri olarak takdim ediliyor ve ardından Tim Hardin'in If I Were a Carpenter adlı parçasını seslendiriyor. Bu icra, Elliott'ın yalvarış ve yalnızlıkla dolu sesiyle son derece, acı verici derecede güzel.",
+      "Ancak programda gördüğümüz o yalnız cowboy baladisti de bir efsane eseri. Şarkıcı, Brooklyn'deki üst-orta sınıf bir ailenin çocuğu olarak Elliott Charles Adnopoz adıyla dünyaya geldi. Babası tanınmış bir Yahudi doktor ve cerrahtı. Çocukken Madison Square Garden'daki rodeoya gitti ve son derece popüler bir şarkıcı olan cowboy Gene Autry'yi izledi. Her şeye aşık oldu ve \"gidip Kaliforniya'daki çiftliğinde Gene ile takılma\" hayalleri kurmaya başladı.",
+      "Kısa süre sonra Fransız-Kanadalı cowboy yazar ve sanatçı Will James'in eserlerine kafayı taktın. \"Will 14 yaşındayken annesi ona kurabiyelerle dolu kahverengi bir kağıt torba hazırlamış ve kendisine Calgary, Alberta'ya bir bilet almış. O da gidip sığır çiftliğinde iş bulmuş ve bir cowboy olmuş.\""
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "The Guardian Culture",
+      "Kültür Sanat",
+      "Müzik",
+      "Bob Dylan",
+      "Johnny Cash"
+    ],
+    "source": {
+      "name": "The Guardian Culture",
+      "url": "https://www.theguardian.com/music/2026/dec/21/ramblin-jack-elliott-rodeo-woody-guthrie-bob-dylan",
+      "image": "https://i.guim.co.uk/img/media/723df99eec17cbf74c646d0513126f75b2043ced/0_484_4950_3961/master/4950.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e0547b34639a15ada382160df7078fa8"
+    },
+    "publishedAt": "2026-12-21T11:00:32.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1ah37o1",
+    "rawTitle": "He mentored Dylan, inspired Kerouac and battled a snowstorm with Johnny Cash – is singing cowboy Ramblin’ Jack Elliott finally having his day?",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "n_18d69xm_my0m7sg9",
     "slug": "migros-money-yemek-ile-yemek-karti-sektorune-giris-yapti-1465uw",
     "title": "Migros, Money yemek ile yemek kartı sektörüne giriş yaptı",
@@ -22126,6 +23567,38 @@
     "lang": "en"
   },
   {
+    "id": "f_1un9d1c_my4pggiv",
+    "slug": "usta-oyuncu-lance-henriksen-86-yasinda-hayatini-kaybetti-1un9d1",
+    "title": "Usta Oyuncu Lance Henriksen 86 Yaşında Hayatını Kaybetti",
+    "excerpt": "Alien ve Terminator gibi unutulmaz yapımlarda rol alan üretken aktör Lance Henriksen 86 yaşında aramızdan ayrıldı. Ailesi, oyuncunun cömert ruhunu ve benzersiz mizah anlayışını vurgulayan duygusal bir açıklama yayınladı.",
+    "body": [
+      "Steven Spielberg’in Üçüncü Türden Yakınlaşmalar (Close Encounters of the Third Kind) filminden bilimkurgu, korku ve dram yapımlarına kadar 250’den fazla rolde yer alan üretken aktör hayatını kaybetti. Alien film serisinde Bishop ve Millennium televizyon dizisinde Frank Black karakterlerini canlandıran Lance Henriksen 86 yaşındaydı. Henriksen’in ailesi, oyuncunun sosyal medya hesaplarında şu açıklamayı paylaştı: 'Ailesi ve arkadaşları onun cömert ruhunu, ele avuca sığmaz ve genellikle asi mizah anlayışını ve korkusuz kalbini hatırlayacak. O, her zaman hayat dolu biri oldu ve öyle kalmaya devam edecek.'"
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "The Guardian Culture",
+      "Kültür Sanat",
+      "Sinema",
+      "Ölüm"
+    ],
+    "source": {
+      "name": "The Guardian Culture",
+      "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
+      "image": "https://i.guim.co.uk/img/media/a259d4b3b0a7a8ffb7b06d3c49964a1771c464d3/507_262_2866_2293/master/2866.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0050a90feeb5b10aeb269b63927198b7"
+    },
+    "publishedAt": "2026-12-21T05:07:23.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 5.5,
+    "dedupeKey": "foreign:1un9d1c",
+    "rawTitle": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "f_1kfe1k2_my3pxqmt",
     "slug": "bilim-insanlari-malzemeleri-karanlikta-parlatmanin-daha-iyi--1kfe1k",
     "title": "Bilim İnsanları Malzemeleri Karanlıkta Parlatmanın Daha İyi Bir Yolunu Buldu",
@@ -22706,6 +24179,52 @@
     "score": 5.5,
     "dedupeKey": "foreign:sadt3h",
     "rawTitle": "A Sonnet for Another Machine",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_exw4c0_my4pg4mt",
+    "slug": "kadim-penis-solucanlari-hayvan-yasaminin-safagindan-genetik--exw4c0",
+    "title": "Kadim \"penis solucanları\" hayvan yaşamının şafağından genetik sırlar taşıyor",
+    "excerpt": "Olağanüstü derecede iyi korunmuş genomlara sahip antik deniz solucanları, bilim insanlarının 540 milyon yıl öncesine uzanan hayvan evriminin sırlarını ortaya çıkarmasına yardımcı oluyor. DNA'larında saklı şaşırtıcı bir keşif, genetik değişimlerin evrimsel yeniliği nasıl yönlendirdiğine dair uzun süredir devam eden inançlara meydan okuyor.",
+    "body": [
+      "Kadim \"penis solucanları\" hayvan yaşamının şafağından genetik sırlar taşıyor",
+      "Olağanüstü derecede iyi korunmuş genomlara sahip antik deniz solucanları, bilim insanlarının 540 milyon yıl öncesine uzanan hayvan evriminin sırlarını ortaya çıkarmasına yardımcı oluyor. DNA'larında saklı şaşırtıcı anket keşfi, genetik değişimlerin evrimsel yeniliği nasıl yönlendirdiğine dair uzun süredir tutulan inançlara meydan okuyor.",
+      "Priapulid solucan türü Priapulus caudatus. Telif: Bruno Vellutini",
+      "Dune: Part III'ün dev kum solucanları bu hafta sinemalarda gösterime girerken, Queen Mary University of London'daki araştırmacılar,",
+      "olarak bilinen çok daha küçük gerçek hayattaki benzerlerinin hayvan yaşamının evrimindeki en önemli olaylardan bazılarını açıklamaya nasıl yardımcı olabileceğini ortaya koyuyor.",
+      "Bilimsel olarak priapulidler olarak bilinen bu deniz solucanları, kıl solucanları da dahil olmak üzere yavaş hareket eden omurgasızları aramak için deniz tabanını kazarlar. Yetişkinlerin boyu sadece 0,2 milimetre ile 39 santimetre arasında değişmektedir. Alışılmadık görünümleri, hem ortak adlarına hem de antik Yunan doğurganlık tanrısı Priapos'tan gelen bilimsel adlarına ilham kaynağı olmuştur.",
+      "Farklı görünümlerine rağmen priapulidler; eklembacaklılardan (örneğin böcekler) su ayıcılarına kadar şaşırtıcı derecede çeşitli bir hayvan koleksiyonunun evrimsel akrabalarıdır. Bu grup ayrıca meyve sineği D. melanogaster ve nematod solucanı C. elegans gibi biyolojik araştırmalarda yaygın olarak kullanılan türleri de içerir. Bu hayvanların ortak noktası, dış kaplamalarını periyodik olarak dökerek büyümeleridir; bu süreç \"ecdysis\" olarak bilinir.",
+      "Erken Hayvan Evrimine Genetik Bir Pencere",
+      "Fosil kanıtları, priapulidlerin kökenini yaklaşık 540 milyon yıl öncesine, erken Kambriyen dönemine kadar izlemektedir. Ecdysozoa olarak bilinen hayvan grubunun diğer birçok üyesinin aksine priapulidler, evrimsel tarihleri boyunca orijinal vücut yapılarının çoğunu korumuşlardır.",
+      "Bu dikkate değer istikrar, solucanları ecdysozoanların ortak kökenlerini ve olağanüstü derecede çeşitli vücut biçimlerinin nasıl ortaya çıktığını anlamak için özellikle değerli kılmaktadır.",
+      "Queen Mary'de evrimsel biyolog ve makale yazarı Profesör Chema Martín-Durán,",
+      "Bu eşsiz yaratıkları incelemek, bugün bildiğimiz hayvan şubelerinin çoğunun evrimleştiği, hayvan evrimindeki en erken olaylardan bazılarına ışık tutabilir",
+      "Araştırma ekibi, priapulid solucanları için bireysel kromozomlarını yeniden oluşturacak kadar ayrıntılı ilk genom montajlarını üretti.",
+      "Yine Queen Mary'den epigenetikçi ve makale yazarı Alexandre de Mendoza,",
+      "Priapulidler genetik bir kasa gibidir ve bize yaklaşık 540 milyon yıl öncesine dayanan olaylar hakkında daha iyi içgörüler verir"
+    ],
+    "category": "bilim",
+    "tags": [
+      "ScienceDaily",
+      "Bilim",
+      "Evrim",
+      "Biyoloji"
+    ],
+    "source": {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+      "image": "/img/ancient-penis-worms-hold-genetic-secrets-from-the-dawn-of-an-690pev.webp"
+    },
+    "publishedAt": "2026-12-17T11:43:09.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:exw4c0",
+    "rawTitle": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
     "status": "published",
     "lang": "en"
   },
@@ -23521,6 +25040,48 @@
     "lang": "tr"
   },
   {
+    "id": "f_82mj0m_my4pg4mt",
+    "slug": "openai-tarafindan-kuresel-secimler-sonrasi-kapsamli-rapor-ya-82mj0m",
+    "title": "OpenAI tarafından küresel seçimler sonrası kapsamlı rapor yayımlandı",
+    "excerpt": "OpenAI, ChatGPT'nin 2026'daki seçimlerde seçmenlerin güvenilir bilgi bulmasına nasıl yardımcı olduğunu inceliyor. Rapor, yapay zeka kötü kullanımını engelleme ve seçim sistemlerini koruma çabalarını kapsıyor.",
+    "body": [
+      "2026 yılındaki küresel seçimler sırasında seçmenleri destekleme, kötü kullanımı engelleme ve savunucuları donatma çalışmalarımızdan öğrendiklerimiz.",
+      "ChatGPT, seçmenlerin sandık başına gitmesinden bu yana geçen iki yılda haftalık yaklaşık bir milyar aktif kullanıcıya ulaştı. Yeni araç entegrasyonları, ajan iş akışları ve akıl yürütme ile kodlama genelindeki iyileştirmelerle en gelişmiş modeller hızla ilerledi ve insanların keşfetme, yaratma ve inşa etme biçimini değiştirdi. OpenAI ekipleri, dünyanın dört bir yanındaki demokrasilerde 2026 seçim döngüsüne giden süreçte teknoloji gelişmeye devam ederken birçok farklı senaryoya hazırlandı.",
+      "Seçim hazırlığı, endüstri, hükümet ve sivil toplum arasında paylaşılan ortak bir sorumluluk olmaya devam ediyor; seçimleri ve katılımı güvence altına almak için birlikte çalışırken ortaklarımızı, endüstri peers'lerimizi, düzenleyicileri ve kamuyu güçlendiren içgörüleri ortaya çıkarmaya kararlıyız. Bu rapor, bu yılki yaklaşımımızdan elde ettiğimiz dikkate değer trendleri ve ortaya çıkan içgörüleri vurgulamaktadır.",
+      "OpenAI, yalnızca büyük seçimler sırasında değil, sürekli olarak seçim hazırlığına yatırım yapar. Trendleri dışa vurarak ve nasıl gelişebileceklerini tahmin ederek, seçimler etrafındaki kilit riskler ve fırsatlar hakkındaki anlayışımızı keskinleştiriyoruz. Özel soruşturma ekipleri görevlendiriyor, sivil toplum ve hükümetlerle etkileşim kuruyor, kırmızı takım testleri yapıyor ve seçmenlere en iyi nasıl yardımcı olabileceğimizi ve suiistimale nasıl karşı koyabileceğimizi öngörmek için modellerimizin değerlendirmelerini yürütüyoruz.",
+      "Bu yılki seçim çalışmalarımıza üç hedef temel oluşturdu:",
+      "Seçmenleri destekleyin: ChatGPT yanıtları varsayılan olarak doğru, izlenebilir ve siyasi olarak tarafsız olmalıdır.",
+      "Kötü kullanım ile mücadele edin: Sistem korumaları ve politika yaptırımı, suiistimali engellemek için birlikte çalışır.",
+      "Seçim dayanıklılığı, güvenliği ve bütünlüğünden sorumlu olanları dinleyin, ardından onlara yardım edecek eyleme geçirilebilir içgörüler, korumalar ve araçlar paylaşın.",
+      "Bu hedefleri gerçekleştirmek, yeni veri ortaklıklarına, yeni korumalara ve paydaşlarla daha derin etkileşime yatırım yapmayı içeriyordu. 2027 ve sonrasında seçimleri güvence altına almak ve katılımı desteklemek için devam eden çalışmaları dört gözle bekliyoruz.",
+      "İnsanlar düzenli olarak ChatGPT'ye önemsedikleri sivil etkinlikler, haberler ve siyasi konular hakkında pratik sorular sorarlar. Kullanıcılar ChatGPT'de kendi dillerinde, baskı altında kalmadan ve özgürce soru sorabilirler; bu da onu bir seçim sırasında seçmenler için yararlı bir araç haline getirir.",
+      "İnsanların fikirleri keşfetmesine, özgürce katılmasına ve kendi kararlarını vermesine yardımcı olarak bu etkileşimleri desteklemek istiyoruz. Bu nedenle ChatGPT yanıtları doğru, varsayılan olarak siyasi açıdan tarafsız ve izlenebilir olmalıdır."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "OpenAI News",
+      "Yapay Zeka",
+      "ChatGPT",
+      "OpenAI"
+    ],
+    "source": {
+      "name": "OpenAI News",
+      "url": "https://openai.com/index/global-post-election-report",
+      "image": "/img/global-post-election-report-1c0xhq.png"
+    },
+    "publishedAt": "2026-12-10T15:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:82mj0m",
+    "rawTitle": "Global post-election report",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "n_buqm8m_my0m7y0g",
     "slug": "meta-avustralya-da-16-yas-alti-kullanicilarin-1-5-milyon-hesabini-kapatt-p2yd7e",
     "title": "Meta, avustralya’da 16 yaş altı kullanıcıların 1,5 milyon hesabını kapattı",
@@ -23865,6 +25426,39 @@
     "score": 5.5,
     "dedupeKey": "foreign:1eyrrpt",
     "rawTitle": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_168r33t_my4pgluo",
+    "slug": "cocuklar-ve-gencler-icin-en-yeni-resimli-kitaplar-ve-romanla-168r33",
+    "title": "Çocuklar ve gençler için en yeni resimli kitaplar ve romanlar seçkisi",
+    "excerpt": "Noel için geri sayım, müzikal fareler, arkeolojik hazineler, gözden düşmüş bir sihirbaz ve çok daha fazlası bu haftaki çocuk ve gençlik kitapları listemizde yer alıyor. Fay Evans'ın kaleme aldığı ve Jono Ganz'ın resmettiği And a Partridge in a Pear Tree, sevilen yılbaşı şarkısına mizahi bir dokunuş katıyor.",
+    "body": [
+      "Noel için geri sayım; müzikal fareler; arkeolojik hazine; gözden düşmüş bir sihirbaz; korkunç bir lanet ve daha fazlası... Fay Evans tarafından yazılan ve Jono Ganz tarafından resmedilen, Flying Eye etiketli £8.99 değerindeki And a Partridge in a Pear Tree adlı eser, sevilen Noel ilahisinin bu eğlenceli ve kolaj tarzındaki resimli kitap versiyonunda, sonda yer alan mizahi bir bükülmeyle okuyucuyu karşılıyor. Baljinder Kaur'un kaleme aldığı, Farshore tarafından yayımlanan ve £7.99 fiyat biçilen Lost and Found at the Gurdwara kitabında ise Darshan, büyükanne ve büyükbabası Bibi ve Baba ile birlikte Nagar Kirtan alayına hazırlanıyor, ancak ortadan kaybolan şeyler bir türlü bitmiyor. Bu görkemli arama-bulma serüveni okurları bekliyor."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "The Guardian Books",
+      "Edebiyat",
+      "Çocuk Kitapları",
+      "Roman",
+      "Kültür Sanat"
+    ],
+    "source": {
+      "name": "The Guardian Books",
+      "url": "https://www.theguardian.com/books/2026/nov/27/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+      "image": "https://i.guim.co.uk/img/media/a64c849c4b84626d8804d10a962cc9dc9fce9e7b/678_42_1282_1026/master/1282.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=469e6a46c36d54f63b2a8db8ba6023ed"
+    },
+    "publishedAt": "2026-11-27T12:00:12.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 5.5,
+    "dedupeKey": "foreign:168r33t",
+    "rawTitle": "Children’s and teens roundup – the best new picture books and novels",
     "status": "published",
     "lang": "en"
   },
@@ -24377,6 +25971,49 @@
     "rawTitle": "Siber güvenlik devi Palo Alto Networks, Chronosphere’ı 3.3 milyar dolara satın alıyor",
     "status": "published",
     "lang": "tr"
+  },
+  {
+    "id": "f_sa3nwq_my4pggiv",
+    "slug": "perfectted-yapay-zekayi-herkesin-avantajina-donusturuyor-sa3nwq",
+    "title": "PerfectTed, Yapay Zekayı Herkesin Avantajına Dönüştürüyor",
+    "excerpt": "Şirket, küresel bir matcha markasını büyütmek için ChatGPT ve OpenAI API'yi kullanarak yaratıcılığı açığa çıkarıyor. Ekip, iş akışlarını otomatize ederek süreçleri çok daha hızlı ve verimli hale getiriyor.",
+    "body": [
+      "PerfectTed, yapay zekayı herkesin avantajına dönüştürüyor",
+      "İlk taslaklardan ülke çapındaki kampanyalara kadar PerfectTed, büyüyen bir ekibin kendi fikirlerinden daha fazla yararlanmasına yardımcı olmak için OpenAI'yi kullanıyor.",
+      "otomasyon yoluyla etkinlik ekibi çalışmalarına geri döndü",
+      "bir pazarlama kampanyasının planlanıp yürütülebilmesi için geçen süre",
+      "Marisa Poster, bir etkinlik için hazırlanmak üzere dört gün önceden haberdar olmuştu. PerfectTed'in matcha içeceklerini sergilemek için konukların fotoğraflamak isteyeceği özel bir sahne tasarlamak istiyordu.",
+      "Elinde bir 3D yazıcı ve yaratmak istediği deneyime dair net bir fikir vardı. Bunu bir sesli notla ChatGPT'ye anlattı, tasarım fikirleri üzerinde çalıştı ve yazdırma için görseller ile dosyalar üretmesini istedi. Tamamlanan sahne şu anda PerfectTed'in Shoreditch'teki ofisinde duruyor.",
+      "PerfectTed'in kurucu ortağı Marisa, 'Her şey kafamda tasarlandı' diyor. ChatGPT bunu üretmesine yardımcı oldu.",
+      "PerfectTed, matcha'yı kahve kadar erişilebilir kılmak istiyor. Bir mutfak masasının etrafında başladıktan beş yıl sonra ürünleri, 50'den fazla ülkede 50.000'den fazla noktaya ulaşıyor. Ürün yelpazesi matcha tozları, içime hazır latteler ve enerji içeceklerini kapsarken; Avustralya'daki Woolworths ve Hollanda'daki Albert Heijn gibi uluslararası perakendecileri de içeriyor.",
+      "Yaklaşık 90 çalışanla ve 2026 sonuna kadar 100 milyon dolar yıllık yinelenen gelir (ARR) yolunda ilerleyen şirket, şimdi Ocak 2027'de ABD genelinde bir süpermarket ve kafe lansmanına hazırlanıyor. Bu genişleme, koordine edilecek daha fazla ürün, anlaşılacak daha fazla yerel kitle ve halihazırdaki pazarlarını destekleyen ekibe daha fazla iş yükü getiriyor. Marisa, şirketteki meslektaşlarının bunu üstlenecek araçlara sahip olmasını istiyor.",
+      "Kurucunun içgüdüsünü bir şirket yeteneğine dönüştürmek",
+      "Marisa, ChatGPT'yi ilk olarak düşüncelerini ifade etmesine ve varsayımlarına meydan okumasına yardımcı olması için kullandı. Bir kurucu olarak, kararları baskı altında test edebileceği bir yere sahip olmaya değer veriyordu.",
+      "Matcha hakkında sadece bunu söylediğim için garip hissediyorum ama ChatGPT'ye gerçekten bir düşünce ortağı olarak ihtiyacım var."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "OpenAI News",
+      "Yapay Zeka",
+      "OpenAI",
+      "Teknoloji"
+    ],
+    "source": {
+      "name": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "image": "/img/perfectted-is-making-a-everyone-s-advantage-1oys5k.png"
+    },
+    "publishedAt": "2025-11-12T11:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:sa3nwq",
+    "rawTitle": "PerfectTed is making AI everyone’s advantage",
+    "status": "published",
+    "lang": "en"
   },
   {
     "id": "n_60mbp8_my0m79wb",
