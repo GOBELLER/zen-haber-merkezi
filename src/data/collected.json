@@ -1,5 +1,1257 @@
 [
   {
+    "id": "f_113qhj1_mybnaw2p",
+    "slug": "mantar-sanilan-amazon-yerli-ekmekleri-aslinda-gercekten-ekme-113qhj",
+    "title": "Mantar Sanılan Amazon \"Yerli Ekmekleri\" Aslında Gerçekten Ekmek Çıktı",
+    "excerpt": "Mantarla karıştırılan bu gizemli gıdaların antik dönem insanları tarafından hazırlandığı ve toprakta saklandığı anlaşıldı. Yapılan son bilimsel analizler, Amazon'un kayıp ekmek geleneğini gün yüzüne çıkardı.",
+    "body": [
+      "Amazon'da yaşayan insanlar, bahçelerini ekerken ya da orman patikalarında yürürken bazen tuhaf yumrular kazıp çıkarırlar. Dışarıdan koyu, içten soluk renkli olan bu nesneler, ilk toprak altından çıkarıldıklarında yumuşaktır. Yöre halkı onlara pães-de-índio yani \"yerli ekmekleri\" adını verir ve kimileri dilimleyip tavada kızarttığınızda gayet lezzetli olduklarını söyler. Ancak onlarca yıl boyunca bilim insanları bunların tamamen başka bir şey olduğuna inanıyordu: yer altı mantarı büyümesi. Şimdi ise yerel halkın haklı olduğu ortaya çıktı.",
+      "Brezilya'daki São Paulo Üniversitesi'nden Laura Pereira Furquim liderliğindeki bir arkeolog ekibi, bu yumrulardan 44 tanesini inceledi ve bazılarının 13. yüzyılda yapılmış ve depolamak amacıyla kasıtlı olarak gömülmüş ekmekler olduğunu doğruladı.",
+      "Ürdün'de bulunan bilinen en eski ekmek yaklaşık 14.400 yıllık. Orada ve başka yerlerdeki antik ekseriyetle fırına düşmüş kömürleşmiş kırıntılar olarak karşımıza çıkar. Amazon'da ise bu konuda kayıtlar boşluktaydı. Tropikal topraklar mikroplarla kaynar, bu yüzden organik kalıntılar nadiren hayatta kalır. Furquim, \"Burada, arkeolojik sit alanlarındaki ekmek parçalarını tanımlayabilecek herhangi bir araştırma kaydımız yok\" dedi.",
+      "Arkeologlar, antik Amazonluların beiju adı verilen ve günümüzde hala yenilen tortilla benzeri yassı ekmekler yaptığını varsayıyorlardı çünkü bunları pişirmek için kullanılan saclar arkeolojik sit alanlarında yaygındır. Ancak kimse ekmeğin kendisini bulamamıştı.",
+      "Kimsenin artık yapmadığı gömülü somunlar, bir zamanlar Brezilya'nın Manaus şehrindeki Amazon Araştırmaları Ulusal Enstitüsü'ndeki araştırmacıların dikkatini çekmişti. Üç numuneyi toprak içeren bir kutuya koyup karanlık bir odada birkaç gün bıraktılar. Bir mantar türedi ve bu yumrular yenebilir bir mantarın miselyumu olarak sınıflandırıldı. Furquim durumu, \"Bir Amazon trüfü gibi\" sözleriyle özetledi.",
+      "Furquim, bir mantarın türemesine şaşırmadığını belirtiyor: \"Amazon'da eşyaların üzerinde mantar olmaması neredeyse imkansız.\" Ancak mantarlar nişasta içermezken, bitkilerden yapılan ekmek nişastayla doludur. Ekip, 2019 yılında mikroskop altında bir örneği ilk incelediğinde bol miktarda nişasta taneciği buldu. Furquim o anları, \"Tamam, bu bir mantar değil dedik\" sözleriyle anlattı."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "Ars Technica",
+      "Arkeoloji",
+      "Bilim",
+      "Tarih",
+      "Amazon"
+    ],
+    "source": {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "image": "/img/amazon-s-indigenous-breads-thought-to-be-a-fungus-were-actua-1dlouf.jpg"
+    },
+    "publishedAt": "2026-12-31T13:00:55.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:113qhj1",
+    "rawTitle": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "n_1mdw76r_mybnahvr",
+    "slug": "google-in-ardindan-anthropic-de-siber-saldirilarin-hedefi-oldu-1bx8pt",
+    "title": "Google'ın ardından anthropic de siber saldırıların hedefi oldu",
+    "excerpt": "Google'ın Gemini kodlarının sızdırıldığı süreçte Anthropic savunmalarının da sızma girişimleriyle karşılaştığı, ancak şirketin saldırıları başarıyla püskirttiği açıklandı.",
+    "body": [
+      "Google'ın Gemini kodları çalınırken, Anthropic'in de benzer saldırıyla karşı karşıya kaldığı ortaya çıktı.",
+      "Geçtiğimiz günlerde bir saldırganın Google'ın iki Gemini modelinin temelindeki kodları ele geçirdiği sıralarda, siber suçluların Anthropic'in savunmasını da aşmaya çalıştığı öne sürüldü. Reuters'ın haberine göre Anthropic saldırıları püskürttü, kod tabanının, modellerin ya da kullanıcı verilerinin ele geçirildiğine dair bir bulguya rastlanmadı.",
+      "Anthropic CEO'su Dario Amodei, X'te yaptığı açıklamayla saldırıları doğruladı ve savunma başarısının büyük ölçüde şansa bağlı olabileceğini söyledi ancak bağımsız araştırmacıların daha geçen hafta başıboş yapay zekâ ajanlarının şirket sistemlerinde aylarca fark edilmeden çalışabileceğini ortaya çıkarması, güvenlik odaklı bir şirket için bu ifadeyi ironik kılıyor. Amodei, yetenekli personelin bir kısmının güvenliğe kaydırıldığını ve bu sürecin ocak ayında hızlanacağını belirterek rakiplerinden de aynı adımı beklediğini ifade etti.",
+      "İki saldırının aynı kişiler tarafından yapılıp yapılmadığı henüz bilinmiyor. Reuters, Anthropic girişimleriyle Google'daki kod hırsızlığının aynı saldırgan tarafından yapılıp yapılmadığını belirleyemezken, Google başka yapay zekâ şirketlerinin de hedef alındığına dikkat çekti.",
+      "Şu an Gemini ya da Claude kullanıcılarının işlem yapması gerekmiyor, her iki şirket de veri sızıntısına dair kanıt bulamadı. Yine de siber suçluların aynı modelleri saldırılarda kullandığı göz önüne alınarak çok faktörlü kimlik doğrulamanın açık tutulması tavsiye ediliyor."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "SİBER GÜVENLİK",
+      "ANTHROPIC",
+      "GOOGLE",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/anthropic-savunmalari-da-asilmaya-calisildi-h231640.html",
+      "image": "/img/sadece-google-n-ba-na-gelmemi-anthropic-savunmalar-da-a-lmay-1jwflh.jpg"
+    },
+    "publishedAt": "2026-12-31T12:57:29.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1bx8pto",
+    "rawTitle": "Sadece Google'ın Başına Gelmemiş: Anthropic Savunmaları da Aşılmaya Çalışıldı!",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_163ntbl_mybnahvg",
+    "slug": "anthropic-sirketinde-gorev-yapan-yapay-zeka-ajanlarinin-orani-hizla-arti-ua12kn",
+    "title": "Anthropic şirketinde görev yapan yapay zeka ajanlarının oranı hızla artıyor",
+    "excerpt": "Anthropic bünyesinde çalışan 43 binden fazla yapay zeka ajanı, şirketteki toplam iş yükünün büyük kısmını koordine ederek yürütüyor.",
+    "body": [
+      "Anthropic tarafından yapılan paylaşım kullanılarak oluşturulan tahmini hesaba göre şirkette şu anda 5.300’den fazla kişi ve şirketin en çok kullanılan dahili ajan platformunda da eş zamanlı olarak çalışan 43 binden fazla yapay zeka ajanı görev yapıyor. Aktarıldığı kadarıyla ajanların yaklaşık dörtte üçü 10 veya daha fazla ajandan oluşan ekiplerde yer alıyor ve bu ekipler görevleri büyük ölçüde kendi aralarında koordine olarak yürütüyor.",
+      "Bir insanın en az bir iş haftasını alacak işlerin ajanların toplam üretimindeki payı, mart ayından ekim ayına kadar yüzde 4’ten yaklaşık yüzde 70’e çıktı. diyen şirket, büyük ajan ekiplerinin temel avantajının araştırmacıların görevleri daha hızlı tamamlamasına olanak tanıması olduğunu belirtiyor. Yaptığı paylaşımda, Anthropic’te işlerin giderek daha büyük bir bölümünü Claude yapıyor.",
+      "Claude, daha önce de yazdığımız gibi yapay zeka alanındaki araştırma ve geliştirme Ar-Ge çalışmalarımızı hızlandırıyor, ürün geliştirmeden bilimsel araştırma alanındaki ilk denemelerimize kadar pek çok işe de aynı etkiyi yaratıyor.",
+      "Bu alanların hepsinde ajan ekipleriyle, yani görevleri büyük ölçüde kendi aralarında koordine olarak yürüten çok sayıda Claude ile çalışıyoruz. ifadelerine yer veren şirket, kasım ayındaki açıklamasında kendini geliştirebilen yapay zeka recursive self-improvement RSI seviyesine ulaşmak üzere olduğunu söylemişti. Bu seviyede, yapay zeka sistemleri kendi kendini geliştirebilecek ve ortaya çıkan her yeni sürümü temel alarak daha da ileriye gidebilecek.",
+      "Büyük bir atılım olarak görülen bu gelişme, ciddi riskleri de beraberinde getiriyor. Şirket bu konuda, Daha yetenekli yapay zeka geliştirmek için yine yapay zekadan yararlanmak, ilerlemenin hızını ciddi biçimde artırırken, önemli güvenlik riskleri oluşturabilir uyarısında bulunmuştu."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "ANTHROPIC",
+      "CLAUDE",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/anthropicte-islerin-giderek-daha-buyuk-bolumunu-ajanlar-gerceklestiriyor/",
+      "image": "/img/anthropic-te-i-lerin-giderek-daha-b-y-k-b-l-m-n-ajanlar-ger--1ggqqs.jpg"
+    },
+    "publishedAt": "2026-12-31T12:55:56.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "ua12kn",
+    "rawTitle": "Anthropic’te işlerin giderek daha büyük bölümünü ajanlar gerçekleştiriyor",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_25ivh5_mybnahw8",
+    "slug": "i-fod-acikladi-turkiye-de-steam-uzerinden-erisime-engellenen-oyun-sayisi-1g8b4p",
+    "title": "İFÖD açıkladı: Türkiye'de steam üzerinden erişime engellenen oyun sayısı 1.408'e ulaştı",
+    "excerpt": "İfade Özgürlüğü Derneği verilerine göre, sulh ceza hakimlikleri kararlarıyla Steam'de yetişkin kategorisindeki 1.408 oyunun sayfasına Türkiye'den erişim engellendi.",
+    "body": [
+      "İfade Özgürlüğü Derneği, EngelliWeb projesi kapsamında yapılan araştırmada Steam’deki sayfası Türkiye’den erişime engellenen oyun sayısının 1.408’e yükseldiğini aktardı. Bu konuda yapılan açıklamada, “Sulh ceza hakimlikleri tarafından 1.408 oyunun Steam sayfası hakkında erişimin engellenmesi ve/veya yayından çıkarılması kararı verilmiş ve bu sayfalar Türkiye’den erişime engellenmiş durumda. Steam, söz konusu oyunları henüz Türkiye’den görünmez kılmadı.",
+      "Dolayısıyla sulh ceza hakimlikleri tarafından verilen erişim engeli kararlarının teknik olarak uygulanmış olması, oyunların Steam tarafından Türkiye’deki kullanıcılara kapatıldığı anlamına gelmiyor.",
+      "27 Ağustos 2026’da yayımladığımız ilk incelemede Steam’deki 45 oyun sayfasının Türkiye’den erişime engelli olduğunu, 25 Eylül 2026 tarihli ikinci duyurumuzda bu sayının 255’e, 28 Ekim 2026 tarihli üçüncü duyurumuzda 767’ye, 29 Kasım 2026 tarihli dördüncü duyurumuzda ise 1.281’e yükseldiğini açıklamıştık. Sulh ceza hakimlikleri tarafından verilen yeni kararlarla birlikte son bir ayda 127 oyunun daha Steam sayfası erişime engellendi ve toplam sayı 1.408’e yükseldi.",
+      "## Nvidia’dan videoları düzenlenebilir Blender sahnelerine dönüştüren yeni sistem: “SceneAnything” [Video]",
+      "EngelliWeb tarafından tespit edilen 1.408 oyunun 1.403’ü (%99,6) platformun kendi yetişkin içerik sınıflandırma sistemi kapsamında en az bir kategoriyle sınıflandırılmış. 5 oyun (%0,4) içinse Steam’de herhangi bir yetişkin içerik sınıflandırması bulunmuyor. Steam’in yetişkin içerik filtrelemesinin (Mature Content Filtering) etkin olduğu hesaplarda, bu kategorilerde sınıflandırılan oyunların mağaza sayfalarına girilmeden önce kullanıcıya içerik uyarısı gösteriliyor. Erişime engellenen oyunların Steam kullanıcıları tarafından verilen etiketleri de incelendi. Etiketlerin her oyundaki ağırlıkları normalize edilerek yapılan değerlendirmede Cinsel İçerik, Çıplaklık, Basit Eğlence, Hentai ve Görsel Roman ilk beş sırada yer aldı. LGBTİ+ etiketi ise 359 oyunda bulunurken normalize edilmiş ağırlık sıralamasında 18. sırada yer aldı.” ifadelerine yer verildi.",
+      "## ChatGPT ve Codex artık gerçekçi ses efektleri, ortam sesleri, müzikler ve seslendirmeler üretebiliyor"
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "OYUN",
+      "STEAM",
+      "SANSÜR"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/ifod-steam-sayfasi-turkiyeden-erisime-engellenen-oyun-sayisi-1-408e-yukseldi/",
+      "image": "/img/if-d-steam-sayfas-t-rkiye-den-eri-ime-engellenen-oyun-say-s--10ljcx.jpg"
+    },
+    "publishedAt": "2026-12-31T12:28:43.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1g8b4pt",
+    "rawTitle": "İFÖD: “Steam sayfası Türkiye’den erişime engellenen oyun sayısı 1.408’e yükseldi”",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_68bm7w_mybnahvs",
+    "slug": "apple-in-iphone-20-pro-modeli-icin-yenilenen-magsafe-tasarimi-sizdirildi-2dycch",
+    "title": "Apple'ın iPhone 20 pro Modeli için yenilenen magsafe tasarımı sızdırıldı",
+    "excerpt": "Çinli kaynaklardan sızdırılan bilgilere göre Apple, iPhone'un 20. yılına özel hazırladığı iPhone 20 Pro'da aksesuarların daha sağlam tutunması için iç içe iki halkalı MagSafe tasarımına geçebilir.",
+    "body": [
+      "MagSafe Tasarımı Değişiyor mu? iPhone 20 Pro’ya Ait Olduğu Öne Sürülen Parça Ortaya Çıktı!",
+      "Apple, iPhone’un 20. yılına özel hazırladığı iPhone 20 Pro ile yıllardır aynı kalan MagSafe tasarımında önemli bir değişime gidiyor olabilir.",
+      "Gündemi hareketlendiren paylaşım, sızıntılarıyla tanınan Çinli kaynak Fixed Focus Digital’in Weibo hesabından geldi. 2027 sonbaharında tanıtılması beklenen iPhone 20 Pro’ya ait olduğu öne sürülen bu parça, bugüne kadar alıştığımız MagSafe düzeneğinden ilk bakışta ayrılıyor.",
+      "İç içe iki halka günlük kullanımda neyi değiştirecek?",
+      "Peki Apple neden böyle bir değişikliğe gidiyor olabilir? Aynı kaynak geçen hafta, şirketin tek mıknatıs halkası yerine iç içe iki halka planladığını iddia etmişti. Kaynağa göre amaç, telefonu biraz daha inceltirken aksesuarların cihaza daha sağlam tutunmasını sağlamak.",
+      "İlk başta bu yeniliğin, Apple’ın güncel ürün takvimine göre 2028 baharında çıkması beklenen standart iPhone 20 için hazırlandığı yorumu yapılmıştı. Son sızıntı ise yenilenen MagSafe sistemini görmek için o kadar beklemeyebileceğimize işaret ediyor. Özellik, 2027 sonbaharında gelmesi beklenen yıl dönümü amiral gemisiyle birlikte karşımıza çıkabilir.",
+      "Görünüşe bakılırsa 2027’de değişecek tek şey arka taraftaki mıknatıslar olmayacak. Aylardır konuşulan iddialar, Apple’ın titanyum çerçeveli ve dört kenardan kavisli OLED ekranıyla çerçeveleri neredeyse tamamen ortadan kaldıran bir tasarım hedeflediğini gösteriyor. Daha güncel raporlar ise şirketin aynı yıl hem dört kenardan kavisli hem de düz ekranlı üst segment modeller planladığını öne sürüyor.",
+      "Tüm bu bilgiler şimdilik doğrulanmamış sızıntılar düzeyinde olsa da 20. yıl için ciddi bir tasarım hareketliliği olduğu ortada. 2027 sonbaharı yaklaştıkça iPhone 20 Pro’nun başka hangi sürprizlerle geleceğini çok daha net göreceğiz."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "APPLE",
+      "İPHONE",
+      "TEKNOLOJİ"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/iphone-20-pro-magsafe-tasarimi-sizdirildi-h231628.html",
+      "image": "/img/magsafe-tasar-m-de-i-iyor-mu-iphone-20-pro-ya-ait-oldu-u-ne--10qobt.jpg"
+    },
+    "publishedAt": "2026-12-31T12:21:53.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "2dycch",
+    "rawTitle": "MagSafe Tasarımı Değişiyor mu? iPhone 20 Pro’ya Ait Olduğu Öne Sürülen Parça Ortaya Çıktı!",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_d2poq1_mybnahwa",
+    "slug": "guney-kore-den-gelismis-yapay-zeka-modelleri-icin-milyarlik-kamu-ozel-or-1dzj20",
+    "title": "Güney kore'den gelişmiş yapay zeka modelleri için milyarlık kamu-özel ortaklığı",
+    "excerpt": "Güney Kore hükümeti ve özel sektör, OpenAI ve Anthropic modelleriyle rekabet edebilecek en az 2 trilyon parametreli yapay zeka sistemleri geliştirmek için 7 milyar dolara yakın yatırım yapacak.",
+    "body": [
+      "Güney Kore'de gelişmiş yapay zeka modeli geliştirmek amacıyla kamu ile özel sektör ortaklığında kurulacak şirkete 7 milyar dolara yakın yatırım yapılması planlanıyor.",
+      "The Korea Times gazetesinin haberine göre, hükümet, gelişmiş yapay zeka teknolojilerinin ulusal güvenlik ve ekonomi açısından artan stratejik önemine dikkati çekerek, yeni yatırım planını onayladı.",
+      "Hükümetin, OpenAI ve Anthropic'in gelişmiş yapay zeka modelleriyle rekabet edebilecek bir sistem geliştirmesi için kamu-özel sektör ortaklığında kurulması planlanan şirkete 2030 yılına kadar yaklaşık 3,5 milyar dolar kaynak ayırması öngörülüyor. Özel sektörün de projeye aynı miktarda yatırım yapması planlanıyor.",
+      "Şirketin en az 2 trilyon parametreye sahip yapay zeka modelleri geliştirmesi hedeflenirken, kritik teknolojilerin yurt dışına aktarılmasını önlemek için çeşitli kısıtlamalar uygulanacak."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "GÜNEY KORE",
+      "YATIRIM",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/guney-korede-gelismis-yapay-zeka-modeli-gelistirmek-icin-milyarlik-yatirim-yapilacak/4177011",
+      "image": "/img/g-ney-kore-de-geli-mi-yapay-zeka-modeli-geli-tirmek-i-in-mil-1y2777.jpg"
+    },
+    "publishedAt": "2026-12-31T12:07:58.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1dzj205",
+    "rawTitle": "Güney Kore'de gelişmiş yapay zeka modeli geliştirmek için milyarlık yatırım yapılacak",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "f_1w6gbdq_mybnb6ai",
+    "slug": "ars-technica-ekibinin-2026-yilinda-test-ettigi-en-iyi-otomob-1w6gbd",
+    "title": "ars technica ekibinin 2026 yılında test ettiği en iyi otomobiller",
+    "excerpt": "Bu yıl otomotiv dünyasında ses getiren ve test sürüşü gerçekleştirdiğimiz en iddialı araçları listeledik. Elektrikli ve içten yanmalı modellerin öne çıkan detayları karşımızda.",
+    "body": [
+      "Pekala dostlar, 21. yüzyılın orta çeyreğine doğru ilerlerken güneş etrafında bir tur daha attık. 2026 yılını otomobil için parlak bir yıl olarak tanımlar mıydım bilemiyorum, en azından burada ABD'de durum böyle değil. Yerli otomobil üreticileri büyük ve verimsiz kamyonetler ile SUV'lerden ucuz karlar elde etmenin peşinde koşmaya devam ediyor. Trump yönetiminin elektrikli araç benimsenmesini engellemek için aldığı çeşitli önlemler büyük ölçüde işe yaradı ve EV pazar payı henüz 2024'ün başındaki seviyesine geri dönmedi.",
+      "Bununla birlikte, bu yıl oldukça fazla yeni elektrikli araç kullandık ve bunların birçoğu uygun fiyatlı kategoride yer alıyor. 2026 yılında incelediğimiz ya da ilk kez kullandığımız 46 arabanın yarısından fazlası bataryalı elektrikli araçlardı; toplamda 24 adet. Dokuz tanesi hibrit, bunların beşi şarj edilebilir hibritdi. Geriye kalan 13 araç ise bazen 48V hafif hibrit destekli olmak üzere sadece içten yanmalı motor kullanıyordu.",
+      "Gövde stiline geldiğinde ise 29 SUV ve crossover ile çeşitlilik daha azdı. Sedanlar coupe'lerden bile az sayıdaydı, yediye karşı dokuz. Ancak en azından bir station wagon sürme şansımız oldu.",
+      "2026'nın arabalarını nispeten iki rastgele kategoriye ayırdım: 60.000 dolardan ucuz arabalar ve 60.000 dolardan pahalı arabalar. Ve bunların hepsinin satışta olması (veya en azından bir durumda daha önce satışta olmuş olması) gerekiyordu. Bu da bu yıl sürdüğüm ve yine sıkıcı bir SUV olmayan en ilginç iki elektrikli aracı dahil edemeyeceğim anlamına geliyor.",
+      "Parlak plastiklerin dikkatini dağıtmasına izin vermeyin, bunlar seri üretim kamyonu temsil etmiyor.",
+      "Parlak plastiklerin dikkatini dağıtmasına izin vermeyin, bunlar seri üretim kamyonu temsil etmiyor. Görsel: Jonathan Gitlin",
+      "İkincisi, 25.000 doların altındaki bir başlangıç fiyatı peşinde koşarken sadeliği yüksek derecede benimseyen Slate'in kamyonetiydi. Çoğu arabanın gömülü modemlerle ve direksiyon simidi için sizinle mücadele eden kısmen otomatik sürüş sistemleriyle donatıldığı bir dönemde Slate, daha dokunsal ve analog bir deneyimi hedefliyor. Üstelik boyutu da tam kararında."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "Ars Technica",
+      "Teknoloji",
+      "Otomobil",
+      "Elektrikli Araç"
+    ],
+    "source": {
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "image": "/img/the-best-cars-ars-technica-drove-in-2026-162fct.jpg"
+    },
+    "publishedAt": "2026-12-31T12:00:03.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1w6gbdq",
+    "rawTitle": "The best cars Ars Technica drove in 2026",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_1nwr7wh_mybnb97u",
+    "slug": "aralik-ayinda-okunanlar-yazarlar-ve-okurlar-hangi-kitaplari--1nwr7w",
+    "title": "Aralık Ayında Okunanlar: Yazarlar ve Okurlar Hangi Kitapları Tavsiye Ediyor?",
+    "excerpt": "Yazarlar ve Guardian okurları geçen ay boyunca okudukları kitapları tartışıyor. Siz de yorumlarda sohbete katılabilirsiniz.",
+    "body": [
+      "What we’re reading: writers and readers on the books they enjoyed in December",
+      "Writers and Guardian readers discuss the titles they have read over the last month. Join the conversation in the comments",
+      "There are so many old books I have never read that I don’t often come round to the latest ones, but one new book I enjoyed very much is American Scoundrel by Kai Bird and Susan Goldmark. It is a biography of Roy Cohn, who cut his teeth as the red-baiting Joe McCarthy’s lawyer and was a Mephistophelean mentor to the young Donald Trump.",
+      "An older book (2024) that I read recently in paperback is Simon Russell Beale’s A Piece of Work. He is not only one of my favourite actors, but he is a brilliant writer as well, about his life and the great Shakespeare roles he played.",
+      "I also enjoyed Jan Morris: A Life, by Sara Wheeler. Morris, too, was a brilliant writer; and not an altogether nice person. Brilliant writers often aren’t, but that makes for more interesting life stories.",
+      "Stay Alive: Berlin 1939-1945 by Ian Buruma is published by Atlantic (£12.99). To support the Guardian order your copy from guardianbookshop.com. Delivery charges may apply.",
+      "Getting the last laugh … Bob Mortimer. Photograph: Cheese Scientist/Alamy",
+      "Bob Mortimer’s Michael begins with its hero dead, or at least fairly confident that he is, which, by the standards of a Mortimer narrator, counts as certainty. After a life of applause he is offered a way back, though the small print returns him not to his prime, but to the worst year of his childhood: Dad gone, new house, new school, no mates, and a mum courting a man with close-set eyes and DRYWALL tattooed on his forearm, presumably in case he forgets his trade.",
+      "Michael retreats to his bedroom to draw cars and build Airfix kits – readers of a certain age will remember that model glue was often the only thing holding anyone together. Mortimer can’t resist undercutting his own sentiment, and thank goodness; whenever a tear threatens, someone says something so magnificently daft that it retreats in embarrassment. A kindly neighbour and some unlikely friendships do the heavy lifting.",
+      "Comedians are supposed to want the last laugh; Mortimer settles for the lump in the throat, but ends up getting both.",
+      "Intan Paramaditha. Photograph: Aryo Danusiri",
+      "Most of my recent reading has been for the novel I am writing, part of my larger project on feminism in the global south. Durba Mitra’s The Future That Was shows how feminists in the 1970s and 80s reclaimed the label “Third World woman” to produce their own knowledge and build transnational solidarity against authoritarianism."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "The Guardian Books",
+      "edebiyat",
+      "kitap",
+      "The Guardian"
+    ],
+    "source": {
+      "name": "The Guardian Books",
+      "url": "https://www.theguardian.com/books/2026/dec/31/what-were-reading-writers-and-readers-on-the-books-they-enjoyed-in-december",
+      "image": "https://i.guim.co.uk/img/media/076cd856c23a1ce91a93d2e14ed3610b04951d9d/0_0_1417_1134/master/1417.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=52c6a16e491f3a3dd37560d4b0aaee40"
+    },
+    "publishedAt": "2026-12-31T11:30:48.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1nwr7wh",
+    "rawTitle": "What we’re reading: writers and readers on the books they enjoyed in December",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "n_1l9skjv_mybnahvt",
+    "slug": "ocak-2027-playstation-plus-abonelerine-ucretsiz-verilecek-oyunlar-kesinl-1juv6h",
+    "title": "Ocak 2027 playstation plus abonelerine ücretsiz verilecek oyunlar kesinleşti",
+    "excerpt": "Sony, toplam değeri 6 bin TL'yi aşan ve aralarında Ghost of Yōtei Legends'ın da bulunduğu 4 güçlü yapımı Ocak ayı boyunca PS Plus üyelerine ücretsiz sunacak.",
+    "body": [
+      "Toplam Fiyatı 6 Bin TL'yi Aşan 4 Oyun PlayStation Plus Abonelerine Ücretsiz [Ocak 2027]",
+      "Sony'nin Ocak ayında PlayStation Plus aboneleri için sunacağı ücretsiz oyunlar açıklandı. Bu oyunları kütüphanenize eklemeyi unutmayın.",
+      "Sony, PlayStation Plus kütüphanesine her ay yepyeni oyunlar eklediği gibi aynı zamanda birbirinden farklı oyunları da ücretsiz olarak dağıtıyor. 2027'nin ilk ayı olan ocak ayında PlayStation Plus abonelerinin ücretsiz bir şekilde şahsi kütüphanesine ekleyebileceği oyunlar resmî olarak açıklandı.",
+      "Aralık ayında PlayStation Plus abonelerine ücretsiz olarak dağıtılacak oyunlara baktığımızda en dikkat çekeni elbette Ghost of Yōtei Legends.",
+      "PlayStation Plus abonelerine ücretsiz verilecek yeni oyunlar",
+      "Listede yer alan oyunların tamamını 5 Ocak'tan 1 Şubat'a kadar PlayStation Plus abonesiyseniz şahsi PlayStation hesabınızın kütüphanesine ekleyebilirsiniz. PlayStation Plus aboneliğiniz sürdüğünüz müddetçe ömür boyu bu oyunları ücretsiz bir şekilde oynayabilirsiniz."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "PLAYSTATION",
+      "PS PLUS",
+      "OYUN"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/playstation-plus-ucretsiz-oyunlar-ocak-2027-h231532.html",
+      "image": "/img/toplam-fiyat-6-bin-tl-yi-a-an-4-oyun-playstation-plus-abonel-1aiboa.jpg"
+    },
+    "publishedAt": "2026-12-31T11:23:15.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1juv6hf",
+    "rawTitle": "Toplam Fiyatı 6 Bin TL'yi Aşan 4 Oyun PlayStation Plus Abonelerine Ücretsiz [Ocak 2027]",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_q2wd9d_mybnahve",
+    "slug": "prime-video-ocak-2027-dizi-ve-film-takvimi-duyuruldu-qhhnrw",
+    "title": "Prime video ocak 2027 dizi ve film takvimi duyuruldu",
+    "excerpt": "Amazon Prime Video'nun ocak ayı içerik listesinde Charlie Hunnam'lı suç dizisi Criminal, Kanlı Balta ve Fallout Shelter: Deney gibi yapımlar dikkat çekiyor.",
+    "body": [
+      "Prime Video'nun ocak takviminde Charlie Hunnam'lı suç dizisi Criminal, Vikings'in yaratıcısından Kanlı Balta ve 1 milyon dolar ödüllü Fallout Shelter: Deney var."
+    ],
+    "category": "yabanci-dizi",
+    "tags": [
+      "PRIME VIDEO",
+      "DİZİ",
+      "FİLM"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/prime-video-ocak-2027-yeni-dizi-ve-filmler",
+      "image": "/img/prime-video-ocak-2027-dizi-ve-filmleri-a-kland-mqctb2.jpg"
+    },
+    "publishedAt": "2026-12-31T11:21:37.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 10,
+    "dedupeKey": "qhhnrw",
+    "rawTitle": "Prime Video Ocak 2027 dizi ve filmleri açıklandı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_tbeo1e_mybnahvu",
+    "slug": "2026-yilinda-turkiye-de-okurlarin-en-cok-tercih-ettigi-satan-kitaplar-1bqfhk",
+    "title": "2026 yılında Türkiye'de okurların en çok tercih ettiği satan kitaplar",
+    "excerpt": "Geride bırakmaya hazırlandığımız 2026 yılında Türkiye raflarında en çok ilgi gören polisiye, bilimkurgu ve edebiyat eserleri açıklandı.",
+    "body": [
+      "Bir yılı daha geride bırakmamıza sayılı saatler kaldı. Peki 2026 yılında Türkiye’de en çok okunan kitaplar hangileri oldu hiç merak ettiniz mi?",
+      "2026 yılında hem dünyada hem de Türkiye’de satış rekorları kıran kitaplar oldu. Hangi tür kitaplar daha çok okunuyor diye merak ediyorsanız özellikle polisiye romanlardan bilim kurgu kitaplarına birçok türde eserin raflarda yerini aldığını söyleyebiliriz.",
+      "Bu yılın en çok okunan kitaplarını hala okumadıysanız sizi içeriğimize alalım. Listede yalnızca 2026 yılında çıkan kitaplara değil, 2026 boyunca en çok tercih edilen tüm kitaplara yer verilmiştir.",
+      "2026'nın En Çok Satan Kitapları arasında Evvel Zaman (Caro Claire Burke), Portakal ve Ekmek Bıçağı (Cheong Ye), Gece Yarısı Kütüphanesi (Matt Haig), Geri Verilen Kız (Donatella Di Pietrantonio), Bahçıvan ve Ölüm (Georgi Gospodinov), Bırak Yapsınlar Teorisi (Mel Robbins), Esme Lennox Nasıl Yok Oldu (Maggie OFarrell), Annemin Uyurgezer Geceleri (Ayfer Tunç), Her Şeyin Sonu (M. John Harrison), Zindan Gezgini Carl (Matt Dinniman) ve Kendimden Özür Dilerim (Miraç Çağrı Aktaş) yer alıyor."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "EDEBİYAT",
+      "KİTAP",
+      "ÇOK SATANLAR"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/kitap-kurtlari-buraya-2026-yilinin-en-cok-satan-kitaplari-h231541.html",
+      "image": "/img/kitap-kurtlar-buraya-2026-y-l-n-n-en-ok-satan-kitaplar-9c7k43.jpg"
+    },
+    "publishedAt": "2026-12-31T11:21:08.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1bqfhkb",
+    "rawTitle": "Kitap Kurtları Buraya: 2026 Yılının En Çok Satan Kitapları!",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "f_1g1cjet_mybnaw2q",
+    "slug": "midnight-in-paris-ten-emily-in-paris-e-anne-seibel-fransa-ba-1g1cje",
+    "title": "Midnight in Paris'ten Emily in Paris'e: Anne Seibel Fransa Başkentinin Hollywood Fantezis",
+    "excerpt": "Fransız set tasarımcısı Anne Seibel, Woody Allen'dan Netflix'in hit dizilerine kadar Hollywood'un Paris hayalini gerçeğe dönüştüren isimlerin başında geliyor. Sanatçı, ikonik yapımlarla Fransa başkentinin sinematografik dokusunu yeniden inşa etti.",
+    "body": [
+      "Hollywood yapımı bir film veya dizi izleyip hemen Paris'e taşınmak isteyen herkes muhtemelen bunun için Anne Seibel'i suçlayabilir.",
+      "Fransız set tasarımcısı, Amerikan film yapımcılarının rüyalarını süsleyen şehir için adeta bir peri masalı vaftiz annesi konumunda. Carry Bradshaw'ın \"Sex and the City\"de Mr. Big ile yeniden bir araya geldiği Paris'i yaratmaya yardım eden, Sofia Coppola'nın \"Marie Antoinette\" filminde pay sahibi olan, Woody Allen'ın \"Midnight in Paris\" filmiyle Oscar adaylığı kazanan ve 21 Aralık ile başlayan haftada Netflix'in İngilizce dilindeki TV listesinde 12 milyon izlenmeyle zirveye yerleşen Darren Star imzalı \"Emily in Paris\"in altı sezonunun tamamında çalışan odur.",
+      "Marcel Carné'nin 1938 yapımı filminde ölümsüzleştirilen Canal Saint-Martin üzerindeki bir bistro olan Hôtel du Nord'da buluşuyoruz. Seibel burayı çok iyi biliyor çünkü \"Midnight in Paris\" filminin \"Kükreyen Yirmiler\" ruhuyla iç mekanlarını yenilemesine yardım etmiş, ardından burayı ustalıkla \"Emily\"nin beşinci sezonuna sızdırmıştı.",
+      "Diziden sanki kendi bebeğiymiş gibi bahsediyor; bir anekdotu bitirir bitirmez hemen yeni bir fotoğraf, eskiz veya konsept panosu çıkarıyor.",
+      "Şu anda prestijli film okulu La Femis'te set tasarımı departmanının başına geçen Seibel için sinema ve televizyon kariyeri başlangıçta planlar arasında değildi. Bir doktor ailesinin çocuğu olarak dünyaya gelen Seibel tıp fakültesine kaydolmuştu ancak sonunda Paris'teki arkadaşlarını takip ederek mimarlık okuluna başladı. Bir gün, idolü Michel Legrand'ın müziklerini yaptığı bir müzikalin setini ziyaret etti.",
+      "Eve dönüp babasına \"Ne yapmak istediğimi biliyorum\" dediğini anlatan Seibel, babasının \"Mimar mı olacaksın?\" sorusuna \"Hayır, film setleri tasarlayacağım!\" yanıtını verdiğini belirtiyor.",
+      "Aklında belirli bir yönetmen de vardı. Seibel, \"E.T. en sevdiğim film. Ne zaman izlesem ağlarım\" diyor ve ekliyor: \"Hatırlıyorum da 'Spielberg ile çalışmak istiyorum' diye düşünmüştüm. Ama o zamanlar henüz sinema sektöründe bile değildim.\"",
+      "Sonunda bu dileği gerçekleşti ve \"Münih\" filminin Fransa ayağının denetçiliğini üstlendi. Bu tezahür ettirdiği tek zaman değildi. Bir keresinde bir yapım sorumlusuna Paris'te çekilen Amerikan yapımlarında çalışmayı çok istediğini söylemişti. Bir hafta sonra adam \"Sex and the City\" için aradı. Seibel gülerek o anları, \"Bu gerçekleştiğinde bir arkadaşım bana 'Sen biraz cadısın' demişti\" diye hatırlıyor.",
+      "Yol boyunca, \"G.I. Joe\" için Prag'da Fransız sokakları inşa etmek de dahil olmak üzere, benimsediği şehri yeniden yaratmak için başvurulan ilk kişi haline geldi. \"Paris benim uzmanlık alanım\" diyor.",
+      "Seibel, \"Marie Antoinette\" filminde set tasarımcısı K.K. Barrett ile birlikte çalışarak kıdemli sanat yönetmenliği yaptı. Ekibin Versailles'da çekim yapmak için sadece 19 günü vardı. Yirmi yıl sonra, Seibel'in çatı katında sakladığı çizimler, konsept panoları ve kalıp parçaları, Versailles'da filme adanan bir sergiye ilham kaynağı oldu.",
+      "\"Midnight in Paris\" için mülakata girdiğinde, akıl hocası olan Oscar ödüllü set tasarımcısı Rick Carter onu bir Parisli gibi giyinmeye (kot pantolon yok!) ve bütün dünyanın hayalini kurduğu Paris'i yeniden yaratmaya teşvik etmişti. Woody Allen ile bizzat tanışmadan bile işi kapmayı başardı.",
+      "Seibel, Damien Chazelle'in Netflix dizisi \"The Eddy\" üzerinde çalışırken Fransız yapımcı Raphaël Benoliel kendisine \"Emily\" projesiyle yaklaştı. Ancak menajeri bu konuda oldukça şüpheciydi."
+    ],
+    "category": "yabanci-dizi",
+    "tags": [
+      "Variety TV",
+      "Netflix",
+      "Emily in Paris",
+      "Sinema",
+      "Dizi"
+    ],
+    "source": {
+      "name": "Variety TV",
+      "url": "https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276/",
+      "image": "/img/from-midnight-in-paris-to-emily-in-paris-how-production-desi-1ir90z.jpg"
+    },
+    "publishedAt": "2026-12-31T11:04:18.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1g1cjet",
+    "rawTitle": "From ‘Midnight in Paris’ to ‘Emily in Paris,’ How Production Designer Anne Seibel Helped Create Hollywood’s Fantasy of the French Capital",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "n_1v6ulb_mybnahw1",
+    "slug": "snapchat-genc-kullanicilar-icin-gunluk-90-dakika-sinirina-gidiyor-9ertcg",
+    "title": "Snapchat, genç kullanıcılar için günlük 90 dakika sınırına gidiyor",
+    "excerpt": "Snap, ABD başsavcılarıyla varılan uzlaşma çerçevesinde 18 yaş altındaki kullanıcılar için mesajlaşma hariç 90 dakikalık kullanım sınırı getirmeyi kabul etti.",
+    "body": [
+      "Snap, ABD'deki eyalet başsavcılarıyla uzlaştı. 18 yaş altındaki kullanıcılar Snapchat'i mesajlaşma hariç günde en fazla 90 dakika kullanabilecek, şirket de yüz milyonlarca dolar ödeyecek."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "SOSYAL MEDYA",
+      "SNAPCHAT",
+      "TEKNOLOJİ"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/snapchat-gencler-90-dakika-sinir-350-milyon-dolar-uzlasma",
+      "image": "/img/snapchat-te-gen-lere-90-dakika-s-n-r-geliyor-j5alck.jpg"
+    },
+    "publishedAt": "2026-12-31T10:52:50.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 9.3,
+    "dedupeKey": "9ertcg",
+    "rawTitle": "Snapchat'te gençlere 90 dakika sınırı geliyor",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_ngn2ke_mybnahw9",
+    "slug": "alibaba-dan-ayni-gorsel-uzerinde-100-den-fazla-duzenleme-yapabilen-qwen--thmxym",
+    "title": "Alibaba'dan aynı görsel üzerinde 100'den fazla düzenleme yapabilen qwen-ımage-3.5",
+    "excerpt": "Alibaba'nın yeni yapay zeka görsel modeli Qwen-Image-3.5, ardışık düzenlemelerde kalite kaybını önleyerek aynı görsel üzerinde 100'den fazla modifikasyon gerçekleştirebiliyor.",
+    "body": [
+      "Çinli teknoloji devi Alibaba, görsel üretme ve düzenleme alanına odaklanan yeni yapay zeka modeli Qwen-Image-3.5'ı tanıttı. Model, özellikle aynı görsel üzerinde art arda yapılan düzenlemelerde ortaya çıkan kalite kayıplarının önüne geçmeyi amaçlıyor.",
+      "Bildiğiniz üzere yapay zeka destekli görsel düzenleme araçlarında, aynı görsel üzerinde birden fazla değişiklik yapıldığında, kullanıcıların müdahale etmek istemediği detaylar da değişebiliyor. Alibaba'nın aktardığına göre, daha önce üç ila beş düzenlemenin ardından görsellerdeki yüz hatları değişebiliyor ya da metinler bulanıklaşabiliyordu. Şirket, Qwen-Image-3.5 ile bu sayıyı 100'ün üzerine çıkardığını belirtiyor. Alibaba'nın paylaştığı örneklerden birinde Mona Lisa'nın kıyafetleri 500 kez değiştirilirken, bir diğerinde ise 158 ayrı düzenlemeyle bir mektup yazılıyor.",
+      "Bununla birlikte The Next Web'in aktardığına göre Alibaba, art arda yapılan düzenlemelerin görselde ne ölçüde değişikliğe yol açtığını gösteren herhangi bir test sonucu paylaşmadı. Ayrıca modelin düzenleme yapılan alanın dışındaki detayları korumasını sağlayan özellik, API'da varsayılan olarak kapalı geliyor.",
+      "Qwen-Image-3.5, kullanıcıların tek bir komutla 10'a kadar referans görseli bir araya getirmesine imkan tanıyor. Şeffaf arka plana sahip görseller oluşturabilen model, görsellere onlarca farklı dilde metin de ekleyebiliyor.",
+      "Modelin performansına baktığımızda ise kullanıcıların model isimlerini görmeden yapay zeka çıktıları arasında seçim yaptığı Arena platformunda dikkat çekici sonuçlar elde ettiğini görüyoruz. Tek görsel düzenleme kategorisinde 1.481 puan alan Qwen-Image-3.5, OpenAI'ın GPT-Image-2.6 modelinin bir versiyonuyla aynı puanı elde etti. Model, sıfırdan görsel üretme kategorisinde ise sekizinci sırada yer aldı.",
+      "Alibaba, Qwen-Image-3.5 ile 1K çözünürlüğünde görsel üretmek için görsel başına 0,012 dolar talep ediyor. Modele girdi olarak sunulan her bir görsel için ise ek olarak 0,008 dolar ücret alınıyor. Son olarak Alibaba'nın pek çok Qwen modelinden farklı olarak Qwen-Image-3.5'ın model ağırlıklarını açık olarak paylaşmadığını belirtelim. Model, şu an için yalnızca Alibaba'nın bulut altyapısı üzerinden kullanılabiliyor."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "ALIBABA",
+      "GÖRSEL ÜRETİMİ",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Webrazzi",
+      "url": "https://webrazzi.com/2026/12/31/alibaba-ayni-gorsel-uzerinde-100den-fazla-duzenleme-yapabilen-yapay-zeka-modeli-qwen-image-35i-tanitti/",
+      "image": "/img/alibaba-ayn-g-rsel-zerinde-100-den-fazla-d-zenleme-yapabilen-evyt3c.png"
+    },
+    "publishedAt": "2026-12-31T10:30:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "thmxym",
+    "rawTitle": "Alibaba, aynı görsel üzerinde 100'den fazla düzenleme yapabilen yapay zeka modeli Qwen-Image-3.5'ı tanıttı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1tuo14g_mybnahw2",
+    "slug": "2026-yilinda-teknoloji-dunyasina-damga-vuran-en-onemli-gelismeler-7ewuuh",
+    "title": "2026 yılında teknoloji dünyasına damga vuran en önemli gelişmeler",
+    "excerpt": "Yapay zekadan oyun dünyasına, akıllı telefonlardan yerli gelişmelere kadar 2026 yılında teknoloji gündemini meşgul eden başlıklar derlendi.",
+    "body": [
+      "iPhone Duo'dan GTA 6'ya, Türkçe Siri'den 5G'ye kadar yılın teknoloji gelişmelerini kategori kategori derledik. Yapay zeka, telefon, oyun ve Türkiye gündemi tek yerde."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "TEKNOLOJİ",
+      "YILIN ÖZETİ",
+      "GÜNDEM",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/2026-teknoloji-gundemi-yilin-one-cikanlari",
+      "image": "/img/2026-y-l-nda-teknoloji-g-ndeminde-neler-ya-and-i-te-ne-kanla-8suaun.png"
+    },
+    "publishedAt": "2026-12-31T10:18:34.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 9.3,
+    "dedupeKey": "7ewuuh",
+    "rawTitle": "2026 Yılında Teknoloji Gündeminde Neler Yaşandı? İşte Öne Çıkanlar",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_5fkuuk_mybnahvv",
+    "slug": "land-rover-arka-suspansiyon-hatasi-nedeniyle-15-bin-araci-geri-cagirdi-d873ta",
+    "title": "Land rover arka süspansiyon hatası nedeniyle 15 bin aracı geri çağırdı",
+    "excerpt": "ABD'de üretim hatası nedeniyle arka tekerlek bağlantı kolu zayıf kalan yaklaşık 15 bin yeni nesil Range Rover ve Range Rover Sport ücretsiz onarım için servise çağrılıyor.",
+    "body": [
+      "Land Rover, ABD’de yeni model yılına ait binlerce SUV’u servise çağırıyor. Sorun, araçların arka tarafında yer alan ve çoğumuzun adını bile duymadığı kritik bir metal parçada.",
+      "ABD Ulusal Karayolu Trafik Güvenliği İdaresine (NHTSA) yapılan bildirime göre geri çağırma, 10 Ağustos ile 11 Kasım 2026 arasında üretilen toplam 15.107 SUV’yi kapsıyor. Listede 8.183 adet 2027 Range Rover Sport ile 6.924 adet 2027 Range Rover bulunuyor.",
+      "Sorun, arka süspansiyonda yer alan ve arka tekerleklerin yolda doğru yöne bakmasını sağlayan metal bağlantı kolunda (rear toe link). Bu parçanın ağır araçların yükünü taşıyacak kadar sertleşmesi için fabrikada özel bir ısıl işlemden geçmesi gerekiyordu. Tedarik zincirinde bu adım atlandığı için bazı parçalar olması gerekenden zayıf kaldı.",
+      "Yeterince sertleşmemiş bu kollar; viraj dönerken, hızlanırken ya da fren yaparken oluşan baskıya dayanamayıp bükülebilir, hatta kırılabilir. Böyle bir durumda arka tekerleğin hizası bir anda bozulabileceği için araç direksiyon komutlarına beklenmedik tepkiler verebilir. Bu da sürücünün kontrolü kaybetmesi ve kaza riski anlamına geliyor.",
+      "Ana tedarikçi ZF Lemförder’in bir alt tedarikçisinde yaşanan üretim hatası, 11 Kasım 2026 itibarıyla montaj hatlarında düzeltildi. Şirketin bildirimine göre ABD’de bu soruna bağlı herhangi bir kaza, yaralanma, yangın ya da garanti başvurusu kayıtlara geçmedi. Araçlar için kullanmayın uyarısı da yayımlanmadı.",
+      "Şirket, NHTSA’nın 26V830 kampanya numarası ve kendi D178 dahili koduyla yetkili servisleri 31 Aralık 2026 itibarıyla harekete geçiriyor. Araç sahipleri şasi numarasıyla sorgulama yapıp 12 Şubat 2027’ye kadar postalanacak mektupları beklemeden servise başvurabilecek. Kontrol edilen parçalar gerekirse ücretsiz olarak yenilenecek."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "OTOMOTİV",
+      "LAND ROVER",
+      "GERİ ÇAĞIRMA"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/land-rover-range-rover-geri-cagirma-sebebi-h231523.html",
+      "image": "/img/land-rover-dan-15-bin-arac-kapsayan-geri-a-rma-i-te-sebebi-1we9ev.jpg"
+    },
+    "publishedAt": "2026-12-31T10:14:53.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "d873ta",
+    "rawTitle": "Land Rover’dan 15 Bin Aracı Kapsayan Geri Çağırma: İşte Sebebi",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_11n33t8_mybnahvd",
+    "slug": "openai-arayuz-degisikligi-chatgpt-de-mesaj-duzenleme-sorununa-yol-acti-lrpmy3",
+    "title": "OpenAI arayüz değişikliği chatgpt'de mesaj düzenleme sorununa yol açtı",
+    "excerpt": "OpenAI'ın modları birleştiren yeni güncellemesi sonrasında birçok kullanıcıda mesaj düzenleme simgesi kayboldu ve eski istemleri değiştirmek yeni sohbetlerin açılmasına neden olmaya başladı.",
+    "body": [
+      "ChatGPT’de mesajları düzenlemeye yarayan, çoğumuzun alışkanlık hâline getirdiği bir özellik, bazı kullanıcılarda ortadan kayboldu. Sorunun arkasında OpenAI’ın uygulamada yaptığı son değişiklik olduğu düşünülüyor.",
+      "OpenAI, aralık ayında Chat ve Work modlarını tek çatı altında birleştirmişti. Sekme değiştirmeden uygulama geliştirmek, sunum hazırlamak ya da webde görev yürütmek kâğıt üzerinde cazip duruyor. Ancak bu geçiş, bazı kullanıcılar için basit bir yazım hatasını düzeltmeyi bile zorlaştırdı.",
+      "Birleşmenin ardından OpenAI topluluk forumu mesaj düzenleme şikâyetleriyle dolmaya başladı. Aradan iki haftadan fazla zaman geçmesine rağmen, 2024’te mobil uygulamalara da gelen kalem simgesi bazı kullanıcılarda hâlâ geri dönmedi.",
+      "15 Aralık tarihli bir hata raporunda, web sürümündeki yeni sohbetlerde düzenle butonunun kaybolduğu bildirildi. 29 Aralık’ta GitHub’a düşen bir kayıt ise aynı sorunun macOS uygulamasında da yaşandığını gösterdi. Eski konuşmalar hâlâ düzenlenebilirken yeni açılan sohbetlerde bu seçenek görünmüyor.",
+      "Android kullanıcıları da forumda benzer sorunlardan yakınıyor. Android Authority’nin testinde Android uygulamasındaki geçmiş mesajlarda düzenleme seçeneği hiç çıkmadı. Web tarafında ise tutarsız bir tablo var. Bazı mesajlar sorunsuz değiştirilebiliyor, bazılarına ise müdahale edilemiyor ve bunun neye göre belirlendiği bilinmiyor.",
+      "Düzenle butonuna hâlâ erişebilen bazı kullanıcıları başka bir değişiklik bekliyor. Son mesaj dışındaki eski bir istemi değiştirmek istediğinizde ChatGPT artık aynı sohbette kalmak yerine ayrı bir konuşma başlatabiliyor.",
+      "Bu durum özellikle uzun araştırma, yazım ya da kodlama süreçlerinde işleri karıştırıyor. Eskiden tek sohbette farklı yanıt sürümleri arasında rahatça gezinebilen kullanıcılar, dallanmanın isteğe bağlı olmasını ve yerinde düzenleme deneyiminin geri gelmesini istiyor.",
+      "Bir OpenAI destek temsilcisi, 20 Aralık’ta topluluk forumunda yaptığı paylaşımda kaybolan düzenle seçeneğinin bilinen bir hata olduğunu ve incelendiğini doğruladı. Temsilci, şimdilik Instant’a geçmenin düzenleme seçeneğini geri getirebileceğini söyledi; ancak kalıcı düzeltme için bir takvim paylaşmadı.",
+      "GPT-6.2 Sol Instant ile yeni sohbet başlatmak bazı kullanıcıların bu işlevi korumasını sağlamış. Son bildirimler ise bu geçici çözümün herkes için güvenilir çalışmadığını gösteriyor."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "CHATGPT",
+      "OPENAI",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/openai-chatgpt-duzenle-butonu-hatasi-h231529.html",
+      "image": "/img/opena-n-yeni-d-zenlemesi-chatgpt-de-sorun-yaratt-kr6wp.jpg"
+    },
+    "publishedAt": "2026-12-31T10:14:17.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "lrpmy3",
+    "rawTitle": "OpenAI’ın Yeni Düzenlemesi ChatGPT’de Sorun Yarattı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1m6ekwc_mybnahvx",
+    "slug": "xiaomi-nin-genel-amacli-yeni-robotu-fabrikada-20-saat-kesintisiz-calisti-yzq8un",
+    "title": "Xiaomi'nin genel amaçlı yeni robotu fabrikada 20 saat kesintisiz çalıştı",
+    "excerpt": "Xiaomi'nin tanıttığı Xiaomi-Robotics-2 genel amaçlı yapay zeka modeli, daha önce görmediği ortamlarda ve görevlerde ek eğitime gerek duymadan binlerce kutuyu hatasız katlamayı başardı.",
+    "body": [
+      "Xiaomi’nin Yeni Robotu 3.294 Kutu Katlayıp 20 Saat Kesintisiz Çalıştı!",
+      "Xiaomi, robotların yeni ortamlarda ek eğitime gerek duymadan çalışmasını hedefleyen Xiaomi-Robotics-2'yi tanıttı. Fabrikadaki 20 saatlik sınav, genel amaçlı bu yapay zekâ modelinin iddiasını rakamlara döküyor.",
+      "Robotların çoğu yalnızca eğitildiği işleri güvenle yapabiliyor. Talimat ya da çevre biraz değişince performans bozuluyor. Xiaomi'nin yeni temel modeli, robotların alışık olmadıkları ortamlara uyum sağlamasını amaçlıyor.",
+      "Şirkete göre model, açık uçlu dil talimatlarını izleyerek 200'den fazla işi tamamladı. Bunların arasında esnek nesneleri tutmak, mafsallı parçaları çalıştırmak ve aletleri kullanmak da var. Hepsi modelin eğitim sırasında karşılaşmadığı işlerdi.",
+      "Xiaomi, iki robotu fabrikada ve evde sınadı. Xiaomi EV Super Factory'deki kutu katlama istasyonunda robotlar 20 saat boyunca durmadan çalışıp 3.294 kutu katladı. Çalışırken tutuş hatalarını düzeltti, olası çarpışmalardan kaçındı.",
+      "Ev testinde de benzer bir tablo vardı. Robotlar, çamaşır makinesine çamaşır yerleştirme ve dolaba kaldırma işini insan müdahalesi olmadan 25 dakikadan uzun süre sürdürdü. Yumuşak çamaşırları taşıdılar, çamaşır makinesi ve dolap kapılarını açıp kapattılar.",
+      "Yedi görev, modelin tanımadığı ortamlarda çalışabildiğini gösterdi. Robotlar doğal dil talimatlarıyla 3D yazıcıdan bitmiş parçayı aldı, el arabası itti, musluğu açtı, bir insanın saçını taradı, su ısıtıcısını çalıştırdı, yer sildi ve paket aldı. Yerler de nesneler de eğitim verisinde yoktu. Eğitim verisinde 3D yazıcı kullanan bir robot örneği bile bulunmuyordu.",
+      "Bu esnekliğin bir nedeni verinin çeşitliliği. Model, 20'den fazla farklı robot donanımından alınan manipülasyon verisiyle eğitildi. Buna insanların birinci şahıs kayıtları ve UMI verileri de eklendi.",
+      "Xiaomi'ye göre yeni model, nesne tutma ve taşıma gibi altı zor görevde önceki modeli Xiaomi-Robotics-1'i ve π0.5 adlı rakip modeli geride bıraktı. Başarı oranı onların ortalamasının iki katından fazlaydı. Şirket ayrıca, bu iki modelin performansına ulaşmak için onlara göre çok daha az ek eğitim verisinin yettiğini söylüyor. Bu veri, modelin belirli bir işe alıştırılması için kullanılan verinin yalnızca beşte biri kadar.",
+      "Altı boyutta 48 görevle yapılan başka bir testte, 96. denemede ortalama ilerleme yüzde 78,1, başarı oranı ise yüzde 54,2'ydi. Yani model, her denemede işi sonuna kadar götürmüyor. Hatalı bir hareketten sonra önceki gözlemlerden ve geri bildirimlerden yararlanıp kendini düzeltebiliyor.",
+      "Xiaomi, modeli yakında açık kaynak yapıp API hizmeti de sunmayı planlıyor. Bu, geliştiricilerin ve araştırmacıların modelin üzerine yeni işler inşa etmesine yol açabilir."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "ROBOTİK",
+      "XIAOMI"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/xiaomi-robotics-2-robot-modeli-h231511.html",
+      "image": "/img/xiaomi-nin-yeni-robotu-3-294-kutu-katlay-p-20-saat-kesintisi-cmmzap.jpg"
+    },
+    "publishedAt": "2026-12-31T10:13:43.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "yzq8un",
+    "rawTitle": "Xiaomi’nin Yeni Robotu 3.294 Kutu Katlayıp 20 Saat Kesintisiz Çalıştı!",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "f_1o55b1p_mybnb6ah",
+    "slug": "2027-yilinin-muzik-yildizi-d-leesa-yatak-odasindan-muzik-dun-1o55b1",
+    "title": "2027 yılının müzik yıldızı d’leesa yatak odasından müzik dünyasına adını yazdırıyor",
+    "excerpt": "Atlanta merkezli 22 yaşındaki şarkıcı şahsen utangaç olabilir ancak kamerada akılda kalıcı R&B tarzıyla büyüleyici bir auraya sahip. Sanatçı, gelecek dönem kültür ipuçları arasında dikkat çekiyor.",
+    "body": [
+      "Atlanta merkezli 22 yaşındaki şarkıcı şahsen utangaç olabilir ancak kamerada, akılda kalıcı ve samimi R&B tarzının Kendin-Yap cazibesini gölgede bırakan büyüleyici bir varlığa sahip. Georgia eyaletinin Atlanta şehrinden gelen sanatçı Kelela, Tirzah ve Lady Gaga sevenler için öneriliyor ve sırada The Lovestruck Tour 2027 turnesi yer alıyor. D’Leesa’nın Healer adlı tekli parçasının videosunda basit bir kurulum bulunuyor. Siyah bir boşluğun merkezinde oturuyor ve ince hareketleri gecikmeli kamera efektiyle güçlendiriliyor. Ancak baslar yükseldikçe ve sevgilisinin acısını dindirme sözü verdikçe bu küçük jestlerin etkisi artıyor."
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "The Guardian Culture",
+      "Kültür Sanat",
+      "Müzik",
+      "R&B"
+    ],
+    "source": {
+      "name": "The Guardian Culture",
+      "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+      "image": "https://i.guim.co.uk/img/media/3560732cd02354b7297dc328d51db120dd7d1de2/0_46_700_560/master/700.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=60e6118c584190ba0e68a2e0057b93bb"
+    },
+    "publishedAt": "2026-12-31T10:00:47.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 5.5,
+    "dedupeKey": "foreign:1o55b1p",
+    "rawTitle": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "n_1rm3we4_mybnahvk",
+    "slug": "kitap-tasarimli-wi-fi-7-router-huawei-wifi-mesh-x2-pro-incelemesi-1e15uq",
+    "title": "Kitap tasarımlı wi-fi 7 router: huaweı wifi mesh x2 pro incelemesi",
+    "excerpt": "HUAWEI'nin yeni nesil Wi-Fi 7 destekli Mesh X2 Pro modeli, kitap esintili şık tasarımı, katlar arası özel antenleri ve 3,6 Gbps hız vadeli altyapısıyla evdeki internet deneyimini dönüştürüyor.",
+    "body": [
+      "İnternet bağlantısı artık yalnızca bilgisayar veya akıllı telefonlarla sınırlı değil. Akıllı televizyonlar, oyun konsolları, tabletler, güvenlik kameraları, akıllı ev ürünleri ve diğer kablosuz cihazlar aynı ağa bağlanarak internet kullanıyor.",
+      "Özellikle birden fazla odası bulunan geniş evlerde veya dubleks dairelerde tek bir yönlendiricinin sunduğu kablosuz kapsama alanı yeterli olmayabiliyor. Modeme uzak odalarda bağlantı hızının düşmesi, bazı noktalarda Wi-Fi sinyalinin zayıflaması ve aynı anda çok sayıda cihaz bağlandığında performansın değişmesi gibi sorunlar kullanıcı deneyimini olumsuz etkileyebiliyor.",
+      ", tam da bu ihtiyaçlara yönelik geliştirilen yeni nesil Mesh ağ çözümlerinden biri olarak öne çıkıyor. Wi-Fi 7 teknolojisini destekleyen model, 3,6 Gbps‘ye ulaşan teorik kablosuz bağlantı hızı, çoklu anten sistemi, akıllı Mesh teknolojisi ve farklı büyüklükteki yaşam alanlarına uyarlanabilen paket seçenekleriyle evdeki internet deneyimini iyileştiriyor.",
+      "Ürünü farklılaştıran noktalar arasında yalnızca bağlantı performansı bulunmuyor. Kitap formundan ilham alan tasarımı, katlar arası kapsama için geliştirilen antenleri, oyun trafiğine öncelik veren Game Turbo özelliği ve HUAWEI AI Life uygulaması üzerinden sunulan ağ yönetimi araçları da cihazın öne çıkan özellikleri arasında yer alıyor.",
+      "KİTAP TASARIMINDAN İLHAM ALAN ŞIK TASARIM",
+      "Yönlendiriciler genellikle evin dekorasyonundan bağımsız olarak tasarlanan, antenleri dışarıda bulunan ve teknik görünümüyle öne çıkan cihazlar. HUAWEI WiFi Mesh X2 Pro ise bu geleneksel tasarımdan farklı bir yaklaşım benimsiyor.",
+      "Kitap formundan ilham alan dikey gövde tasarımı, cihazın yaşam alanlarında daha kolay konumlandırılmasını sağlıyor. Yaklaşık 191,7 mm yüksekliğe, 51,1 mm genişliğe ve 141,1 mm derinliğe sahip olan modelin ağırlığı ise yaklaşık 475 gram.",
+      "Dış antenlerin bulunmadığı tasarım, cihazın daha sade görünmesine yardımcı oluyor. Toprak Kahvesi renk seçeneğiyle sunulan ürünün ön kapağı da değiştirilebiliyor. Kutudan çıkan Taş Grisi kapak sayesinde kullanıcılar cihazın görünümünü farklı dekorasyonlara uyarlayabiliyor.",
+      "Bu yaklaşım özellikle yönlendiricisini dolap içine saklamak yerine açık bir alanda konumlandırmak isteyenler açısından önemli. Çünkü Mesh sistemlerinde daha iyi kapsama elde etmek için cihazların mümkün olduğunca uygun ve açık noktalarda konumlandırılması gerekiyor.",
+      "Wi-Fi 7 TEKNOLOJİSİYLE 3,6 GBPS BAĞLANTI HIZI",
+      "HUAWEI WiFi Mesh X2 Pro’nun en önemli özelliklerinden biri Wi-Fi 7 desteği. Yeni nesil kablosuz bağlantı standardı, özellikle yüksek bant genişliğine ihtiyaç duyan uygulamalarda ve aynı anda çok sayıda cihazın ağa bağlandığı ortamlarda daha verimli bir bağlantı altyapısı vadediyor.",
+      "Model, 2,4 GHz ve 5 GHz olmak üzere iki farklı frekans bandı üzerinden çalışıyor. Huawei’nin açıkladığı teknik değerlere göre 2,4 GHz bandında 688 Mbps, 5 GHz bandında ise 2.882 Mbps teorik kablosuz bağlantı hızı sunuluyor. Bu iki değerin toplamı 3.570 Mbps’ye, yani yaklaşık 3,6 Gbps seviyesine ulaşıyor.",
+      "Wi-Fi 7’nin sunduğu avantajlar yalnızca yüksek bağlantı hızıyla da sınırlı değil. Modelde Multi-Link Operation (MLO), 4K-QAM ve Multi-RU gibi yeni nesil kablosuz ağ teknolojileri bulunuyor.",
+      ", uyumlu cihazların birden fazla frekans bandını kullanarak bağlantı kapasitesini artırmasına ve gecikmeyi azaltmasına yardımcı oluyor. Bu özellik özellikle çevrim içi oyunlar, görüntülü görüşmeler ve düşük gecikmenin önemli olduğu uygulamalarda avantaj sağlayabiliyor.",
+      "ise kablosuz bağlantı üzerinden daha fazla verinin aktarılmasına olanak tanıyor. Huawei, bu teknolojinin veri aktarım hızını yüzde 20’ye kadar artırabildiğini belirtiyor. Multi-RU desteği de kablosuz ağ kaynaklarının daha verimli kullanılmasına yardımcı oluyor. Bu teknolojilerin gerçek avantajlarından yararlanabilmek için bağlantı kurulan cihazların da ilgili Wi-Fi 7 özelliklerini desteklemesi gerekiyor.",
+      "Kablosuz bağlantının yanı sıra kablolu ağ bağlantısına da önem veren HUAWEI WiFi Mesh X2 Pro, toplam dört Ethernet bağlantı noktasına sahip. Bunların ikisi 2,5 Gigabit Ethernet, diğer ikisi ise Gigabit Ethernet standardını destekliyor.",
+      "2,5 Gigabit Ethernet bağlantıları özellikle yüksek hızlı internet paketlerinden ve yerel ağ aktarımından yararlanmak isteyen kullanıcılar için önemli. Örneğin uyumlu bir bilgisayar, NAS depolama ünitesi veya ağ cihazı bu bağlantı noktaları üzerinden yönlendiriciye bağlanabiliyor.",
+      "Gigabit Ethernet bağlantıları ise akıllı televizyon, oyun konsolu ve diğer sabit ağ cihazları için kullanılabiliyor. Böylece kablosuz bağlantıya ihtiyaç duymayan cihazlar doğrudan Ethernet üzerinden ağa dahil edilebiliyor.",
+      "WAN ve LAN işlevlerinin otomatik algılanması da bağlantı kurulumunu kolaylaştıran ayrıntılardan biri. Kullanıcıların bağlantı noktalarını manuel olarak yapılandırması gerekmiyor.",
+      "Özellikle 1 Gbps ve üzerindeki internet paketlerinden yararlanan kullanıcılar için 2,5 Gigabit Ethernet desteği önemli bir avantaj. Bununla birlikte internet bağlantısının gerçek hızının servis sağlayıcının sunduğu paketle ve kullanılan diğer ağ donanımlarıyla sınırlı olduğunu belirtmek gerekiyor.",
+      "AKILLI MESH TEKNOLOJİSİYLE EVİN TAMAMINDA KESİNTİSİZ WI-FI",
+      "HUAWEI WiFi Mesh X2 Pro’nun temel çalışma mantığını Mesh ağ teknolojisi oluşturuyor. Geleneksel kablosuz yönlendiricilerde sinyal, cihazın bulunduğu noktadan çevreye yayılıyor. Ancak duvarlar, katlar, mobilyalar ve evin mimari yapısı sinyalin uzak noktalara ulaşmasını zorlaştırabiliyor. Mesh sistemlerinde ise birden fazla yönlendirici birbiriyle iletişim kurarak tek bir kablosuz ağ oluşturuyor.",
+      "X2 Pro, ana yönlendiriciye eklenen diğer Mesh üniteleri sayesinde evin farklı bölümlerinde daha geniş bir kapsama alanı oluşturabiliyor. Böylece kullanıcıların her oda için ayrı bir kablosuz ağ oluşturmasına gerek kalmıyor. Sistem genelinde tek bir Wi-Fi adı ve parola kullanılıyor. Kullanıcı evin içerisinde hareket ettiğinde akıllı telefon, tablet veya bilgisayar gibi cihazlar uygun Mesh ünitesine otomatik olarak geçiş yapabiliyor.",
+      "Bu özellik özellikle geniş evlerde, uzun koridorlarda ve birden fazla odanın bulunduğu yaşam alanlarında kullanışlı. Örneğin ana yönlendiricinin bulunduğu salondan yatak odasına geçildiğinde bağlantının manuel olarak değiştirilmesine gerek kalmıyor. Sistem, cihazın bulunduğu konuma ve mevcut sinyal durumuna göre uygun bağlantıyı kullanmasına yardımcı oluyor.",
+      "önemli avantajlarından biri de kablolu ve kablosuz bağlantı seçeneklerini desteklemesi. Evinde Ethernet kablolaması bulunan kullanıcılar Mesh ünitelerini kablo üzerinden birbirine bağlayabiliyor. Bu yöntem, üniteler arasındaki kablosuz iletişim yükünü azaltarak daha kararlı bir bağlantı elde edilmesine yardımcı olabiliyor. Ethernet kablolaması bulunmayan evlerde ise üniteler kablosuz olarak eşleştirilebiliyor. Böylece yeni kablo hatları çekmeden evin farklı noktalarına ağ genişletme imkanı sağlanıyor.",
+      "KATLAR ARASI BAĞLANTI İÇİN ÖZEL ANTEN TASARIMI",
+      "Çok katlı evlerde Wi-Fi bağlantısında karşılaşılan en önemli sorunlardan biri sinyalin farklı katlara ulaşması. Özellikle betonarme döşemeler ve kalın duvarlar kablosuz sinyalin gücünü önemli ölçüde etkileyebiliyor. HUAWEI WiFi Mesh X2 Pro, bu ihtiyacı dikkate alan özel bir anten sistemiyle geliyor.",
+      "Modelde 2,4 GHz bandı için iki, 5 GHz bandı için dört anten bulunuyor. HUAWEI’nin açıkladığı anten mimarisinde yatay kapsama için iki anten, çok yönlü bağlantı için iki anten ve katlar arası kapsama için iki özel anten kullanılıyor.",
+      "Bu yapı, kablosuz sinyalin yalnızca aynı düzlemde değil, farklı katlarda da daha verimli yayılmasını hedefliyor. Özellikle dubleks dairelerde veya birden fazla katı bulunan müstakil evlerde Mesh ünitelerinin doğru konumlandırılmasıyla daha dengeli bir kapsama alanı oluşturulabiliyor.",
+      "Burada Mesh sisteminin yerleşimi de en az anten tasarımı kadar önemli. Örneğin ana yönlendiriciyi evin bir köşesine yerleştirmek yerine mümkün olduğunca merkezi bir noktada konumlandırmak, diğer ünitelerle kurulacak bağlantının kalitesini artırabiliyor. Ek ünitelerin de ana yönlendiriciyle bağlantıyı tamamen kaybedecek kadar uzak olmaması gerekiyor.",
+      "HUAWEI AI LIFE İLE KOLAY AĞ YÖNETİMİ",
+      "HUAWEI WiFi Mesh X2 Pro, ağ yönetimi için HUAWEI AI Life uygulamasından yararlanıyor. iOS, Android ve HarmonyOS platformlarında kullanılabilen uygulama, ağın farklı özelliklerini akıllı telefon üzerinden yönetmeye imkan tanıyor.",
+      "Özellikle Mesh sistemlerinde ek ünitelerin doğru konumlandırılması önemli olduğu için uygulamanın sunduğu sinyal takibi işlevi dikkat çekiyor. Kullanıcılar Mesh ünitelerinin bağlantı durumunu ve sinyal gücünü uygulama üzerinden görüntüleyebiliyor. Sistem, evin yerleşim planına göre Mesh ünitelerinin daha verimli çalışabileceği konumlar konusunda da öneriler sunabiliyor.",
+      "Mesh göstergesi sayesinde ek yönlendiricinin bağlantısının güçlü, orta veya zayıf olup olmadığı takip edilebiliyor. Bağlantının kesilmesi durumunda da kullanıcı ağın durumunu uygulama üzerinden kontrol edebiliyor.",
+      "Uygulamanın sunduğu diğer önemli özelliklerden biri ebeveyn denetimi. Ebeveynler çocukların internet kullanım sürelerine sınırlar koyabiliyor, belirli web sitelerine erişimi kısıtlayabiliyor ve çevrim içi aktiviteleri daha kontrollü hale getirebiliyor. Oyun, video ve sosyal ağ gibi farklı kategorilerde erişim kısıtlamaları oluşturulabilmesi de özellikle çocuklu aileler için kullanışlı bir özellik.",
+      "GAME TURBO İLE ÇEVRİM İÇİ OYUNLARA ÖNCELİK",
+      "HUAWEI WiFi Mesh X2 Pro, oyun oynayan kullanıcıları da hedefleyen bazı bağlantı optimizasyonlarına sahip. Bunların başında Game Turbo geliyor. Bu özellik, desteklenen oyunları otomatik olarak algılayarak oyun trafiğine öncelik verilmesine yardımcı oluyor.",
+      "Ev içerisinde birden fazla cihazın aynı anda internet kullandığı senaryolarda ağ trafiğinin yönetilmesi önem kazanıyor. Örneğin bir kullanıcı çevrim içi oyun oynarken başka bir cihazda yüksek çözünürlüklü video izlenmesi veya büyük dosyaların indirilmesi bağlantı deneyimini etkileyebiliyor. Game Turbo, oyun verilerinin ağ üzerindeki önceliğini artırarak bu tür durumlarda daha kararlı bir bağlantı sunmayı amaçlıyor.",
+      "Huawei’nin paylaştığı verilere göre özellik 90’dan fazla oyunu destekliyor ve belirli test koşullarında gecikmeyi yüzde 37’ye kadar azaltabiliyor. Ancak bu oranın her oyunda ve her internet bağlantısında aynı sonucu vereceği düşünülmemeli.",
+      "Cihazda ayrıca GearUP teknolojisi de bulunuyor. Bu teknoloji, oyun bağlantısında veri trafiğinin izlediği yolu optimize ederek ağ yoğunluğunun azaltılmasına yardımcı olmayı hedefliyor. Böylece oyun sunucularına bağlantı, yükleme süreleri ve komutlara verilen tepkiler açısından daha iyi bir deneyim amaçlanıyor.",
+      "HUAWEI HOMESEC İLE AĞ GÜVENLİĞİ",
+      "Ev ağında çok sayıda cihazın bulunması, güvenlik konusunu da önemli hale getiriyor. Akıllı ev ürünleri, bilgisayarlar, telefonlar ve diğer bağlı cihazlar aynı ağ üzerinden iletişim kurduğu için kablosuz ağın korunması gerekiyor.",
+      "HUAWEI WiFi Mesh X2 Pro, bu konuda HUAWEI HomeSec güvenlik teknolojisini destekliyor. Sistem, Wi-Fi ağına yönelik kaba kuvvet saldırılarını önlemeye yardımcı olan güvenlik koruması sunuyor. Ayrıca yerleşik güvenlik duvarı desteği de bulunuyor.",
+      "Kablosuz ağ güvenliği tarafında WPA2-PSK ve WPA3-SAE gibi güvenlik standartları destekleniyor. Kullanıcılar güvenilir cihazlar ve engellenen cihazlar için listeler oluşturabiliyor.",
+      "Ebeveyn denetimi özellikleri de ağ güvenliğinin bir başka parçası olarak değerlendirilebilir. Belirli internet sitelerine erişimin engellenebilmesi ve çocukların çevrim içi kullanım sürelerinin sınırlandırılması, evde daha kontrollü bir internet ortamı oluşturulmasına yardımcı oluyor.",
+      "FARKLI BÜYÜKLÜKTEKİ EVLERE UYGUN ÜÇ PAKET SEÇENEĞİ",
+      "HUAWEI WiFi Mesh X2 Pro, farklı yaşam alanlarının ihtiyaçlarına cevap verebilmek için tekli, ikili ve üçlü paket seçenekleriyle sunuluyor. Huawei’nin laboratuvar verilerine göre paketlerin hedeflediği kapsama alanları şöyle:",
+      "Paket Hedeflenen kapsama alanı Tekli paket: 100 metrekare İkili paket: 100-200 metrekare Üçlü paket: 200-300 metrekare",
+      "Tekli paket, daha küçük dairelerde veya tek bir yönlendiriciyle kapsama alanını genişletmek isteyen kullanıcılar için düşünülebilir. İkili paket, geniş tek katlı evler ve dubleks daireler için daha uygun bir seçenek olarak konumlandırılıyor. Üçlü paket ise büyük evlerde ve birden fazla katı bulunan villalarda daha geniş bir kapsama alanı oluşturmayı hedefliyor.",
+      "Burada yalnızca evin metrekaresine bakarak seçim yapmak yeterli değil. Duvarların kalınlığı, kullanılan yapı malzemeleri, odaların konumu ve yönlendiriciler arasındaki mesafe de kablosuz bağlantıyı doğrudan etkiliyor. Bu nedenle belirtilen kapsama alanları garanti edilen kullanım mesafeleri değil, Huawei’nin laboratuvar verilerine dayanan yaklaşık değerler olarak değerlendirilmeli. Ayrıca ayrı satın alınan tekli ünitelerin HUAWEI AI Life uygulaması üzerinden eşleştirilmesi gerekiyor. Sıra dışı ve sunduğu güçlü performansla beğenimizi kazanan cihazı buraya tıklayrak satın alabilirsiniz.",
+      "HUAWEI WIFI MESH X2 PRO DETAYLAR",
+      "Cihaz, Taş Grisi, Meşe Beyazı, Toprak Kahvesi olmak üzere üç farklı renk seçeneğiyle geliyor",
+      "HUAWEI WiFi Mesh X2 Pro, geleneksel yönlendiricilerin teknik görünümünden ayrılarak yaşam alanlarının dekorasyonuna uyum sağlayan şık ve minimalist bir görünüm sunuyor",
+      "Bağlantınızı tek bakışta kontrol edin",
+      "Kullanıcılar uygulama üzerinden Wi-Fi durumunu görüntülebiliyor, bağlantı sorunlarını giderebiliyor ve ağlarıbnı iyileştirecek önerilere tek yerden ulaşabiliyor",
+      "Yüksek performanslı anten sistemi",
+      "HUAWEI Wi-Fi Mesh X2 Pro, geniş sinyal kapsaması sağlamak ve Wi-Fi sinyalinin ulaşmadığı noktaları azaltmak için tasarlanmış durumda",
+      "Huawei AI Life uygulaması çocuklarınızın internetteki deneyimini yönetmeye ve onları uygunsuz içeriklerden korumaya yardımcı oluyor",
+      "Odalar arasında otomatik bağlantı geçişi",
+      "Kullanıcılar odalar arasında dolaşırken cihazlar sinyaller arasında otomatik geçiş yapabiliyor",
+      "HUAWEI WIFI MESH X2 PRO TEKNİK ÖZELLİKLER",
+      "Kablosuz iletim hızı Wi-Fi 7 2 × 2",
+      "Toplam teorik bağlantı hızı: 3.570 Mbps",
+      "Uygulama HUAWEI AI Life iOS/Android/HarmonyOS",
+      "2 × 10/100/1000/2500 Mbps otomatik hız uyarlamalı ağ bağlantı noktası 2 × 10/100/1000 Mbps otomatik hız uyarlamalı ağ bağlantı noktası (WAN ve LAN işlevleri otomatik algılanır.)",
+      "Boyutlar 191,7 x 51,1 x 141,1 mm"
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "TEKNOLOJİ",
+      "HUAWEI",
+      "WIFI 7"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/kitaplardan-ilham-alan-tasarim-guclu-baglanti-huawei-wifi-mesh-x2-pro-incelemesi/",
+      "image": "/img/kitaplardan-ilham-alan-tasar-m-g-l-ba-lant-huawe-wifi-mesh-x-gj08d8.jpg"
+    },
+    "publishedAt": "2026-12-31T09:58:30.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "1e15uqs",
+    "rawTitle": "Kitaplardan ilham alan tasarım, güçlü bağlantı; HUAWEI WiFi Mesh X2 Pro incelemesi",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_6g4amb_mybnahvl",
+    "slug": "nvidia-videolari-duzenlenebilir-blender-sahnelerine-ceviren-sceneanythin-17ca4y",
+    "title": "Nvidia, videoları düzenlenebilir blender sahnelerine çeviren sceneanything aracını duyurdu",
+    "excerpt": "Nvidia'nın geliştirdiği SceneAnything sistemi, ham veya yapay zeka ürünü videoları nesneleri, ışıkları ve materyalleriyle birlikte tam düzenlenebilir Blender sahnelerine dönüştürüyor.",
+    "body": [
+      "Nvidia bu sefer kamera kullanılarak çekilen ya da yapay zekayla üretilen videoları düzenlenebilir Blender sahnelerine dönüştürebilen SceneAnything sistemiyle dikkat çekti. Şirketin açıklamasına göre bu yenilikçi sistem sahnedeki nesneleri ne olduklarını net şekilde belirten adlarla ayrı ayrı mesh olarak oluşturuyor, malzemeleri, ışıklandırmayı ve desteklenen hareketleri de sahneye aktarıyor.",
+      "Kullanıcılar sahneye farklı açılardan bakabiliyor, ışığı değiştirebiliyor, nesneleri taşıyabiliyor ya da silebiliyor. Araç, metinden video üretimiyle birlikte kullanıldığında metinden sahne oluşturmaya da imkan tanıyor. Sistem henüz herkese açılmış değil ancak Nvidia, resmi araştırma sayfası üzerinde SceneAnything kullanılarak hazırlanan 100 farklı düzenlenebilir Blender sahnesini indirilebilir olarak paylaşıyor.",
+      "Hatta örnek sahneler arasında Konya’daki Mevlana Müzesi de bulunuyor. Bu sistem kullanıma sunulduğu zaman animasyon ve oyun stüdyolarına ciddi zaman kazandırabilir."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "NVIDIA",
+      "BLENDER",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/nvidiadan-videolari-duzenlenebilir-blender-sahnelerine-donusturen-yeni-sistem-sceneanythingvideo/",
+      "image": "/img/nvidia-dan-videolar-d-zenlenebilir-blender-sahnelerine-d-n-t-16vjww.jpg"
+    },
+    "publishedAt": "2026-12-31T09:26:31.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "17ca4yo",
+    "rawTitle": "Nvidia’dan videoları düzenlenebilir Blender sahnelerine dönüştüren yeni sistem: “SceneAnything” [Video]",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "f_n59ckb_mybnaw2q",
+    "slug": "kazuo-ishiguro-ve-ottessa-moshfegh-gibi-yazarlarin-yeni-roma-n59ckb",
+    "title": "Kazuo Ishiguro ve Ottessa Moshfegh Gibi Yazarların Yeni Romanları Yılın En İyileri Arasında",
+    "excerpt": "Kazuo Ishiguro, Ottessa Moshfegh ve Percival Everett'in yeni romanları önümüzdeki yılın en çok beklenen edebi olayları arasında yer alıyor. Edebiyat dünyası, usta yazarların merak uyandıran yeni eserleriyle yıla güçlü bir başlangıç yapmaya hazırlanıyor.",
+    "body": [
+      "Kazuo Ishiguro, Ottessa Moshfegh ve Percival Everett'in yeni romanları önümüzdeki yılın öne çıkan edebi olayları arasında yer alıyor. Yıl, kült bir Amerikan yazarın uzun süredir beklenen dönüşüyle başlıyor. Donald Antrim’in çeyrek asırdan uzun süredir yazdığı ilk romanı olan My Eliot (Granta, Ocak), kahramanı Donald'ın ailesinin hayaletleri ve orta yaşın zorluklarıyla hesaplaştığı, T.S. Eliot'ın parlayan yeşil bir keseli sıçan olarak yer aldığı ve aşkın bir yaban havucunun boy gösterdiği saykodelik, eğlenceli-hüzünlü otokurgusal bir macera sunuyor. Kazuo Ishiguro da Miss Lambert Steps Aboard Danger (Faber, Mart) adlı eseriyle benzer şekilde sıra dışı bir ruh halinde okurlarının karşısına çıkmaya hazırlanıyor."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "The Guardian Books",
+      "Edebiyat",
+      "Kitap",
+      "Kültür Sanat",
+      "Roman"
+    ],
+    "source": {
+      "name": "The Guardian Books",
+      "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
+      "image": "https://i.guim.co.uk/img/media/ec8d9aca68b0442e31a0c55504206a4aee1e7fd1/0_0_2953_2362/master/2953.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fc2a08483423bb700122bd03fd85d707"
+    },
+    "publishedAt": "2026-12-31T09:00:47.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": false,
+    "score": 5.5,
+    "dedupeKey": "foreign:n59ckb",
+    "rawTitle": "Books to look out for in 2027 – fiction",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_n59ckb_mybnb97v",
+    "slug": "2027-yilinda-merakla-beklenen-kurgu-romanlar-ve-one-cikan-es-n59ckb",
+    "title": "2027 Yılında Merakla Beklenen Kurgu Romanlar ve Öne Çıkan Eserler",
+    "excerpt": "Kazuo Ishiguro, Ottessa Moshfegh ve Percival Everett'in yeni romanları önümüzdeki yılın öne çıkan olayları arasında yer alıyor.",
+    "body": [
+      "From left: Percival Everett, Margaret Atwood, Han Kang, Kazuo Ishiguro and Ottessa Moshfegh. Composite: AFP,Getty Images, AP, Dan Tuffs and Natalie Foss",
+      "Books to look out for in 2027 – fiction",
+      "New novels by Kazuo Ishiguro, Ottessa Moshfegh and Percival Everett are among the highlights of the year ahead",
+      "The year begins with the long-awaited return of a cult American writer. Donald Antrim’s My Eliot (Granta, January), his first novel in more than a quarter of a century, is a psychedelic, funny-sad autofictional romp in which the protagonist Donald reckons with the ghosts of his family and the difficulties of midlife – featuring TS Eliot as a glowing green possum, and a transcendental parsnip.",
+      "Kazuo Ishiguro is also in a quirky mood with Miss Lambert Steps Aboard Danger (Faber, March), a spy thriller-cum-musical comedy set in prewar England against the rise of nazism. With influences galore from Wodehouse to Tintin, Christie to The 39 Steps, and characters who frequently burst into song, it’s a knowing caper lit by the glow of nostalgia, with shadows pressing in from all sides.",
+      "There’s music and darkness from Percival Everett, too, as he follows the Booker-shortlisted James with the story of a gifted black music student conscripted to fight in the first world war. Serious Music (Mantle, March) moves from the Somme trenches to Paris jazz clubs and the US White House as it interrogates racism’s impact on art and celebrates the freedom of creativity.",
+      "Other big names include Haruki Murakami with The Tale of Kaho (Harvill, September), the zany adventures of a children’s book illustrator after a bad blind date, and new stories from Margaret Atwood about long-married couple Nell and Tig, collected with previous tales in Nell and Tig: the Whole Story (Chatto & Windus, September). In The Yellow Corridor by Roddy Doyle (Faber, September) a retired Dublin teacher meets an old student and is reminded of his fresh-faced young self and ambitions to write.",
+      "Ottessa Moshfegh’s Only Children (Jonathan Cape, July) puts an alienated teenager in a seaside apartment with no one to meet but his social worker and little to do but make prank phone calls, for a story about the dangers of love and delusion; while Tessa Hadley’s Two Daughters (Cape, August) is a family saga about secrecy and adoption. Francis Spufford’s Arcady (Faber, August) picks up where blitz time-travel fantasy Nonesuch left off; now it’s 1951, and alternate realities are threatening to collide. There’s a new graphic novel by Nick Drnaso, Zoo Animal (Granta, March), plus a chronicle of 20th-century Pakistan from Kamila Shamsie, Impunity (Bloomsbury, May), a fable about a 19th-century siege from Jim Crace, The Midnight Bell, (Picador, July) and Richard Powers on grief, brotherhood and the universe in Late Light (Hutchinson Heinemann, May).",
+      "American author Raven Leilani’s debut Luster, a portrait of youthful precarity, racial politics and power imbalances, was one of the highlights of 2020; her second novel, Material (4th Estate, August), features eight female artists brought together by a scandal and investigates the uneasy interplay between life and art.",
+      "Other eagerly anticipated American follow-ups include Asymmetry author Lisa Halliday’s Symphony in Q (Granta, May), about a difficult father-daughter relationship, and Kathryn Scanlan’s Majestic Speedlube (Faber, June), which could do for long-distance couriers what Kick the Latch did for horse training.",
+      "Back in the UK, Kaliane Bradley’s SF romance The Ministry of Time made a huge splash in 2024; A Visit to the Husband Archive (Sceptre, May) collects speculative stories set in a series of different worlds. And in Agony in the Garden (Fig Tree, August) Gabriel Krauze, whose 2020 Who They Was announced a vital new voice, travels to the frontline of the war in Ukraine.",
+      "Shehan Karunatilaka won the 2022 Booker prize with The Seven Moons of Maali Almeida; The Man Behind the Curtain (Corsair, June) features five interlinked satires of a near-future Sri Lanka. I loved Robin Robertson’s 2018 genre-melding and Booker-shortlisted noir novel in verse and prose, The Long Take; Days of Drowning (Picador, February) promises to be similarly inventive and hybrid, travelling around 18th-century Europe into the lives and minds of three artists: Goya, Piranesi and Tiepolo. Martin MacInnes won the 2024 Arthur C Clarke award with his SF epic In Ascension; The Fields (Atlantic, May) is more earthbound, but it brings the same precision and sense of wonder to a story of family secrets and scientific passions, from geology to astronomy to oil extraction."
+    ],
+    "category": "kultur-sanat",
+    "tags": [
+      "The Guardian Culture",
+      "kultur-sanat",
+      "kitap",
+      "roman"
+    ],
+    "source": {
+      "name": "The Guardian Culture",
+      "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
+      "image": "https://i.guim.co.uk/img/media/ec8d9aca68b0442e31a0c55504206a4aee1e7fd1/0_0_2953_2362/master/2953.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fc2a08483423bb700122bd03fd85d707"
+    },
+    "publishedAt": "2026-12-31T09:00:47.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:n59ckb",
+    "rawTitle": "Books to look out for in 2027 – fiction",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "n_zw7oyn_mybnahvy",
+    "slug": "yeni-yil-kararlari-gercekten-tutar-mi-bilimsel-arastirma-carpici-sonucla-b7objf",
+    "title": "Yeni yıl kararları gerçekten tutar mı? bilimsel araştırma çarpıcı sonuçlar ortaya koydu",
+    "excerpt": "PLOS One dergisinde yayınlanan yeni bir araştırma, yeni yıl kararlarının sanılandan çok daha yüksek oranda tuttuğunu ve bir alışkanlığın yerleşmesinin 18 ile 254 gün alabildiğini gösteriyor.",
+    "body": [
+      "Yeni Yıl İçin Aldığımız Kararlar Gerçekten de İşe Yarıyor mu? İşte Araştırma ve Çarpıcı Sonuçları",
+      "PLOS One araştırmasına göre yeni yıl kararları sanılandan daha çok tutuyor, alışkanlığın yerleşmesi 18-254 gün sürebiliyor.",
+      "Yeni yıl kararlarının üzerinde hep bir nafilelik gölgesi dolaşır. 1 Ocak’ta konulan bir hedefin Sevgililer Günü’ne kadar unutulacağı varsayılır, verilmek istenen 9 kiloya yenileri eklenir. PLOS One dergisinde yayımlanan istatistiksel bulgulara göre yeni yıl kararı almak kendine yön vermenin etkili bir yolu ve bu kararlar sandığımızdan çok daha sık tutuyor.",
+      "Stockholm Üniversitesi’nden psikolog Per Carlbring liderliğindeki ekip, 2024 veya 2025 için karar alan 500’den fazla İsveçli yetişkini aylık kontrollerle izledi. Ocak sonuna gelindiğinde katılımcıların yüzde 81’i hedeflerine bağlıydı. Emeğin getirdiği yorgunlukla birlikte bu oran nisan ayında yüzde 67’ye geriledi, son ankete yanıt verenlerin yaklaşık yüzde 60’ı ise sözünü en az yüzde 70 oranında tuttuğunu bildirdi.",
+      "Araştırma yeni yıl kararlarını sürdürmek hakkında ne buldu?",
+      "Bir hedefe bağlı kalma biçimi kişiden kişiye büyük ölçüde değişiyor. Bu nedenle ekip katılımcıları rastgele gruplara ayırdı, kimine hiç plan verilmezken kiminden destek arkadaşı edinme ya da hedefleri küçük parçalara bölme gibi yaygın taktikleri denemesi istendi. Hiçbir planı olmayanların başarı oranı yüzde 58’de kaldı ve geleneksel koçluk alan gruplarla hemen hemen aynı çizgide seyretti. Net ve ulaşılabilir hedefler koymaya dayanan SMART tekniğini (Özgül, Ölçülebilir, Cazip, Gerçekçi ve Zamana Bağlı) kullanan bir grup yüzde 70 başarıya ulaştı ancak araştırmacılar 12 puanlık bu sıçramanın istatistiksel bir tesadüf olabileceğini kabul etti.",
+      "Çalışmaya göre kararın kalıcı olmasının asıl sırrı pek hoşumuza gitmeyecek kadar basit, yapmaya devam etmek. Bir alışkanlığın otomatikleşmesi 18 ila 254 gün arasında değişiyor. Bu geniş aralığın bir yerinde hedefe giden yöntemler ise zamanla alışkanlığa dönüşüyor."
+    ],
+    "category": "bilim",
+    "tags": [
+      "BİLİM",
+      "PSİKOLOJİ",
+      "ARAŞTIRMA"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/yeni-yil-icin-aldigimiz-kararlar-ise-yariyor-mu-h231521.html",
+      "image": "/img/yeni-y-l-i-in-ald-m-z-kararlar-ger-ekten-de-i-e-yar-yor-mu-i-7y3d5r.jpg"
+    },
+    "publishedAt": "2026-12-31T08:46:07.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "b7objf",
+    "rawTitle": "Yeni Yıl İçin Aldığımız Kararlar Gerçekten de İşe Yarıyor mu? İşte Araştırma ve Çarpıcı Sonuçları",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_wjyxx2_mybnahvn",
+    "slug": "genel-amacli-yapay-zeka-modelleri-surus-egitimi-almadan-otomobil-kulland-e57f75",
+    "title": "Genel amaçlı yapay zeka modelleri sürüş eğitimi almadan otomobil kullandı",
+    "excerpt": "Axiom Math araştırmacılarının yaptığı testlerde, özel sürüş eğitimi almayan GPT-4/6, Claude ve Gemini gibi genel amaçlı yapay zeka modelleri kameralardan aldıkları verilerle pisti tamamlamayı başardı.",
+    "body": [
+      "Yapay zeka araştırmacıları, genel amaçlı yapay zeka modellerinin araç kullanmaya yönelik özel eğitim almadan otomobil kullanabildiğini ortaya koydu.",
+      "Axios'un haberine göre, yapay zeka girişimi Axiom Math'ten araştırmacılar, trafiğe kapalı alanda konilerle oluşturdukları parkurlarda yapay zeka modellerinin araç kullanma kabiliyetlerini inceledi.",
+      "Buna göre, belirli bir sürüş eğitimi verilmeyen yapay zeka modellerinin kullandığı araçlara kameralar yerleştirilirken, söz konusu görüntüler yardımıyla çevrelerini analiz eden modeller, araçlara direksiyon kontrolü, hız ve frenlemeye ilişkin sürüş komutları gönderdi.",
+      "Toyota Corolla marka araçların kullanıldığı sürüş testinin ilk kısmında OpenAI'ın GPT-6 Astra modeli parkuru tamamlayan tek model olurken, Claude Fable 5.1, GPT-5.6 Sol ve Grok 4.6'nın ise denemeler ilerledikçe sürüş performanslarını iyileştirdiği gözlemlendi.",
+      "Tesla Model 3'ün kullanıldığı ikinci testlerde ise, Google'ın Gemini 4 Carbon modeli aynı park alanında kurulan iki farklı parkurda en iyi performansı sergilerken, bir insanın yaklaşık 3 dakikada tamamladığı parkuru 26 ila 49 dakika arasında bitirdi.",
+      "Araştırmanın amacının yalnızca ileri düzey yapay zeka modellerinin yeteneklerini test etmek olduğunu belirten araştırmacılar, modellerin henüz trafiğe çıkmaya hazır olmadığını vurguladı.",
+      "Araştırmacılar, parkuru tamamlayan modellerin yavaş sürüş yaptıklarını ve karar vermek için sık sık durduklarını belirterek, modellerin kamuya açık yollarda karşılaşılan öngörülemez durumlara tepki vermek zorunda kalmadıklarının altını çizdi. Araştırmacılardan Aditya Ramabadran ise insanların büyük dil modellerinin uzamsal ve fiziksel yeteneklerini hafife aldığı görüşünü paylaştı."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "OTOMOTİV",
+      "ARAŞTIRMA",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/genel-amacli-yapay-zeka-modelleri-ozel-bir-egitim-almadan-otomobil-kullanmayi-basardi/4176637",
+      "image": "/img/genel-ama-l-yapay-zeka-modelleri-zel-bir-e-itim-almadan-otom-175vx0.jpg"
+    },
+    "publishedAt": "2026-12-31T08:27:17.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "e57f75",
+    "rawTitle": "Genel amaçlı yapay zeka modelleri, özel bir eğitim almadan otomobil kullanmayı başardı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_293uey_mybnahw3",
+    "slug": "1-ocak-2027-itibariyla-teknolojide-ve-vergilerde-degisen-kurallar-yccskf",
+    "title": "1 ocak 2027 itibarıyla teknolojide ve vergilerde değişen kurallar",
+    "excerpt": "IMEI kayıt ücretlerinden MTV'ye, Google Play ödemelerinden elektrik limitlerine kadar yeni yılda yürürlüğe giren güncel ücretler ve düzenlemeler açıklandı.",
+    "body": [
+      "IMEI kayıt ücretinden MTV'ye, Google Play ödemelerinden elektrikte serbest tüketici limitine kadar yeni yılda değişen ücret ve kuralları derledik."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "EKONOMİ",
+      "TEKNOLOJİ",
+      "VERGİ"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/1-ocak-2027-teknolojide-neler-degisiyor",
+      "image": "/img/1-ocak-2027-de-teknolojide-neler-de-i-iyor-sldy0n.webp"
+    },
+    "publishedAt": "2026-12-31T08:24:48.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 9.3,
+    "dedupeKey": "yccskf",
+    "rawTitle": "1 Ocak 2027'de teknolojide neler değişiyor?",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_lonhdw_mybnahw7",
+    "slug": "abd-den-cin-menseli-otomobillere-15-yillik-satis-ve-ithalat-yasagi-18ueev",
+    "title": "ABD'den çin menşeli otomobillere 15 yıllık satış ve ithalat yasağı",
+    "excerpt": "ABD Başkanı Donald Trump, ulusal güvenlik ve istihdam endişeleri doğrultusunda Çinli otomobillerin ülkedeki satış ve üretimini 15 yıl boyunca yasaklayan yasayı imzaladı.",
+    "body": [
+      "ABD Başkanı Donald Trump, Çinli otomobillerin ülkedeki satışını en az 15 yıl boyunca yasaklayan yasayı imzaladı. ABD’li milletvekillerinin ulusal güvenlik ve istihdama ilişkin endişelerini dile getirmelerinin ardından gelen bu karar, Washington’ın otomotiv sektörüne yönelik son yıllarda attığı en önemli adımlardan biri olarak görülüyor. Bu düzenleme ayrıca Çin menşeli ağır hizmet tipi kamyon ve otobüslere yönelik yasakların büyük bölümünü de 31 Aralık 2032’ye erteliyor. Atılan adım hakkında konuşan Cumhuriyetçi Senatör Bernie Moreno, Trump’ın yasayı imzalamasından sonra, “Ucuz Çin malları uğruna Amerikan sanayisini feda etme dönemi resmen sona erdi.” dedi.",
+      "## ChatGPT ve Codex artık gerçekçi ses efektleri, ortam sesleri, müzikler ve seslendirmeler üretebiliyor"
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "OTOMOTİV",
+      "ABD",
+      "EKONOMİ"
+    ],
+    "source": {
+      "name": "Teknoloji haberleri - LOG",
+      "url": "https://www.log.com.tr/trump-cinli-otomobillerin-abddeki-satisini-uretimini-ve-ulkeye-ithalatini-en-az-15-yil-boyunca-yasaklayan-duzenlemeyi-imzaladi/",
+      "image": "/img/trump-inli-otomobillerin-abd-deki-sat-n-retimini-ve-lkeye-it-6l8jh8.jpg"
+    },
+    "publishedAt": "2026-12-31T07:35:37.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "18ueevm",
+    "rawTitle": "Trump, Çinli otomobillerin ABD’deki satışını, üretimini ve ülkeye ithalatını en az 15 yıl boyunca yasaklayan düzenlemeyi imzaladı",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1mid9n6_mybnahvz",
+    "slug": "eski-playstation-yoneticisi-shawn-layden-dan-konsol-savaslari-itirafi-odth",
+    "title": "Eski playstation yöneticisi shawn layden'dan konsol savaşları itirafı",
+    "excerpt": "Eski Sony yöneticisi Shawn Layden, oyun dünyasındaki konsol savaşlarının büyük ölçüde pazarlama amaçlı birer tiyatro olduğunu ancak gerçek rekabetin sektörü geliştirdiğini belirtti.",
+    "body": [
+      "Eski PlayStation yöneticisi Shawn Layden, konsol savaşlarının büyük ölçüde tiyatro olduğunu ancak gerçek rekabetin sektörü ileri taşıdığını söyledi.",
+      "Oyun dünyasında biraz zaman geçiren herkes PlayStation, Xbox ve hatta Nintendo etrafında dönen hararetli tartışmalara mutlaka denk gelmiştir. Uzun süredir dile getirilen iddialar artık eski bir yöneticinin ağzından da doğrulanmış durumda. Dahası bilinen adıyla konsol savaşları, gerçek bir çekişmeden ziyade bir pazarlama çalışmasıymış.",
+      "Kit ve Krysta YouTube kanalındaki podcast yayınına katılan eski PlayStation yöneticisi Shawn Layden, geçmişte Sony, Xbox ve Nintendo arasındaki atışmaların büyük kısmının tiyatro olduğunu söyledi ve bunu WWE güreşine benzetti. Layden, o dönemki rekabeti Rocky Balboa ile Apollo Creed arasındaki çekişmeye benzeterek, bizim yaptığımız dönemdeki konsol savaşları büyük ölçüde tiyatroydu. Bunları yüksek sesle söyler ama sonra birlikte takılırdık. Peter ile birbirimize söylediğimiz şeyler de tiyatronun parçasıydı, neredeyse WWE gibiydi ifadelerini kullandı. Bugün tablonun netleşmesini zorlaştıran şeyin ise tartışmaların görünürlüğünün büyük ölçüde Twitter gibi platformlardaki toksik ortamlardan beslenmesi olduğunu söyledi.",
+      "Sahne arkası ve gerçek rekabet",
+      "E3 gibi yüz yüze fuarların geliştiriciler, topluluk ve sektördeki isimler arasındaki ilişkileri anlamak için önemli bir zemin sunduğunu belirten Layden, bu etkinliklerin azalmasıyla birlikte konsol savaşlarının ne anlama geldiğinin artık sağlıklı okunamadığını dile getirdi. Ona göre bugün mavi evden geliyorsanız yeşil evi ateşe verecek kadar yüksek sesli bir kitle öne çıkıyor.",
+      "Röportajın devamında platformlar arasındaki asıl rekabetin herkes için sağlıklı olduğunu ve yenilikçiliği tetiklediğini kaydeden Layden, PlayStation tarafındaki temel anlayışın ise rakiplerin eklediği özelliklere takılmak yerine kendi yoluna odaklanmak olduğunu netleştirdi."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "OYUN",
+      "PLAYSTATION",
+      "XBOX"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/eski-playstation-yoneticisi-itiraf-etti-h231502.html",
+      "image": "/img/eski-playstation-y-neticisi-itiraf-etti-xbox-ile-rekabet-1pqihe.jpg"
+    },
+    "publishedAt": "2026-12-31T07:20:45.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "odth",
+    "rawTitle": "Eski PlayStation Yöneticisi İtiraf Etti: \"Xbox ile Rekabet…\"",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_16zcrmg_mybnahw0",
+    "slug": "claude-masaustu-uygulamasindaki-gizli-tarama-modulu-mahkemeye-tasindi-1mmtv1",
+    "title": "Claude masaüstü uygulamasındaki gizli tarama modülü mahkemeye taşındı",
+    "excerpt": "Claude Desktop uygulamasında kullanıcı izni olmadan cihaz verilerini tarayan Umber Finch modülü krizi, Anthropic aleyhine açılan toplu dava başvurusu ile yargıya intikal etti.",
+    "body": [
+      "Claude Kullanıcıları Anthropic’e Dava Açtı: Umber Finch Krizi Mahkemeye Taşındi!",
+      "Claude Desktop’ta ortaya çıkan Umber Finch modülü, Anthropic’i ABD’de toplu dava başvurusuyla karşı karşıya bıraktı.",
+      "Olay, geliştirici WJZ_P’nin Windows uygulamasını ve ağ trafiğini incelemesiyle gündeme geldi. Bu analize göre kullanıcı oturum açtıktan yaklaşık 30 saniye sonra, Anthropic sunucularından gelen anahtarla çözülen şifreli bir modül çalışıyordu. Geliştiricinin analizinde modülün 153 sistem sorgusu çalıştırabildiği ve 136 farklı veriden oluşan bir cihaz raporu çıkarabildiği görülüyor. Dava dosyasında ise kontrollerin cihazdan cihaza değiştiği ve neye bakılacağını Anthropic sunucularının belirlediği anlatılıyor.",
+      "WJZ_P’nin raporunda modülün donanım kimliklerini, TPM’yi, antivirüs ve Windows Defender durumunu, BitLocker disk şifrelemesini, dinlenen TCP portlarını ve sanal makine ile proxy kullanımını kontrol ettiği yazıyor. Rapor ayrıca beşer saniyelik aralıklarla klavye ve fare hareketlerinin sayıldığını, ancak hangi tuşa basıldığının kaydedilmediğini belirtiyor.",
+      "Anthropic’in 29 Aralık’taki destek sayfası açıklaması ise toplananlar arasında VPN kullanımı ile bilgisayarın bir iş yeri ya da okul tarafından yönetilip yönetilmediği bilgisinin de olduğunu söylüyor. Şirket, donanım seri numaralarının doğrudan değil, karma (hashed) cihaz kimlikleri hâlinde toplandığını belirtiyor.",
+      "Kısacası dilekçeye göre kullanıcıların haberi olmadan cihazlarından veri toplanıyordu.",
+      "Tepkiler büyüyünce açıklama yapan Anthropic, bunun hesap çiftliklerini ve izinsiz erişim satanları yakalamak için yürütülen bir dolandırıcılık önleme testi olduğunu söyledi. Şirket sohbetlerin ve yazılanların okunmadığını vurguladı. Free, Pro, Max ve Ultra masaüstü kullanıcılarının yüzde 10’undan azının etkilendiğini ve kurumsal hesaplara dokunulmadığını belirtti. Toplanan verileri silme sürecinde olduğunu da duyurdu.",
+      "Ancak şirketin kodun “gerekenden daha geniş kapsamlı” olduğunu kabul etmesi, modülü 28 Aralık güncellemesiyle sürüm notlarında anmadan kaldırması ve benzer test kodlarının iOS ile Android uygulamalarında da bulunduğunun ortaya çıkması güveni zedeledi. Kullanıcıların kendi bilgisayarlarının taranıp taranmadığını kontrol edebileceği bir araç da sunulmadı.",
+      "ABD’deki kişisel Claude Desktop kullanıcılarını temsil etmeyi amaçlayan davada tazminatın yanı sıra kullanıcı güvenliğini ilgilendiren talepler de yer alıyor.",
+      "Toplanan verilerin hesapları eşleştirmek veya erişimi kısıtlamak için kullanılmasının yasaklanması",
+      "Yasal saklama yükümlülükleri sona erdikten sonra elde edilen tüm verilerin silindiğinin doğrulanması",
+      "Gelecekte benzer bir cihaz taraması yapılacaksa kullanıcıdan ayrı ve açık onay alınması",
+      "Dava henüz mahkemece onaylanmış bir toplu dava değil. İddialar bu aşamada dilekçeye dayanıyor ve Anthropic cephesinden henüz resmî bir yanıt gelmedi."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "ANTHROPIC",
+      "GİZLİLİK",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Webtekno",
+      "url": "https://www.webtekno.com/claude-kullanicilari-anthropic-dava-umber-finch-h231499.html",
+      "image": "/img/claude-kullan-c-lar-anthropic-e-dava-a-t-umber-finch-krizi-m-386alf.jpg"
+    },
+    "publishedAt": "2026-12-31T07:20:36.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 9.3,
+    "dedupeKey": "1mmtv1g",
+    "rawTitle": "Claude Kullanıcıları Anthropic’e Dava Açtı: Umber Finch Krizi Mahkemeye Taşındı!",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1jfbbq_mybnahvo",
+    "slug": "abd-kurumlarindan-uyari-yapay-zeka-kesifleri-geleneksel-sifrelemeleri-te-rrq6rv",
+    "title": "ABD kurumlarından uyarı: yapay zeka keşifleri geleneksel şifrelemeleri tehlikeye atıyor",
+    "excerpt": "NSA ve CISA dahil üst düzey ABD kurumları, gelişmiş yapay zeka laboratuvarlarının matematiksel keşiflerinin mevcut kriptografik algoritmaları risk altına soktuğunu belirterek kuantum sonrasına geçiş çağrısını yineledi.",
+    "body": [
+      "ABD'de yapay zeka laboratuvarlarının matematiksel keşiflerinin bazı şifrelemeleri riske attığı belirlendi",
+      "ABD'de istihbarat ve siber güvenlik kurumları, gelişmiş yapay zeka laboratuvarlarının matematiksel keşiflerinin geleneksel şifreleme yöntemlerinden bazılarını riske attığını belirledi.",
+      "ABD'de istihbarat ve siber güvenlik kurumları, gelişmiş yapay zeka laboratuvarlarının matematiksel keşiflerinin geleneksel şifreleme yöntemlerinden bazılarını riske attığını ve hassas bilgilerin korunmasında kullanılan belirli kriptografik algoritmaların kuantum sonrası kriptografi standartlarına geçirilmesi gerektiğini belirtti.",
+      "ABD Ulusal Güvenlik Ajansı (NSA), Ulusal İstihbarat Direktörlüğü (ODNI), Ulusal Siber Direktör Ofisi (ONCD), Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA) ile Ulusal Standartlar ve Teknoloji Enstitüsünden (NIST) konuya ilişkin ortak açıklama yapıldı.",
+      "Açıklamada, ABD'de yapay zeka sistemleri geliştiren laboratuvarların matematiksel keşiflerinin, çevrim içi bankacılık ve özel iletişimler gibi alanlarda kullanılan geleneksel kriptografik yöntemlerden bazılarını riske attığı belirtildi.",
+      "Söz konusu gelişmelerin ardından 2 Aralık'ta yapılan bir önceki uyarının yinelendiği belirtilen açıklamada, kuantum sonrası kriptografiye geçişin hızlandırılması gerektiği vurgulandı. Açıklamada, \"Değerlendirmemiz değişmedi. Kuantum sonrası kriptografiye geçişin hızlandırılması yönündeki bu çağrı, artan bir aciliyet ve öncelik duygusuyla ele alınmalıdır.\" ifadelerine yer verildi.",
+      "Açıklamada, çevrim içi iletişimin güvenliğini sağlama, şifreleme anahtarlarını değiştirme ve dijital imzaları doğrulama amacıyla kullanılan 4 kategorideki kriptografik algoritmaların değiştirilmesine öncelik verilmesi istendi.",
+      "P-256 tabanlı algoritmaların da aralarında bulunduğu P-384 ve P-521 dışındaki asal cisim eliptik eğrilerine dayalı kriptografi yöntemleri de bu kapsamda örnek gösterildi.",
+      "Açıklamada, kuruluşlara onaylı kriptografik yöntemlere geçmeleri, geçiş tamamlanana kadar olası siber saldırılara karşı ek güvenlik önlemleri uygulamaları ve sistemlerini güncellemeleri çağrısı yapıldı."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "SİBER GÜVENLİK",
+      "YAPAY ZEKA",
+      "KRİPTOGRAFİ",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "Anadolu Ajansı",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-yapay-zeka-laboratuvarlarinin-matematiksel-kesiflerinin-bazi-sifrelemeleri-riske-attigi-belirlendi/4176469",
+      "image": "/img/abd-de-yapay-zeka-laboratuvarlar-n-n-matematiksel-ke-iflerin-pjmjym.jpg"
+    },
+    "publishedAt": "2026-12-31T07:10:59.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": true,
+    "score": 10,
+    "dedupeKey": "rrq6rv",
+    "rawTitle": "ABD'de yapay zeka laboratuvarlarının matematiksel keşiflerinin bazı şifrelemeleri riske attığı belirlendi",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_13rnq1o_mybnahw4",
+    "slug": "samsung-un-dram-zamlari-iphone-ve-macbook-fiyatlarina-yansiyabilir-oua53p",
+    "title": "Samsung'un dram zamları iPhone ve macbook fiyatlarına yansıyabilir",
+    "excerpt": "Apple'ın Samsung'un mobil DRAM bellek fiyatlarındaki yaklaşık yüzde 30'luk artışı kabul etmesinin ardından telefon bellek maliyetlerinin ilk çeyrekte artması bekleniyor.",
+    "body": [
+      "Sigmaintell'e göre Apple, Samsung'un yaklaşık yüzde 30'luk mobil DRAM zammını kabul etti. Telefon belleği ilk çeyrekte yüzde 21'e kadar pahalanacak."
+    ],
+    "category": "teknoloji",
+    "tags": [
+      "APPLE",
+      "DONANIM",
+      "TEKNOLOJİ"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/samsung-apple-mobil-dram-zammi-iphone-macbook-fiyat",
+      "image": "/img/iphone-ve-macbook-a-bellek-zamm-yans-yabilir-uxtm9i.jpg"
+    },
+    "publishedAt": "2026-12-31T06:54:57.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 9.3,
+    "dedupeKey": "oua53p",
+    "rawTitle": "iPhone ve MacBook'a bellek zammı yansıyabilir",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1ufp5sz_mybnahw6",
+    "slug": "google-gemini-4-model-kodlarinin-calinmasi-olayi-icin-fbi-ile-calisiyor-9s9cgg",
+    "title": "Google, gemini 4 model kodlarının çalınması olayı için fbı ile çalışıyor",
+    "excerpt": "Financial Times'ın haberine göre Google, Gemini 4 kodlarının ele geçirilmesiyle ilgili soruşturmayı FBI iş birliğiyle yürütüyor.",
+    "body": [
+      "Financial Times'ına göre Google, Gemini 4 kodlarının çalınması konusunda FBI ile birlikte çalışıyor. Model ağırlıklarının da çalınıp çalınmadığı tartışılıyor."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "YAPAY ZEKA",
+      "GOOGLE",
+      "SİBER GÜVENLİK",
+      "yapay-zeka"
+    ],
+    "source": {
+      "name": "ShiftDelete",
+      "url": "https://shiftdelete.net/gemini-4-kod-hirsizligi-fbi-sorusturmasi",
+      "image": "/img/gemini-4-sald-r-s-n-fb-soru-turuyor-trzky.webp"
+    },
+    "publishedAt": "2026-12-31T06:24:18.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 9.3,
+    "dedupeKey": "9s9cgg",
+    "rawTitle": "Gemini 4 saldırısını FBI soruşturuyor",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
+    "id": "n_1et9pwb_mybnahvp",
+    "slug": "andy-weir-in-cok-satan-romani-project-hail-mary-bilimsel-olarak-ne-kadar-1ihopc",
+    "title": "Andy weir'in çok satan romanı project hail mary bilimsel olarak ne kadar gerçekçi?",
+    "excerpt": "Andy Weir'in kaleme aldığı ünlü bilimkurgu eseri Kurtuluş Projesi, kurgusal unsurlarını gerçek fizik, astronomi ve biyoloji temelleri üzerine kuruyor.",
+    "body": [
+      "Kurtuluş Projesi, kurgusal canlıları ve teknolojileri gerçek fizik, astronomi ve biyoloji kavramlarının üzerine kuran bir bilimkurgu eseridir. Andy Weir tarafından kaleme alınan ve özgün adı Project Hail Mary olan roman, 4 Mayıs 2021 tarihinde Ballantine Books tarafından yayımlanmıştır. Türkçe okurlarla buluşan eser, bilimsel doğruluk payı ve detaylı kurgusuyla okurların beğenisini kazanmaya devam ediyor."
+    ],
+    "category": "edebiyat",
+    "tags": [
+      "EDEBİYAT",
+      "BİLİMKURGU",
+      "KİTAP"
+    ],
+    "source": {
+      "name": "Evrim Ağacı",
+      "url": "https://evrimagaci.org/kurtulus-projesi-project-hail-mary-bilimsel-olarak-ne-kadar-dogru-24591",
+      "image": "/img/kurtulu-projesi-project-hail-mary-bilimsel-olarak-ne-kadar-d-1k80s2.jpg"
+    },
+    "publishedAt": "2026-12-31T06:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": true,
+    "fullText": false,
+    "score": 10,
+    "dedupeKey": "1ihopcr",
+    "rawTitle": "Kurtuluş Projesi (Project Hail Mary) Bilimsel Olarak Ne Kadar Doğru?",
+    "status": "published",
+    "lang": "tr"
+  },
+  {
     "id": "n_1fz0469_myb5gydk",
     "slug": "google-dan-eski-telefonlara-kuantum-korumasi-android-12-ve-uzeri-cihazla-f0cx69",
     "title": "Google'dan eski telefonlara kuantum koruması: android 12 ve üzeri cihazlara güvenlik güncellemesi",
@@ -1345,6 +2597,49 @@
     "lang": "tr"
   },
   {
+    "id": "f_iq02nv_mybnb6aj",
+    "slug": "netflix-in-noel-gunu-yayinladigi-bills-broncos-maci-abd-de-r-iq02nv",
+    "title": "netflix'in noel günü yayınladığı bills-broncos maçı abd'de rekor kırdı",
+    "excerpt": "Buffalo Bills'in Denver Broncos'u yendiği Netflix canlı yayını, akış platformlarında şimdiye kadarki en çok izlenen NFL maçı oldu. Küresel çapta izleyici sayısı 40 milyona ulaştı.",
+    "body": [
+      "Netflix’in Bills-Broncos Noel Günü Maçı ABD'de Rekor 36 Milyon İzleyiciye Ulaştı",
+      "Netflix'in Buffalo Bills'in Noel Günü'nde Denver Broncos'u yendiği yayın resmi olarak akıştaki şimdiye kadarki en çok izlenen NFL maçı oldu.",
+      "Netflix'e göre Bills'in 24-20'lik geri dönüş zaferi ortalama 36 milyon ABD'li izleyiciye ulaştı ve dünya çapındaki akış hesaba katıldığında bu sayı 40 milyon izleyiciye yükseldi. Bu durum, Amazon Prime Video'da yayınlanan ve ortalama 31.6 milyon ABD'li izleyici çeken Green Bay Packers ile Chicago Bears arasındaki Ocak 2026 NFL akış maçı tarafından kırılan rekoru geride bırakıyor.",
+      "Bu aynı zamanda Cincinnati Bengals ile Minnesota Vikings'in ABC'de 33.1 milyon izleyici çektiği 1989'dan bu yana bir Noel Günü NFL maçı için en büyük izleyici kitlesi oldu.",
+      "Netflix ayrıca Noel gününde ortalama 30.3 milyon ABD'li ve dünya çapında 33.3 milyon izleyici çeken Packers - Bears maçını da yayınladı. Her iki maç da Netflix'in 2025 Noel NFL çift maçına göre birinci maçta %52 ve ikinci maçta %30 oranında önemli artışlar gördü.",
+      "NBC Sports her iki maçı, maç öncesi ve maç sonrası programlarını üretirken EverWonder Studio Netflix için yürütücü yapımcı olarak görev yaptı.",
+      "Sırada Netflix, 9 Ocak'ta Doğu Saatiyle öğleden sonra 1'de/Pasifik Saatiyle sabah 10'da başlayacak olan 18. Hafta maçını ve ardından 13 Şubat'ta NFL Honors ödül törenini yayınlayacak.",
+      "Ortalama dakika izleyici kitlesi figürleri, ev dışı izleme, NBC yerel pazar izleme, NFL+ ile Netflix genelindeki mobil ve web izlemelerini içeren ABD'deki Nielsen’in National Live + SD verilerine dayanmaktadır. ABD izleyici figürleri hem İngilizce hem de İspanyolca yayınları içermektedir. Uluslararası veriler, TV, mobil ve web için birinci taraf Netflix Live + 1 verilerinin yanı sıra ABD dışındaki NFL uluslararası distribütörleri ve NFL Game Pass için bildirilen NFL izlemelerine dayanmaktadır.",
+      "Stanley Tucci 'MobLand' 3. Sezon İçin Rol Gözetliyor",
+      "SpongeBob SquarePants Özel Bölümü ‘Merry Christmas, Mr. Plankton’ Nickelodeon ve Paramount+ Yayın Tarihini Belirledi (ÖZEL)",
+      "Skydance, Paramount+ ve HBO Max Paketini 2027'nin Başlarında Piyasaya Sürmeyi Planlıyor",
+      "‘Landman’ 3. Sezon İlk Bakış Fotoğraflarını Paylaştı, Petrol Endüstrisi Draması 2027'nin Başlarında Geri Dönüyor"
+    ],
+    "category": "yabanci-dizi",
+    "tags": [
+      "Variety TV",
+      "Netflix",
+      "NFL",
+      "Yabancı Dizi"
+    ],
+    "source": {
+      "name": "Variety TV",
+      "url": "https://variety.com/2026/tv/news/bills-broncos-christmas-game-netflix-viewership-record-1236986544/",
+      "image": "/img/netflix-s-bills-broncos-christmas-day-game-scores-record-36--hc2sx.jpg"
+    },
+    "publishedAt": "2026-12-30T22:40:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:iq02nv",
+    "rawTitle": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "n_zphftg_myasm18n",
     "slug": "galli-yazar-alun-lewis-in-savasin-sessizligini-anlatan-eseri-son-teftis--riqu6d",
     "title": "Galli yazar alun lewis'in savaşın sessizliğini anlatan eseri son teftiş türkçede",
@@ -1751,6 +3046,89 @@
     "score": 5.5,
     "dedupeKey": "foreign:c9508x",
     "rawTitle": "Inside the Edit of the Most Suspenseful Sequences in ‘Paper Tiger’",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_1ro7dbp_mybnaw2p",
+    "slug": "orijinal-doktor-doom-oyuncusu-roger-corman-in-1994-yapimi-fi-1ro7db",
+    "title": "Orijinal Doktor Doom Oyuncusu Roger Corman'ın 1994 Yapımı Filmi İçin Destek İstiyor",
+    "excerpt": "Avengers: Doomsday filmindeki sürpriz konuk oyuncu performansının ardından Joseph Culp, sinema tarihinin en kötü şöhretli kayıp projelerinden birinin gün yüzüne çıkması için kampanyalara destek veriyor.",
+    "body": [
+      "“Avengers: Doomsday” filminden öğrendiğimiz tek bir şey varsa o da çoklu evrende iyi ya da kötü her şeyin mümkün olduğudur. Artık Marvel filmlerinin hemen her döneminden karakterlerin, ilk görünümlerini hangi şirket finanse etmiş olursa olsun MCU ekosistemine geri döndüğünü gördük. Şimdi ise yeni filmde yer alan bir oyuncu, tüm çoklu evren mucizelerinin en büyüğüyle sonuçlanabilecek bir hamle için bastırıyor: Roger Corman’ın kötü şöhretle rafa kaldırılan “Fantastic Four” filminin yayınlanmasını istiyor.",
+      "Corman tarafından 1 milyon dolara üretilen ve Oley Sassone tarafından yönetilen 1994 yapımı filmde; Rebecca Staub, Alex Hyde-White, Jay Underwood ve Michael Bailey Smith dörtlü kahramanları, Joseph Culp ise Dr. Doom karakterini canlandırıyordu. Film asla sinemalarda vizyona girmemiş, yalnızca ortalıkta dolaşan korsan kasetler aracılığıyla izlenebilmişti. Birçok kişi filmin sadece stüdyonun karakter haklarının Marvel ve Stan Lee'ye geri dönmesini engellemek amacıyla aceleyle çekildiğine inanıyordu. Doğal olarak belirli sinemaseverler için kült bir hayranlık nesnesine dönüşen yapım için Culp, artık merakımızı giderme vaktinin geldiğini düşünüyor.",
+      "Stüdyolar Telif Hakkı Kaldırma Bildirimi Göndermeden Binlerce DVD Yorum Parçası Yükledi — Şimdi Spotify'ın Otomatik İnceleme Sistemleri Onu Durmaya Zorluyor",
+      "Robert Eggers, Aaron Taylor-Johnson'ı 'Werwulf' Karakterine Nasıl Dönüştürdü?",
+      "Culp, “Doomsday” filminde konuk oyuncu olarak yer alma fırsatını değerlendirdiği bir Instagram paylaşımında, Dr. Doom'a duyulan ilginin dorukta olduğu bu dönemde orijinal “Fantastic Four” filminin yeniden ele alınması çağrısında bulundu.",
+      "Culp paylaşımında şu ifadeye yer verdi: \"Roger Corman'ın yönettiği 'The Fantastic Four' (1994) filminde maskeyi ve yeşil cüppeyi giymemin üzerinden otuz yıldan fazla süre geçtikten sonra, şimdi 'Avengers: Doomsday'de Robert Downey Jr. tarafından muhteşem bir şekilde hayata geçirilen bu ikonik Marvel süper kötüsünün mirasını kutlamak son derece memnuniyet vericiydi. Ve şimdi, yeni filmin muazzam başarısını kutlarken, Marvel tarihinin bir başka parçasını da gün ışığına çıkaralım.\"",
+      "Oyuncu daha sonra filmin restore edilmesini ve resmi olarak yayınlanmasını talep eden bir Change.org dilekçesine (bu yazının yazıldığı sırada 9.300'den fazla imzaya ulaşmıştı) bağlantı verdi. Dilekçe, film hakları hakkındaki karmaşık yasal durumun farkında olsa da —Disney Marvel karakterlerini kontrol ederken, filmin kendisi Constantin Film'e ait— şirketlerin birlikte çalışarak filmi yayınlamanın bir yolunu bulmasını rica ediyor.",
+      "Olası bir ticari anlaşmaya ilişkin herhangi bir spesifik öneride bulunulmadı; Culp sadece filmin gün yüzüne çıkması için adil bir şans elde etmesini istiyor. Büyük ihtimalle pek çok sinemasever de onunla aynı fikri paylaşıyor."
+    ],
+    "category": "sinema",
+    "tags": [
+      "IndieWire",
+      "Sinema",
+      "Marvel",
+      "Fantastic Four",
+      "Avengers"
+    ],
+    "source": {
+      "name": "IndieWire",
+      "url": "https://www.indiewire.com/news/general-news/original-dr-doom-actor-release-roger-corman-fantastic-four-1235240086/",
+      "image": "/img/original-dr-doom-actor-promotes-petition-to-release-roger-co-16g7z4.jpg"
+    },
+    "publishedAt": "2026-12-30T19:45:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1ro7dbp",
+    "rawTitle": "Original Dr. Doom Actor Promotes Petition to Release Roger Corman’s Ill-Fated 1994 ‘Fantastic Four’ Movie",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_19ho2yi_mybnb6aj",
+    "slug": "studyolar-telif-hakki-kaldirma-bildirimi-gondermezken-spotif-19ho2y",
+    "title": "stüdyolar telif hakkı kaldırma bildirimi göndermezken spotify sistemleri binlerce yorumu sildi",
+    "excerpt": "Film yönetmenlerinin ve oyuncuların sesli yorumlarını barındıran popüler RSS yayını Gibop, Spotify'ın yapay zeka temelli telif koruma sistemleri nedeniyle kapanmak zorunda kaldı.",
+    "body": [
+      "Pek çok nesli tükenmekte olan sanat biçiminin bulunduğu bir çağda, film yorum parçası da solmakta olan bir başka zanaattır. Fiziksel medyanın tüketici ana akımından çıkarılmasıyla birlikte, film yapımcılarının, aktörlerin, tarihçilerin ve eleştirmenlerin filmlerin nasıl ortaya çıktığını tartışmasına olanak tanıyan bu ortam artık büyük ölçüde butik markaların alanıdır.",
+      "California'da yaşayan 40'lı yaşlarında bir adam, son birkaç yıldır film yorumlarının binlerce kişilik dinleyici kitlesi bulmasına yardımcı olarak (bu muhabir dahil) dijital ve akış çağında formata yeni bir hayat verdi. 2021'den bu yana, geniş fiziksel medya koleksiyonundan ses dosyalarını kopyalıyor ve bunları Gibop adlı podcast akışına yüklüyor (arkadaşlar arasındaki bir şirket içi şakadan alıyor adını). Bir aile kurduktan sonra, yorumlu filmleri yeniden izleyecek boş zamanı olmadığını fark etti ve günlük işe gidip gelmelerinde parçaları dinleyebilmek için Gibop'u kurdu.",
+      "‘Paper Tiger’ Filmindeki En Gerilimli Sahnelerin Kurgu Süreci",
+      "Orijinal Dr. Doom Oyuncusu Roger Corman'ın Şanssız 1994 Yapımı 'Fantastic Four' Filminin Yayınlanması İçin Dilekçe Başlattı",
+      "Projeyi ilk başta birkaç arkadaşıyla paylaştıktan sonra Gibop yıll içinde önemli ölçüde büyüdü. Yükleyiciye göre akış, diğer podcast toplayıcıları hesaba katılmadan önce yalnızca Spotify'da yaklaşık 36.000 yıllık dinleyiciye ulaşıyor.",
+      "Yükleyici IndieWire'a e-posta yoluyla, \"Reklamını yapmadım. Filmlerle hiçbir ilgisi olmayan bir ad seçtim ancak bir şekilde tutuldu\" diye yazdı. Bu röportaj için \"Phil\" adını kullanmayı ve anonim kalmayı seçti. \"Akış kulaktan kulağa yayılan dinleyiciler kazanmaya başladığında yasal işlem konusunda biraz endişelendim. Projeden para kazanmanın bir yolu olmamasını bilerek sağladım.\"",
+      "Önemli bir takipçi kitlesi kazanmasına rağmen Phil hiçbir şirketin bir yorum parçasının kaldırılması için başvuruda bulunmadığını iddia ediyor. Hak sahipleri Gibop'u fark etmedi (veya sadece umursamadı) ve akış her gün yeni bir yorum parçası ekleyerek yıllarca düzenli hızında devam etti.",
+      "Bu durum, 2026 yılının başlarında yüklemelerin giderek incelenmesine kadar devam etti. Yavaşlayan hız, 25 Kasım'da akışın kapatıldığını duyuran \"The End\" başlıklı 30 saniyelik bir bölüme ulaştı.",
+      "Yüklemedeki bir ses kaydında, \"Binlerce yorumum olmasına ve bunları yıllardır yüklemekten keyif al almama rağmen Spotify'ın yapay zekası koyduğum neredeyse her şeye telif hakkı uyarısı gönderiyor ve artık buna değmez\" ifadeleri yer alıyor. Ayrıca kullanıcılardan Gibop için olası bir ilerleme yolu hakkında öneriler isteyen bir e-posta adresi bırakıyor.",
+      "İletişime geçildiğinde Phil, sonlandırma planları göz önüne alındığında Gibop hakkında bir röportaj yapmayı kabul etti. E-posta yoluyla yanıt alışverişinde bulunarak gelen kutusunun bir ekran görüntüsünü paylaştı; bu görüntüde Gibop bölümlerinin kaldırılacağına dair sürekli bir uyarı seli görülüyordu. Bildirimler Spotify'ın \"otomatik inceleme araçlarından\" geliyor; teknoloji geliştikçe bu tür sistemler YouTube ve TikTok dahil birçok dijital platformda daha geniş alanlara yayıldı.",
+      "Phil, bildirimlerin çoğunlukla film ses miksajlarında yer alan ve genellikle yorum parçalarında yalnızca hafifçe duyulan lisanslı müziklere atıfta bulunduğunu iddia ediyor. İşaretlenen şey yorumlarda konuşan insanların sesi değil. Sağladığı bir örnek, yıldız Tom Cruise ve yönetmen Joseph Kosinski'nin yer aldığı 2013 yapımı bilim kurgu filmi \"Oblivion\" için bir parçada, filmde yer alan M83 şarkılarının ve \"A Whiter Shade of Pale\" şarkısının kullanımına yönelik çok sayıda uyarı gösterdi.",
+      "Phil, \"Bunu görmeye başladığımda bu işin biteceğini biliyordum\" diye açıkladı. \"Düzinelerce yorum için kaldırma bildirimleri görüyordum.\""
+    ],
+    "category": "sinema",
+    "tags": [
+      "IndieWire",
+      "Sinema",
+      "Spotify",
+      "Telif Hakları"
+    ],
+    "source": {
+      "name": "IndieWire",
+      "url": "https://www.indiewire.com/features/interviews/gibop-over-dvd-movie-commentary-podcast-ended-spotify-ai-1235239773/",
+      "image": "/img/he-uploaded-thousands-of-dvd-commentary-tracks-without-studi-1cbwmx.jpg"
+    },
+    "publishedAt": "2026-12-30T19:30:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:19ho2yi",
+    "rawTitle": "He Uploaded Thousands of DVD Commentary Tracks Without Studios Ever Filing a Copyright Takedown — Now, Spotify’s Automated Review Systems Are Forcing Him to Stop",
     "status": "published",
     "lang": "en"
   },
@@ -13628,6 +15006,50 @@
     "score": 5.5,
     "dedupeKey": "foreign:26x66j",
     "rawTitle": "Tom Gauld’s bookish board game – cartoon",
+    "status": "published",
+    "lang": "en"
+  },
+  {
+    "id": "f_1plan19_mybnaw2p",
+    "slug": "mumya-laneti-gercek-olabilir-ancak-bu-dogaustu-bir-durum-deg-1plan1",
+    "title": "Mumya Laneti Gerçek Olabilir Ancak Bu Doğaüstü Bir Durum Değil",
+    "excerpt": "Bilim insanları, çevrim içi satılan mumyalanmış kalıntıların tehlikeli mantar sporları ve zehirli kimyasallar barındırabileceği konusunda uyarıyor. Mumya laneti efsanesinin ardında aslında biyolojik tehlikeler ve yetersiz denetimler yatıyor.",
+    "body": [
+      "Mumya laneti gerçek olabilir, ancak bu doğaüstü bir durum değil",
+      "Bilim insanları, çevrim içi satılan mumyalanmış kalıntıların tehlikeli mantar sporları ve zehirli mumyalama kimyasalları barındırabileceği konusunda uyarıyor; yani mumya laneti eski bir efsaneden ibaret olmayabilir. Yetersiz güvenlik önlemleri ve büyük ölçüde denetlenmeyen uluslararası nakliye uygulamaları, hiçbir şeyden haberi olmayan halkı bu gizli tehlikelere maruz bırakabilir.",
+      "Bilim insanları, gerçek mumya lanetinin internet üzerinden satılan mumyalanmış kalıntılarda bulunan tehlikeli mantarlar ve zehirli kimyasallarda saklanıyor olabileceği konusunda uyarıyor. Görsel Kaynağı: Shutterstock",
+      "Araştırmacılar, mumyalanmış kalıntıların büyük ölçüde denetlenmeyen uluslararası ticaretinin, hiçbir şeyden haberi olmayan insanları ciddi sağlık tehlikelerine maruz bırakabileceği konusunda uyarıyor.",
+      "Staffordshire Üniversitesi liderliğinde yürütülen yeni bir çalışma, internet üzerinden satışa sunulan mumyalanmış insan ve hayvan kalıntıları üzerinde potansiyel olarak tehlikeli mikrobiyal büyüme belirtileri tespit etti; bu durum hem alıcıların hem de satıcıların güvenliği konusunda endişeleri artırıyor.",
+      "Araştırmacılar, 128 sosyal medya gönderisini ve çevrim içi açık artırma ilanını inceledikten sonra posta düzenlemelerine uyulmadığına dair örnekler de belirlediler. Bu uygulamalar, sağlık risklerini ticarete doğrudan dahil olanların ötesine taşıyarak kargo çalışanlarına, gümrük memurlarına ve halkın diğer kesimlerine ulaştırabilir.",
+      "El ve ayak gibi bireysel insan vücudu parçaları en çok reklamı yapılan öğeler arasındaydı. İncelenen ilanların yarısından fazlası, çeşitli bütünlük ve koruma durumlarındaki insan kafalarını içeriyordu.",
+      "Mumyalanmış Kalıntılardaki Gizli Sağlık Tehlikeleri",
+      "Satıcılar, kalıntıların güvenli bir şekilde nasıl ele alınacağına dair nadiren yeterli talimat sağlıyordu. Bazı çevrim içi paylaşımlar, kişilerin mumyalanmış insan kalıntılarına çıplak elleriyle dokunduğunu bile gösteriyordu.",
+      "Bazı örnekler bariz mantar büyümesi veya önemli bozulma belirtileri gösterirken, diğerleri nispeten iyi durumda görüyordu. Bununla birlikte araştırmacılar, mikroorganizmaların bariz görsel izler bırakmadan büyürebileceği ve iyi korunmuş örnekleri bile tehlikeli hale getirebileceği konusunda uyarıyor.",
+      "Araştırma, Staffordshire Üniversitesi Beşeri Biyoarkeoloji Profesörü Dr. Kirsty Squires liderliğinde, Vilnius Üniversitesi, Salento Üniversitesi, Messina Üniversitesi ve Adelaide Üniversitesi'nden araştırmacıların iş birliğiyle yürütüldü.",
+      "Dr. Squires durumu şu sözlerle açıkladı: \"İnternetin, özellikle de sosyal medyanın yükselişi, uluslararası kaçakçılığı artırdı ve mumyalanmış insanlar ile hayvanlar dahil olmak üzere benzersiz kültürel mirasa olan talebi körükledi.\""
+    ],
+    "category": "bilim",
+    "tags": [
+      "ScienceDaily",
+      "Bilim",
+      "Arkeoloji",
+      "Sağlık",
+      "Tarih"
+    ],
+    "source": {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+      "image": "/img/the-mummy-s-curse-may-be-real-but-it-s-not-supernatural-a9qn19.webp"
+    },
+    "publishedAt": "2026-12-27T15:58:36.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1plan19",
+    "rawTitle": "The mummy’s curse may be real, but it’s not supernatural",
     "status": "published",
     "lang": "en"
   },
@@ -38283,6 +39705,46 @@
     "lang": "tr"
   },
   {
+    "id": "f_h347h5_mybnb6ah",
+    "slug": "yapay-zeka-modellerinin-hizalanmasi-ve-guvenilirligi-nasil-o-h347h5",
+    "title": "Yapay zeka modellerinin hizalanması ve güvenilirliği nasıl ölçülür?",
+    "excerpt": "Yapay zeka hizalanmasını statik değerlendirmeler, eğitim ve dağıtım sırasında izleme ve çekişmeli denetimlerle ölçüyoruz. Her yaklaşımın neyi ortaya koyabileceğini ve nerede yetersiz kaldığını açıklıyoruz.",
+    "body": [
+      "Hizalanma konusunda ölçüm yapabilmeden ilerleme kaydettiğimizi idriye edemeyiz. Bu, bir modelin karşılaşabileceği her durumda amaçlandığı gibi davranacağına ne kadar güvenebileceğimizi anlamak anlamına gelir. Bunu kapsamlı bir şekilde test etmek yani model olası her ortama sokmak mümkün değildir, bu yüzden daha kısıtlı ortamlardaki değerlendirmelere ve gözlemlere dayanırız. Temel bir araştırma sorusu, bu ölçümlerin bilinmeyen durumlara ne kadar iyi genelleştirilebileceğidir.",
+      "Bu yazı, OpenAI'da şu anda yatırım yaptığımız hizalama ölçümüne yönelik üç yaklaşımın altını çizmektedir: statik değerlendirmeler yoluyla bilinen riskleri ölçmek, üretim ortamlarındaki davranışları anlamak ve yapay zeka ajanlarını kullanarak çekişmeli bir şekilde hizalama sapmalarını ortaya çıkarmak. Her yaklaşım kendi sınırlamalarıyla birlikte gelir ve farklı ölçüm sorularını yanıtlamak için yararlıdır. Birlikte, model hizalanmasına dair herhangi birinin tek başına sağlayabileceğinden daha güçlü kanıtlar sağlarlar.",
+      "Aşağıdaki tablo her yaklaşımın temel güçlü yönlerini ve sınırlamalarını özetlemektedir:",
+      "Modelleri karşılaştırın ve zaman içindeki ilerlemeyi veya gerilemeleri takip edin",
+      "Tekrarlanabilir hatalar sorunları teşhis etmeye ve düzeltmeleri test etmeye yardımcı olur.",
+      "Modellerin nasıl değerlendirildiklerini veya ödüllendirildiklerini akıl yürüttüğü meta oyunlara karşı savunmasızdır",
+      "Bilinen hata modları ve kapsanan ortamlarla sınırlıdır.",
+      "Değerlendirme paketindeki kazançlar üretime aktarılamayabilir.",
+      "Gerçek araçlar ve kısıtlamalarla gerçek görevlerdeki davranışları gözlemleyin."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "OpenAI News",
+      "Yapay Zeka",
+      "OpenAI",
+      "Teknoloji"
+    ],
+    "source": {
+      "name": "OpenAI News",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "image": "/img/how-we-measure-alignment-vbgqcy.png"
+    },
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:h347h5",
+    "rawTitle": "How we measure alignment",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "f_rv6ssv_my9ptetq",
     "slug": "openai-ve-moonshot-siddet-iceren-davranislari-onlemek-icin-e-rv6ssv",
     "title": "OpenAI ve Moonshot, Şiddet İçeren Davranışları Önlemek İçin Erken Müdahaleleri Hayata Geçiriyor",
@@ -43605,6 +45067,49 @@
     "lang": "tr"
   },
   {
+    "id": "f_1asa4i2_mybnb6ai",
+    "slug": "dunyanin-en-dayanikli-canlilarindan-biri-mars-ta-1000-yildan-1asa4i",
+    "title": "dünyanın en dayanıklı canlılarından biri mars'ta 1000 yıldan uzun süre yaşayabilir",
+    "excerpt": "Su ayısı olarak bilinen mikroskobik tardigradlar, morötesi radyasyondan korunmaları halinde Mars'ta bin yıldan fazla hayatta kalabilir. Bu olağanüstü dayanıklılık, dünya dışı yaşamın sınırlarına ışık tutuyor.",
+    "body": [
+      "Dünyanın en dayanıklı canlılarından biri Mars'ta 1000 yıldan uzun süre yaşayabilir",
+      "Mikroskobik tardigradlar, uyku halindeyken ultraviyole radyasyondan uygun şekilde korunurlarsa Mars'ta 1.000 yıldan uzun süre yaşayabilirler. Bu olağanüstü dirençleri ve Mars toprağına karşı şaşırtıcı hassasiyetleri, Dünya kökenli yaşamın diğer gezegenlerdeki hayatta kalışı hakkında önemli ipuçları ortaya çıkarabilir.",
+      "Dünyanın ünlü yok edilemez su ayıları, uygun koşullar altında Mars'ta 1.000 yıldan uzun süre hayatta kalabilir ve gezegenimizin ötesindeki yaşamın sınırlarına dair dikkate değer bilgiler sunabilir. Görsel: Shutterstock",
+      "Noktalama işaretinden neredeyse biraz daha büyük olan mikroskobik bir hayvan, bilim insanlarının yaşamın Dünya'nın ötesinde nasıl hayatta kalabileceğini anlamasına yardımcı olabilir. Tardigrad olarak bilinen bu olağanüstü dayanıklı canlılar; aşırı sıcaklıklara, uzun süreli açlığa, uzay boşluğuna ve çoğu canlı organizmayı öldürecek pek çok diğer koşula dayanabilirler.",
+      "Ancak bu olağanüstü hayatta kalanların bile sınırları var. Penn State Altoona'daki araştırmacıların ortaklaşa yürüttüğü uluslararası bir çalışma, Mars yüzeyindeki radyasyon ve minerallerin tardigradlar için önemli tehditler oluşturduğunu ortaya koydu. Bu zorluklara rağmen araştırmacılar, minik hayvanların uykuda kalmaları ve ultraviyole radyasyondan yeterli koruma alımaları durumunda Mars'ta 1.000 yıldan uzun süre hayatta kalabileceğini tahmin ediyor.",
+      "Tardigradlar, mikroskop altında bakıldığında dolgun vücutları, pençeli bacakları ve ağır hareketleri nedeniyle yaygın olarak \"su ayısı\" olarak bilinirler. Bu hayvanların dünya dışı ortamlarla nasıl başa çıktığını anlamak, nihayetinde bilim insanlarının Mars'taki insanları korumak için stratejiler geliştirmesine yardımcı olabilir.",
+      "Bulgular Astrobiology dergisinde yayınlandı.",
+      "Penn State Altoona'da mikrobiyoloji profesörü ve çalışmanın yazarı olan Corien Bakermans, \"Tardigradlar aşırı koşullarda hayatta kalmada o kadar iyiler ki bu bize araştırmacılar olarak karasal yaşam için bir hayatta kalma uç noktası veriyor\" dedi. \"En dayanıklı organizmaların bu aşırı koşullarda -Mars'takiler gibi- nasıl hayatta kaldığını anlayabilirsek bu bize, insanlar dahil daha az dayanıklı organizmaların nasıl hayatta kalıp kalamayacağına dair bir çerçeve sunar. Aynı zamanda karasal organizmaların dünya dışı alanları nasıl etkileyebileceğini anlamamıza da yardımcı olur.\"",
+      "Tardigradlar Aşırı Koşullarda Nasıl Hayatta Kalır?",
+      "Önceki araştırmalarda ekip, Mars yüzeyini kaplayan malzemeyi taklit etmek için tasarlanmış ve regolit olarak bilinen bir mineral karışımının tardigrad aktivitesini azalttığını keşfetmişti. Bununla birlikte, simüle edilmiş regolitin suyla yıkanması zararlı etkilerinin azaltılmasına yardımcı oldu.",
+      "En son çalışma için araştırmacılar, hayvanları Mars'takine benzer radyasyon ve atmosfer koşullarına maruz bırakırken aynı mineral karışımını kullandılar.",
+      "Önemli olarak tardigradlar deneylere tun adı verilen uyku halindeyken girdiler. Bu durumda hayvanlar vücut suyunun çoğunu kaybeder, kıvrılır ve metabolik aktivitelerini büyük ölçüde azaltarak normalde hayatta kalamayacakları koşullara dayanmalarını sağlar."
+    ],
+    "category": "bilim",
+    "tags": [
+      "ScienceDaily",
+      "Bilim",
+      "NASA",
+      "Uzay"
+    ],
+    "source": {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "image": "/img/one-of-earth-s-toughest-creatures-could-survive-on-mars-for--lz8k19.webp"
+    },
+    "publishedAt": "2026-12-18T12:40:54.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1asa4i2",
+    "rawTitle": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+    "status": "published",
+    "lang": "en"
+  },
+  {
     "id": "f_1hlpooj_my3py8mf",
     "slug": "son-donemin-en-iyi-polisiye-ve-gerilim-romanlari-inceleme-se-1hlpoo",
     "title": "Son Dönemin En İyi Polisiye ve Gerilim Romanları İnceleme Seçkisi",
@@ -47958,6 +49463,50 @@
     "rawTitle": "Yerli girişim Ideasets, 10 milyon dolar değerleme ile 1.2 milyon dolar yatırım aldı",
     "status": "published",
     "lang": "tr"
+  },
+  {
+    "id": "f_1hwif37_mybnaw2o",
+    "slug": "sierra-codex-ile-uc-aylik-isi-sadece-iki-gunde-tamamladi-1hwif3",
+    "title": "Sierra, Codex ile Üç Aylık İşi Sadece İki Günde Tamamladı",
+    "excerpt": "Sierra, çalışanların yanıt bulmasına, toplantılara hazırlanmasına ve kod göndermesine yardımcı olan dahili bir yapay zeka platformu oluşturmak ve büyütmek için Codex'i kullanıyor. Şirket, bu sayede normalde aylar sürecek projeleri günler içinde tamamlamayı başardı.",
+    "body": [
+      "Sierra, Codex ile Üç Aylık İşi Sadece İki Günde Tamamladı",
+      "Sierra, çalışanların yanıt bulmasına, toplantılara hazırlanmasına, kod göndermesine ve daha pek çok şeye yardımcı olan dahili bir yapay zeka platformu oluşturmak ve ölçeklendirmek için Codex'i kullanıyor.",
+      "Codex ile uçtan uca bir bulut aracı çalıştırmak amacıyla çalışmalara başlandı.",
+      "Lansmandan sonraki 3 ay içinde ekip Pinecone'u benimsedi.",
+      "Rol tabanlı erişim kontrolünü oluşturmak Codex olmadan tahmini 3 ay sürerken bu süre çok kısalttıldı.",
+      "Sierra, DIRECTV ve Rocket Mortgage gibi şirketlerin daha iyi müşteri deneyimleri sunmasına ve büyümesine yardımcı olan yapay zeka ajanları inşa ediyor. Aynı teknolojiyi şirket içinde de kullanmak isteyen Sierra, çalışanların günlük işlerini dönüştürmeye yardımcı olmak için Pinecone adlı bir yapay zeka platformu geliştirdi.",
+      "Sierra'nın Yapay Zeka Hızlandırma ekibinde mühendis olan Allen Chen ve meslektaşları, hem Pinecone'u oluşturmak hem de içerideki çalışanların görevlerini yönetmek için Codex'i kullandılar. Pinecone'un dahili lansmanından üç ay sonra Sierra'nın %90'ından fazlası bu sistemi kullanıyordu.",
+      "“Codex bu süreçte her adımda bizimle birlikteydi.”",
+      "— Allen Chen, Mühendis, Yapay Zeka Hızlandırma, Sierra",
+      "Codex ile bir bulut ajanını bir hafta içinde ayağa kaldırmak mümkün oldu.",
+      "Sierra, bir modelin araçları nasıl kullandığını ve görevleri nasıl yürüttüğünü yöneten yazılım olan bir ajan altyapısı (harness) inşa etmenin ne kadar emek gerektirdiğini çok iyi biliyordu; çünkü şirket ilk yıllarını müşterileri için böyle bir altyapı geliştirerek geçirmişti.",
+      "Allen, bir ajan altyapısı inşa etmenin bütün ekiplerin aylarını alabileceğini belirtiyor. Ekibi, mevcut bir altyapıyı kullanarak daha hızlı ilerlemek ve mühendislik kapasitesini Sierra'ya özgü özelliklere odaklamak istedi. Bu özellikler arasında dahili veriler ile müşteri verilerini ayrı tutmanın yolları ve ajanları test edip değerlendirmek için özel araçlar yer alıyordu."
+    ],
+    "category": "yapay-zeka",
+    "tags": [
+      "OpenAI News",
+      "Yapay Zeka",
+      "OpenAI",
+      "Kodlama",
+      "Teknoloji"
+    ],
+    "source": {
+      "name": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "image": "/img/sierra-completes-3-months-of-work-in-2-days-with-codex-6ttbpk.png"
+    },
+    "publishedAt": "2026-05-29T12:00:00.000Z",
+    "views": 0,
+    "likes": 0,
+    "commentsCount": 0,
+    "featured": false,
+    "fullText": true,
+    "score": 5.5,
+    "dedupeKey": "foreign:1hwif37",
+    "rawTitle": "Sierra completes 3 months of work in 2 days with Codex",
+    "status": "published",
+    "lang": "en"
   },
   {
     "id": "f_bwqdql_my76cd9d",
